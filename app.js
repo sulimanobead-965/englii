@@ -161,6 +161,104 @@ v:["institution","debate","negotiate","influential"],
 q:["Is there a similar tradition in your community?","What topics do people usually discuss at gatherings you attend?","Why do face-to-face meetings remain important?","Would you feel comfortable visiting a diwaniya without an invitation?","How do people in your family spend their evenings?"],
 f:["Can social media replace traditions like the diwaniya?","How should traditions change as society changes?","Should politicians visit people in informal settings?","What role do traditions play in national identity?","Which tradition from your culture would you like to protect?"]}];
 
+
+/* ---------- lessons: history of interest & Kuwaiti law ---------- */
+Object.assign(V,{
+borrow:["/ˈbɑːroʊ/","v.","يقترض","to take money that you will pay back later",["I need to "," some money to buy a car."]],
+lend:["/lend/","v.","يُقرض","to give money that will be paid back later",["Banks "," money to people who want to buy homes."]],
+lender:["/ˈlendər/","n.","المُقرِض","a person or organization that lends money",["The "," asked for the money back after one year."]],
+record:["/ˈrekərd/","n.","سجلّ","written information kept about something",["The museum keeps old ","s of the city."]],
+rate:["/reɪt/","n.","نسبة، معدّل","a level of payment, often shown as a percentage",["The bank offers a low interest ","."]],
+usury:["/ˈjuːʒəri/","n.","الربا","lending money at an unfair or very high rate of interest",["In the past, "," was seen as a serious sin."]],
+sin:["/sɪn/","n.","خطيئة، إثم","an act that breaks a religious or moral rule"],
+doctrine:["/ˈdɑːktrɪn/","n.","عقيدة، مبدأ","a set of beliefs taught by a religion or group",["The new "," was taught in every school."]],
+condemn:["/kənˈdem/","v.","يُدين، يستنكر","to say strongly that something is wrong",["Many people "," the decision to close the hospital."]],
+sterile:["/ˈsterəl/","adj.","عقيم، لا يُنتج","not able to produce anything",["Some thinkers believed that money was ","."]],
+pawnbroker:["/ˈpɔːnbroʊkər/","n.","صاحب محل رهونات","a person who lends money in exchange for valuable items",["He left his watch with a "," for a small loan."]],
+merchant:["/ˈmɜːrtʃənt/","n.","تاجر","a person who buys and sells goods",["The "," sold silk and spices."]],
+credit:["/ˈkredɪt/","n.","ائتمان","an arrangement to receive goods or money now and pay later",["The shop allows customers to buy on ","."]],
+currency:["/ˈkɜːrənsi/","n.","عملة","the money used in a country",["The Kuwaiti dinar is a strong ","."]],
+annuity:["/əˈnuːəti/","n.","دفعة سنوية","a fixed amount of money paid every year",["After retiring, she received an "," from her company."]],
+partnership:["/ˈpɑːrtnərʃɪp/","n.","شراكة","a business owned by two or more people who share profits",["The two friends formed a "," to open a café."]],
+widespread:["/ˈwaɪdspred/","adj.","واسع الانتشار","happening in many places or among many people",["There is "," support for the new law."]],
+moderate:["/ˈmɑːdərət/","adj.","معتدل","not too high and not too low",["The hotel charges "," prices."]],
+controversy:["/ˈkɑːntrəvɜːrsi/","n.","جدل","a strong public disagreement",["The new rule caused a lot of ","."]],
+liberty:["/ˈlɪbərti/","n.","حرية","the freedom to act as you choose",["Many people value personal "," above everything."]],
+cap:["/kæp/","v.","يضع حداً أقصى","to set an upper limit on something",["The government decided to "," rent increases."]],
+void:["/vɔɪd/","adj.","باطل","having no legal force",["The contract was declared "," by the court."]],
+compensation:["/ˌkɑːmpenˈseɪʃən/","n.","تعويض","money paid to someone for loss or harm",["The workers received "," for the accident."]],
+debtor:["/ˈdetər/","n.","مَدين","a person who owes money",["The "," promised to pay next month."]],
+creditor:["/ˈkredɪtər/","n.","دائن","a person or company that is owed money",["The company could not pay its ","s."]],
+compound:["/ˈkɑːmpaʊnd/","adj.","مركّب","calculated on the original amount and on interest already added",["With "," interest, savings grow faster over time."]],
+capital:["/ˈkæpɪtəl/","n.","رأس المال","money used to start a business or lent as a loan"],
+deposit:["/dɪˈpɑːzɪt/","n.","وديعة","money put into a bank account"]
+});
+Object.assign(F,{borrowed:"borrow",borrowing:"borrow",borrows:"borrow",lent:"lend",lending:"lend",lends:"lend",lenders:"lender",records:"record",rates:"rate",condemned:"condemn",condemns:"condemn",pawnbrokers:"pawnbroker",merchants:"merchant",partnerships:"partnership",creditors:"creditor",debtors:"debtor",prohibited:"prohibit",currencies:"currency",deposits:"deposit",annuities:"annuity",capped:"cap"});
+const SRC_HIST="An original learning text based on ideas in Sidney Homer and Richard Sylla, A History of Interest Rates.";
+LS.push(
+{c:1,l:0,t:"What Is Interest? A Very Old Idea",src:SRC_HIST,p:[
+"When you borrow money, you usually have to pay back more than you borrowed. The extra money is called interest.",
+"Interest is a very old idea. Thousands of years ago, people in Mesopotamia, in what is now Iraq, borrowed grain and silver and paid back more later. We know this because they wrote it down on clay tablets.",
+"Today, historians study old records of interest rates. These numbers can tell us stories about wars, trade and the rise and fall of countries.",
+"In the late 1970s and early 1980s, interest rates in many countries became very high. In some countries, long-term rates were higher than at any time in hundreds of years.",
+"Since then, rates have come down a lot, but they still go up and down, and every change affects families and businesses.",
+"The English word interest comes from Latin. In the Middle Ages, it meant money paid to a lender because he lost something when he lent his money.",
+"Another old word, usury, meant charging money for a loan. Later, it came to mean charging too much.",
+"Today, interest is a normal part of banking. But for a long time, many people believed it was wrong."],
+v:["borrow","lend","record","rate"],
+q:["Have you ever borrowed money from a friend?","Why do you think a lender asks for extra money?","Is it easy to borrow money in your country?","Do you prefer to borrow or to save first?","What do you know about interest rates today?"],
+f:["Should friends charge each other interest?","Why do you think people in the past thought interest was wrong?","What can old numbers tell us about history?","Would you lend money to someone you don't know?","What is the difference between a fair price and a high price?"]},
+{c:1,l:1,t:"Usury: Why Lending for Profit Was Once a Sin",src:SRC_HIST,p:[
+"For more than a thousand years, the Christian Church in Europe treated lending money at interest as a serious sin. This idea, known as the usury doctrine, shaped how people borrowed, traded and invested.",
+"The ban started small. In the year 325, the Council of Nicaea, the first general council of the Church, prohibited clergy from charging usury.",
+"Around the year 800, under the emperor Charlemagne, the ban was extended to everyone. Usury was defined simply as asking for more than was given.",
+"In the following centuries, the rules became stricter. In 1139, the Second Lateran Council condemned usurers, and later church leaders even ruled that selling goods on credit at a higher price than the cash price was a form of usury.",
+"Thinkers such as Thomas Aquinas followed the Greek philosopher Aristotle, who believed that money was sterile: unlike land or animals, it could not naturally produce more of itself. Making money from money therefore seemed unnatural.",
+"The main concern was the poor. A loan was seen as help that a person owed to a neighbor in trouble, so profiting from someone's need looked cruel.",
+"Importantly, the Church did not condemn all profit. Gain from work, farming, or buying and selling at fair prices was accepted. What was condemned was a fixed gain from a loan, without risk or effort.",
+"Even so, the ban was never fully effective. Pawnbrokers, who often charged very high rates, continued to operate, and some rulers allowed them to work in exchange for heavy license fees."],
+v:["usury","doctrine","condemn","sterile","pawnbroker"],
+q:["Why do you think the Church worried about lending to the poor?","Do you agree that money is sterile? Why or why not?","What is the difference between profit from trade and profit from a loan?","Are there still rules about lending in your country?","Why might a ban like this be hard to enforce?"],
+f:["Should there be a legal limit on interest rates?","Is it fair to charge a poor person interest?","How do religious values affect business today?","Are pawnshops common in your country?","What would happen if all interest were banned today?"]},
+{c:1,l:1,t:"How Medieval Merchants Worked Around the Usury Ban",src:SRC_HIST,p:[
+"As trade grew again in Europe after the eleventh century, merchants needed credit to buy goods, pay for ships and travel to distant markets. But openly charging interest was forbidden. The result was a series of clever financial tools.",
+"One of the most important was the bill of exchange. A merchant in one city paid local money to a banker and received a written order to be paid later, in another city and in another currency.",
+"Because the payment was made in a different currency, the banker could include his profit in the exchange rate. In this way, interest was hidden inside what looked like a currency deal.",
+"Another tool was the census, a kind of annuity. A buyer paid a lump sum to a farmer, a noble or even a city, and in return received a yearly payment from the income of a property. It was usually seen as a sale, not a loan.",
+"Partnerships, known in Latin as societas, were also accepted, because the investor shared the risk. Profit earned through risk and effort was considered fair.",
+"In Italian cities such as Genoa and Florence, merchants accepted deposits and paid a share of their profits to depositors. In the fifteenth century, the famous Medici Bank was built partly on such deposits.",
+"Cities also created public pawnshops called montes pietatis. The first was set up in Perugia in the 1460s to give the poor small loans for a low fee. Over time, they began to accept deposits and pay interest, much like modern savings banks.",
+"Many of the banking methods we use today, from currency exchange to savings accounts, grew out of these efforts to finance trade without breaking the rules."],
+v:["merchant","credit","currency","annuity","partnership"],
+q:["Why did merchants need credit to trade?","How did a bill of exchange hide interest?","Which medieval tool in the article is most similar to a modern bank product?","Do you think hiding interest is honest? Why or why not?","Why was a partnership considered fair?"],
+f:["Do people today still find ways around financial rules?","Should banks be allowed to make a profit from currency exchange?","What could modern Islamic banks learn from medieval Europe?","Is sharing risk a fairer way to invest?","Which financial tool would you use if you started a business?"]},
+{c:1,l:2,t:"From Calvin to Bentham: How the Usury Ban Came to an End",src:SRC_HIST,p:[
+"By the sixteenth century, credit on a vast scale was financing wars and trade across Europe. Interest had become widespread in practice, yet the theological debate was far from settled.",
+"The Protestant Reformation changed the terms of that debate. Martin Luther at first condemned interest and the wealthy class that lived on it, but he later accepted moderate rates, arguing that lenders who took around five or six percent should not be treated as extortioners.",
+"John Calvin went further. He rejected the old argument that money is sterile and maintained that scripture forbade only harmful lending, not all interest. In 1547, Geneva, under his influence, fixed the maximum legal rate at five percent.",
+"In Protestant countries, the question gradually shifted from morality to economics. By the mid-seventeenth century, writers were debating how different interest rates affected trade, and John Locke argued that the price of money could not be successfully controlled by law.",
+"Toward the end of the eighteenth century, the English philosopher Jeremy Bentham made the strongest case for freedom: an adult of sound mind, he argued, should be free to borrow on whatever terms he chooses.",
+"The Catholic Church moved more slowly. Only between 1822 and 1836 did its Holy Office rule that interest permitted by civil law could be taken by anyone, and in 1950 Pope Pius XII openly approved of the banking system.",
+"Even so, the controversy never fully disappeared. It was simply recast in modern terms: regulated rates versus free markets, and consumer protection versus individual liberty.",
+"Many countries, including the United States, still cap interest rates in certain cases, while Islamic finance offers an entire system built on the prohibition of interest. The argument over what counts as a fair price for money is still with us."],
+v:["widespread","moderate","controversy","liberty","cap"],
+q:["Why do you think religious leaders changed their views on interest?","Do you agree with Bentham that adults should be free to borrow on any terms?","Was Calvin's five percent limit a good idea?","Should governments cap interest rates today?","Why did the Catholic Church change its position so slowly?"],
+f:["Is it more important to protect borrowers or to protect freedom?","How do moral ideas shape economic laws?","Can a market ever set a fair price for money?","What role should religion play in modern finance?","Which argument in this article do you find most convincing?"]},
+{c:1,l:2,t:"Interest and the Current Account in Kuwaiti Commercial Law",src:"An original learning text summarizing articles of the Kuwaiti Civil Code and Commercial Code as explained in Kuwaiti commercial law books. For language learning only, not legal advice.",p:[
+"Kuwaiti law treats interest very differently depending on whether a transaction is civil or commercial. Understanding this difference helps explain how banks in Kuwait operate.",
+"Under the Civil Code, the starting point is strict. Article 305 makes any agreement to charge interest void, whether the interest is paid for the use of money or as a penalty for late payment.",
+"However, Article 306 allows a court to award fair compensation if a debtor who is able to pay still delays after being formally warned, and the creditor proves that the delay caused unusual harm.",
+"Commercial law takes a different approach. Under Article 110 of the Commercial Code, when a commercial debt of a known amount is paid late, the debtor must pay legal interest of seven percent as compensation for the delay.",
+"Article 111 allows the parties to agree on a different rate, but it may not exceed the rates announced by the Central Bank of Kuwait, which are set by its board with the approval of the Minister of Finance. If the agreed rate is higher, it must be reduced, and any excess that was paid must be returned.",
+"The law also guards against disguised interest. Any commission or benefit the creditor demands is treated as hidden interest if, together with the agreed interest, it goes above the legal maximum, unless the creditor proves that it pays for a real service or a legitimate expense.",
+"Article 115 sets two further limits: interest may not be charged on unpaid interest, known as compound interest, and the total interest collected may not be greater than the original capital, except where the law or commercial custom allows.",
+"The bank current account is one of these exceptions. As a rule, payments into a current account do not produce interest unless the parties agree otherwise. In current accounts with banks, however, Article 397 permits compound interest while the account remains open, provided it is not calculated before three months have passed since the interest was entered in the account.",
+"Kuwait's Court of Cassation has confirmed this reading: although compound interest is generally forbidden, the Commercial Code makes room for established banking practice in current accounts."],
+v:["void","compensation","debtor","creditor","compound"],
+q:["Why might the law treat civil and commercial debts differently?","What is the purpose of a legal maximum interest rate?","Why does the law treat some commissions as hidden interest?","Why is compound interest considered more dangerous for borrowers?","Why do you think bank current accounts are an exception?"],
+f:["Should the law protect borrowers more than lenders?","How does Kuwaiti law compare with the laws in other countries you know?","Is a fixed legal rate of seven percent fair today?","Should ordinary people learn the basics of commercial law?","How do Islamic banks in Kuwait fit into this legal system?"]}
+);
+
 /* ---------- app ---------- */
 const ICON={
 c0:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg>',
@@ -209,7 +307,7 @@ function viewLesson(){
  <section class="box ex">${exHead(2,'Article','Read the article aloud. Tap any dotted word to save it to My Words.')}<div class="player"><button type="button" class="playb" data-play aria-label="${st.playing?'Stop':'Listen to the article'}">${st.playing?ICON.stop:ICON.play}</button><div><div class="pl1">AI Generated Audio</div><div class="pl2">${st.playing?'Stop':'Listen to the article'}</div></div><div class="track"></div></div><div class="at">${esc(L.t)}</div>${L.p.map(p=>`<p class="para">${toks(p)}</p>`).join('')}</section>
  <section class="box ex">${exHead(3,'Discussion','Have a discussion based on the following questions.')}${qs(L.q)}</section>
  <section class="box ex">${exHead(4,'Further Discussion','Have a discussion based on the following questions.')}${qs(L.f)}</section>
- <section class="src"><div class="srct">Source</div><p>An original learning text based on general, publicly known information.</p></section>
+ <section class="src"><div class="srct">Source</div><p>${esc(L.src||'An original learning text based on general, publicly known information.')}</p></section>
  <h2 class="rh">Related Lessons</h2><div class="grid">${rel.map(i=>card(i,true)).join('')}</div>`;
 }
 function render(){
