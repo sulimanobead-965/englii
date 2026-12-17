@@ -260,6 +260,115 @@ f:["Should the law protect borrowers more than lenders?","How does Kuwaiti law c
 );
 
 
+
+/* ---------- category: Coffee ---------- */
+CAT.push(["Coffee","background:#efe4d6;color:#6b4423;","The history, types, drinks, preparation and stories of coffee."]);
+Object.assign(V,{
+legend:["/ˈledʒənd/","n.","أسطورة","an old story that may not be true",["There is a "," about a hidden treasure in the mountains."]],
+goat:["/ɡoʊt/","n.","ماعز","an animal with horns, often kept for milk",["The farmer has ten ","s."]],
+berry:["/ˈberi/","n.","ثمرة صغيرة","a small round fruit",["Coffee beans grow inside a small red ","."]],
+awake:["/əˈweɪk/","adj.","مستيقظ","not sleeping",["I drank tea to stay "," during the exam."]],
+spread:["/spred/","v.","ينتشر","to move to more places",["The news quickly "," across the city."]],
+hospitality:["/ˌhɑːspɪˈtæləti/","n.","كرم الضيافة","being friendly and generous to guests",["Kuwaiti families are famous for their ","."]],
+cardamom:["/ˈkɑːrdəməm/","n.","الهيل","a spice with a strong, sweet smell",["Arabic coffee is often made with ","."]],
+pour:["/pɔːr/","v.","يصبّ","to make a liquid flow from a container",["Please "," the water slowly."]],
+host:["/hoʊst/","n.","المضيف","a person who receives guests",["The "," served dates and coffee."]],
+heritage:["/ˈherɪtɪdʒ/","n.","تراث","traditions and history passed down from the past",["The old market is part of the city's ","."]],
+bitter:["/ˈbɪtər/","adj.","مُرّ","having a strong, sharp taste that is not sweet",["Dark chocolate can taste a little ","."]],
+altitude:["/ˈæltɪtuːd/","n.","الارتفاع عن سطح البحر","height above the sea",["The plane flew at a high ","."]],
+caffeine:["/kæˈfiːn/","n.","الكافيين","a substance in coffee and tea that makes you feel awake",["I try not to drink "," after 6 p.m."]],
+producer:["/prəˈduːsər/","n.","منتِج","a country or company that makes or grows something",["Brazil is a major "," of sugar."]],
+roast:["/roʊst/","v.","يحمّص","to cook something, such as beans, with dry heat",["They "," the beans in a large machine."]],
+grind:["/ɡraɪnd/","v.","يطحن","to crush something into small pieces or powder",["I "," fresh coffee every morning."]],
+pressure:["/ˈpreʃər/","n.","ضغط","the force of something pushing on something else",["The tires need more air ","."]],
+foam:["/foʊm/","n.","رغوة","a mass of very small bubbles",["The cappuccino had thick milk ","."]],
+steam:["/stiːm/","v.","يسخّن بالبخار","to heat something using hot water vapor",["The barista will "," the milk for your latte."]],
+ban:["/bæn/","v.","يحظر","to officially stop something",["The school decided to "," phones in class."]],
+insurance:["/ɪnˈʃʊrəns/","n.","تأمين","an agreement to pay for loss or damage in return for regular payments",["Car "," is required in many countries."]],
+extraction:["/ɪkˈstrækʃən/","n.","استخلاص","the process of taking something out of something else",["Good "," gives coffee a balanced taste."]],
+sour:["/ˈsaʊər/","adj.","حامض","having a sharp taste like a lemon",["The milk smells ","."]],
+ratio:["/ˈreɪʃioʊ/","n.","نسبة","the relationship between two amounts",["The "," of students to teachers is 20 to 1."]],
+immersion:["/ɪˈmɜːrʒən/","n.","غَمر","putting something completely in a liquid",["Tea is made by "," in hot water."]],
+coffee:["/ˈkɔːfi/","n.","قهوة","a hot drink made from roasted, ground coffee beans"],
+bean:["/biːn/","n.","حبّة (بُن)","the seed of a plant, such as coffee"]
+});
+Object.assign(F,{goats:"goat",berries:"berry",pours:"pour",poured:"pour",pouring:"pour",hosts:"host",producers:"producer",roasted:"roast",roasting:"roast",ground:"grind",grinding:"grind",steamed:"steam",banned:"ban",bans:"ban",ratios:"ratio",beans:"bean"});
+LS.push(
+{c:3,l:0,t:"The Legend of Kaldi and the Dancing Goats",p:[
+"Coffee is one of the most popular drinks in the world. But where did it come from? There is a famous legend from Ethiopia, in East Africa.",
+"The story says that a young man named Kaldi looked after goats. One day, he saw that his goats were full of energy. They were jumping and dancing!",
+"Kaldi watched them carefully. He saw that they were eating small red berries from a bush.",
+"He tried the berries himself, and he felt happy and awake too.",
+"In the story, Kaldi took the berries to a holy man. The man made a drink from them and found that it helped him stay awake during long nights of prayer.",
+"Nobody knows if this legend is true. But we do know that the coffee plant first grew wild in Ethiopia.",
+"Later, people in Yemen started to grow coffee and make a hot drink from roasted beans. From there, coffee spread to Mecca, Cairo and Istanbul, and then to Europe and the rest of the world.",
+"Today, people around the world drink more than two billion cups of coffee every day."],
+v:["legend","goat","berry","awake","spread"],
+q:["Do you drink coffee? When do you usually drink it?","Do you know any other legends about food or drinks?","Why do you think people like stories like this one?","How does coffee make you feel?","Have you ever tried coffee from Ethiopia or Yemen?"],
+f:["Do you think the legend of Kaldi is true? Why or why not?","What other drinks help people stay awake?","Is it healthy to drink a lot of coffee?","Why do you think coffee spread so quickly around the world?","Which country do you think makes the best coffee?"]},
+{c:3,l:0,t:"Arabic Coffee: A Cup of Welcome",p:[
+"In Kuwait and across the Gulf, Arabic coffee, or gahwa, is much more than a drink. It is a sign of welcome and hospitality.",
+"Arabic coffee is different from the coffee many people know. The beans are roasted lightly, so the coffee is light brown or golden, not black.",
+"It is usually made with cardamom, and some families also add saffron or cloves. It has a strong smell and a slightly bitter taste.",
+"The coffee is made in a special pot called a dallah. It is served in very small cups without handles, called finjan.",
+"The host pours a little coffee into the cup. He usually holds the dallah in his left hand and gives the cup with his right hand.",
+"The guest drinks the coffee and gives the cup back. To say 'no more, thank you', the guest gently shakes the cup from side to side.",
+"Arabic coffee is often served with dates. It is part of weddings, holidays, family visits and the diwaniya.",
+"In 2015, UNESCO added Arabic coffee to its list of the world's important cultural heritage."],
+v:["hospitality","cardamom","pour","host","heritage"],
+q:["Do you drink Arabic coffee at home?","What do you like to eat with your coffee?","Do you prefer Arabic coffee with cardamom or saffron?","Who usually pours the coffee in your family?","How do you show a guest that you are happy to see them?"],
+f:["Why do you think coffee is a symbol of welcome in the Gulf?","Should young people learn the old coffee customs?","How is Arabic coffee different from coffee in other countries?","What other traditions are part of your heritage?","Would you teach a visitor how to drink Arabic coffee? What would you tell them?"]},
+{c:3,l:1,t:"Arabica or Robusta? The Two Main Types of Coffee",p:[
+"Walk into any coffee shop and you will see many names on the menu. But almost all the coffee in the world comes from just two species of plant: Arabica and Robusta.",
+"Arabica is the more popular of the two, making up around 60 percent of the world's coffee. It grows best at high altitude, often between 1,000 and 2,000 meters, in cool mountain areas with plenty of rain.",
+"Arabica beans are usually sweeter and softer in taste, with notes of fruit, chocolate or flowers. Because the plants are delicate and need careful farming, Arabica is generally more expensive.",
+"Robusta, as its name suggests, is a tougher plant. It grows at lower altitude, handles heat better and is more resistant to disease.",
+"Robusta beans contain roughly twice as much caffeine as Arabica. This gives the coffee a stronger, more bitter taste, and it is often used in instant coffee and in espresso blends to add body and a thick crema.",
+"Brazil is the world's largest coffee producer and grows large amounts of both types. Vietnam is the biggest producer of Robusta, while Colombia and Ethiopia are famous for high-quality Arabica.",
+"The way beans are roasted also changes the flavor. A light roast keeps more of the bean's natural taste, while a dark roast tastes smokier and more bitter.",
+"So next time you order a coffee, you might ask: is it Arabica, Robusta or a blend of both?"],
+v:["altitude","caffeine","bitter","producer","roast"],
+q:["Do you know which type of coffee you usually drink?","Do you prefer a sweet, fruity coffee or a strong, bitter one?","Why do you think Arabica is more expensive?","How much caffeine do you have in a normal day?","Have you ever tried coffee from Brazil, Colombia or Ethiopia?"],
+f:["Should coffee shops tell customers where their beans come from?","Is it worth paying more for high-quality coffee?","How might climate change affect coffee farming?","Why do you think some countries became big coffee producers?","Would you like to visit a coffee farm? Where?"]},
+{c:3,l:1,t:"From Espresso to Cappuccino: A Guide to Coffee Drinks",p:[
+"Most of the drinks on a café menu start with the same thing: a shot of espresso. Understanding espresso is the key to understanding everything else.",
+"Espresso is made by forcing hot water through finely ground coffee at high pressure. The process takes only about 25 to 30 seconds and produces a small, strong drink with a golden foam on top, called crema.",
+"The modern espresso machine was developed in Italy. In the 1940s, Achille Gaggia introduced a lever machine that created much higher pressure, giving espresso the crema we know today.",
+"A cappuccino combines espresso with steamed milk and a thick layer of milk foam. Its name is said to come from the Capuchin friars, whose brown robes were a similar color to the drink.",
+"A latte uses more steamed milk and only a thin layer of foam, so it is softer and milkier. A flat white, which became popular in Australia and New Zealand, is smaller than a latte and has a stronger coffee taste.",
+"Not all coffee needs a machine. Turkish coffee is made by heating very finely ground coffee with water, and sometimes sugar, in a small pot called a cezve. The coffee is not filtered, so the grounds settle at the bottom of the cup.",
+"Turkish coffee culture and tradition was added to UNESCO's list of intangible cultural heritage in 2013.",
+"Whether you prefer a strong espresso or a creamy latte, every drink is simply a different balance of coffee, milk and water."],
+v:["grind","pressure","foam","steam"],
+q:["What is your favorite coffee drink? Why?","Do you prefer coffee with milk or without?","Have you ever tried Turkish coffee?","Would you like to learn how to make a cappuccino?","How often do you buy coffee from a café?"],
+f:["Why do you think coffee shops have so many different drinks?","Is café coffee better than coffee made at home?","Should coffee shops offer smaller and cheaper drinks?","Which coffee drink would you recommend to a beginner?","How has coffee culture changed in your country?"]},
+{c:3,l:2,t:"How Coffeehouses Changed the World",p:[
+"Few drinks have shaped social and economic life as deeply as coffee, and much of that influence came not from the drink itself but from the places where people gathered to drink it.",
+"By the fifteenth century, coffee was being grown and brewed in Yemen, and the port of Mocha became the center of a profitable trade. From there, coffee drinking spread to Mecca and Cairo, and coffeehouses soon appeared across the Ottoman Empire.",
+"In Istanbul, coffeehouses became lively centers of conversation, music, games and news. Their popularity worried some rulers, who saw them as places where people might criticize those in power, and coffee was banned more than once, though never for long.",
+"Coffee reached Europe through Venetian merchants in the early seventeenth century. England's first coffeehouse opened in Oxford around 1650, and within a few decades London had hundreds of them.",
+"Because anyone could enter for the price of a cup and join the conversation, London coffeehouses earned the nickname 'penny universities'. Merchants, scientists, writers and politicians met there to debate ideas and exchange information.",
+"Some of these gatherings grew into lasting institutions. Edward Lloyd's coffeehouse, opened in the late 1680s, became a meeting place for ship owners and investors willing to share the risks of sea voyages, and it gave rise to the famous insurance market Lloyd's of London.",
+"In a similar way, traders who met at Jonathan's Coffee House helped lay the foundations of the London Stock Exchange.",
+"In 1675, King Charles II tried to close London's coffeehouses, fearing they encouraged political plotting, but public anger forced him to withdraw the order within days.",
+"From Mocha to London, the coffeehouse proved to be more than a place to drink: it was an engine of trade, information and public debate."],
+v:["merchant","ban","insurance","institution","debate"],
+q:["Why do you think coffeehouses became places for news and debate?","Are there places in your city where people meet to discuss ideas?","Why might rulers want to ban coffeehouses?","How is a modern café different from an old coffeehouse?","Do you prefer to work or study in a café? Why?"],
+f:["Can a meeting place really change the economy?","What plays the role of the coffeehouse today: social media, cafés or something else?","Should governments ever limit where people can meet?","Which institution in this article surprised you the most?","How does the diwaniya compare with the coffeehouses of London?"]},
+{c:3,l:2,t:"The Science of Brewing a Better Cup",p:[
+"Brewing coffee may look simple, but every cup is the result of chemistry. When hot water meets ground coffee, it dissolves hundreds of compounds that give coffee its flavor, aroma and body. This process is called extraction.",
+"The goal is balance. If too little is extracted, the coffee tastes sour and thin; if too much is extracted, it becomes harsh and bitter. Many experts aim to dissolve roughly 18 to 22 percent of the coffee's weight.",
+"Grind size is one of the most powerful tools for controlling extraction. Finer particles have more surface area, so water extracts them faster, while coarser particles release their flavor more slowly.",
+"That is why each brewing method needs a different grind. Espresso, which takes about half a minute, requires a very fine grind, whereas a French press, which relies on immersion for around four minutes, needs a coarse one.",
+"Water temperature matters too. Most guidelines recommend water between about 90 and 96 degrees Celsius: cooler water extracts too little, while boiling water can pull out unpleasant bitterness.",
+"The ratio of coffee to water shapes the strength of the cup. A common starting point for filter coffee is about one gram of coffee for every 15 to 17 grams of water, adjusted to taste.",
+"Cold brew takes a completely different approach. Coarse coffee is soaked in cold water for 12 to 24 hours, producing a smooth, less acidic drink, because many bitter compounds dissolve poorly at low temperatures.",
+"Even the water itself plays a role: very soft water can make coffee taste flat, while very hard water can hide its flavors. In the end, the perfect cup is a matter of personal taste, but understanding the science makes it far easier to find."],
+v:["extraction","sour","grind","ratio","immersion"],
+q:["How do you usually make coffee at home?","Have you ever had coffee that tasted too sour or too bitter?","Why do you think grind size matters so much?","Have you tried cold brew? Did you like it?","Would you use a scale to measure your coffee? Why or why not?"],
+f:["Is making coffee more of a science or an art?","Is it worth buying expensive equipment to make coffee at home?","Why do you think specialty coffee has become so popular?","What other everyday activities involve hidden science?","If you opened a café, which brewing methods would you offer?"]}
+);
+
 /* ---------- daily lessons (content.js) ---------- */
 if(typeof EXTRA!=='undefined'){Object.assign(V,EXTRA.words||{});Object.assign(F,EXTRA.forms||{});(EXTRA.lessons||[]).forEach(l=>LS.push(l));}
 
@@ -268,6 +377,7 @@ const ICON={
 c0:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg>',
 c1:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10l9-6 9 6"/><path d="M5 10v8M9 10v8M15 10v8M19 10v8M3 20h18"/></svg>',
 c2:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>',
+c3:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h13v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M17 10h1.5a2.5 2.5 0 0 1 0 5H17"/><path d="M8 3c-.6.8-.6 1.7 0 2.5M12 3c-.6.8-.6 1.7 0 2.5"/><path d="M3 21h16"/></svg>',
 spk:'<svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>',
 starOn:'<svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9 6.8 19.6l1-5.8L3.5 9.7l5.9-.9z"/></svg>',
 starOff:'<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9 6.8 19.6l1-5.8L3.5 9.7l5.9-.9z"/></svg>',

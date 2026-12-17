@@ -4,6 +4,7 @@ The site is static: `index.html`, `style.css`, `app.js` (built-in lessons, dicti
 `content.js` (daily lessons). Every push to `main` deploys to https://englii.vercel.app via Vercel.
 
 ## Rules
+- The built-in lessons in `app.js` are frozen. Never add lessons to `app.js`; daily lessons always go in `content.js`.
 - Add new lessons ONLY to the end of `EXTRA.lessons` in `content.js`. Never reorder, edit or delete
   existing lessons: lesson links (`#lesson-N`) depend on their position.
 - New dictionary words go in `EXTRA.words`; plural/past forms go in `EXTRA.forms` (`"banks": "bank"`).
@@ -20,6 +21,7 @@ The site is static: `index.html`, `style.css`, `app.js` (built-in lessons, dicti
 | 0 | Success Stories | the history of well-known companies and founders, and company news (new products, anniversaries, expansions) |
 | 1 | Banks & Finance | how banks, central banks, Islamic finance, payments, savings, insurance and markets work; financial news explained simply; history of money and interest |
 | 2 | World Cultures | food, festivals, customs, languages, architecture and traditions around the world, including the Gulf and Kuwait |
+| 3 | Coffee | the history of coffee, bean types and origins, drinks and how to prepare them, historical stories, coffee culture (including Arabic coffee), and coffee news (prices, harvests, producers, cafés) |
 
 | l | Level | Badge | Length |
 |---|-------|-------|--------|
