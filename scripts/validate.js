@@ -12,6 +12,9 @@ vm.createContext(ctx);
 vm.runInContext((content + '\n' + dataPart + '\n;this.__d={V,F,LS,CAT,LEV,EXTRA};').replace(/^const /gm, 'var '), ctx);
 const { V, F, LS, CAT, EXTRA } = ctx.__d;
 
+const artSrc = fs.existsSync(path.join(root, 'art.js')) ? fs.readFileSync(path.join(root, 'art.js'), 'utf8') : '';
+const artBlock = artSrc.split('const MOTIFS = {')[1] || '';
+const artMotifs = new Set([...artBlock.split('\nconst CAT_DEFAULT')[0].matchAll(/^  (\w+): p =>/gm)].map(m => m[1]));
 const errors = [];
 const warn = [];
 const titles = new Set();
@@ -54,6 +57,8 @@ LS.forEach((L, i) => {
       if (isDaily && (!V[k][3] || !V[k][4])) errors.push(`${id}: vocabulary "${k}" needs a definition and an example sentence`);
     }
   }
+  if (L.a && (!Array.isArray(L.a) || L.a.length < 1 || L.a.length > 2)) errors.push(`${id}: a must list 1-2 motifs`);
+  if (L.a && artMotifs.size && L.a.some(k => !artMotifs.has(k))) errors.push(`${id}: unknown cover motif in a: ${L.a.join(', ')}`);
   if (!Array.isArray(L.p) || L.p.some(p => typeof p !== 'string' || !p.trim())) errors.push(`${id}: empty paragraph`);
 });
 

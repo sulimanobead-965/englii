@@ -33,6 +33,7 @@ The site is static: `index.html`, `style.css`, `app.js` (built-in lessons, dicti
 ```js
 {
   c: 1, l: 1, d: "2026-12-18",
+  a: ["bank", "chart"],                             // cover illustration: 1-2 motifs from art.js (see list below)
   t: "Title in English, Title Case",
   src: "Based on reporting by Reuters and the Central Bank of Kuwait website.",
   p: ["Paragraph 1", "Paragraph 2", "..."],
@@ -51,3 +52,8 @@ words: {
 ```
 `[IPA, part of speech (n. v. adj. adv.), Arabic translation, simple English definition, [text before, text after]]`.
 The example sentence is shown as before + **word** + after.
+
+## Cover illustrations (`a`)
+Every lesson card shows a drawn cover made from 1–2 motifs defined in `art.js`. Pick the motifs that best fit the topic:
+`cup, beans, box, chair, gear, car, jar, coins, bank, chart, house, teapot, glass, bubbles, globe, dallah, tent, tablet, book, scales, ship, scroll, quill, goat, finjan, mountain, espresso, dripper`.
+If none fits well, a new motif may be added to `MOTIFS` in `art.js` (simple flat SVG drawn in a 120×120 box, using the palette `p.a`, `p.d`, `p.l`). Never use logos, brand marks or real people.
