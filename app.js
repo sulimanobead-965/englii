@@ -387,13 +387,13 @@ stop:'<svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-h
 };
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let fav=[];try{fav=JSON.parse(localStorage.getItem('englii-words')||'null')||[];}catch(e){}
-let st={view:'list',cat:-1,lvl:-1,id:0,playing:false};
+let st={view:'home',cat:-1,lvl:-1,id:0,playing:false};
 function save(){try{localStorage.setItem('englii-words',JSON.stringify(fav));}catch(e){}}
 function say(w){try{const s=window.speechSynthesis;if(!s)return;s.cancel();const u=new SpeechSynthesisUtterance(w);u.lang='en-US';u.rate=0.85;s.speak(u);}catch(e){}}
 function hush(){try{window.speechSynthesis&&window.speechSynthesis.cancel();}catch(e){}}
 function key(w){const c=w.toLowerCase().replace(/[^a-z'-]/g,'').replace(/^['-]+|['-]+$/g,'').replace(/'s$/,'');return V[c]?c:F[c];}
 function tog(k){fav=fav.includes(k)?fav.filter(x=>x!==k):[...fav,k];save();render();}
-function go(s,top){hush();Object.assign(st,{playing:false},s);location.hash=st.view==='lesson'?'lesson-'+st.id:st.view==='words'?'words':(st.cat>=0?'cat-'+st.cat:'');render();if(top)window.scrollTo(0,0);}
+function go(s,top){hush();Object.assign(st,{playing:false},s);const h=st.view==='lesson'?'lesson-'+st.id:st.view==='words'?'words':st.view==='home'?'':(st.cat>=0?'cat-'+st.cat:'lessons');if(h)location.hash=h;else history.replaceState(null,'',location.pathname+location.search);render();if(top)window.scrollTo(0,0);}
 function play(){const s=window.speechSynthesis;if(!s)return;s.cancel();if(st.playing){st.playing=false;render();return;}const L=LS[st.id];const u=new SpeechSynthesisUtterance(L.t+'. '+L.p.join(' '));u.lang='en-US';u.rate=0.9;u.onend=()=>{st.playing=false;render();};st.playing=true;render();s.speak(u);}
 
 function toks(s){return s.split(' ').map(w=>{const k=key(w);if(!k)return esc(w);const on=fav.includes(k);return `<button type="button" class="w${on?' on':''}" data-tog="${k}" aria-label="${on?'Remove':'Save'} ${k}">${esc(w)}</button>`;}).join(' ');}
@@ -425,11 +425,22 @@ function viewLesson(){
  <section class="src"><div class="srct">Source</div><p>${esc(L.src||'An original learning text based on general, publicly known information.')}</p></section>
  <h2 class="rh">Related Lessons</h2><div class="grid">${rel.map(i=>card(i,true)).join('')}</div>`;
 }
+
+const TILE=[["Success","linear-gradient(160deg,#e9f6e4,#cfe8c4)","#3f6b2f"],["Finance","linear-gradient(160deg,#e5eefb,#c7daf5)","#244f86"],["Cultures","linear-gradient(160deg,#fbeee0,#f2d6b8)","#8a4f1c"],["Coffee","linear-gradient(160deg,#f3e8dc,#e2cbb0)","#5f3b1c"]];
+function viewHome(){
+ const tiles=CAT.map((c,i)=>{const n=LS.filter(L=>L.c===i).length;const t=TILE[i]||[c[0],'#eef2f7','#334'];return `<button type="button" class="tile" data-cat="${i}" aria-label="${c[0]}, ${n} lessons"><span class="tile-ic" style="background:${t[1]};color:${t[2]}">${ICON['c'+i]}</span><span class="tile-n">${t[0]}</span><span class="tile-c">${n} lessons</span></button>`;}).join('');
+ return `<section class="home">
+ <div class="home-top"><button type="button" class="round-btn" data-words aria-label="My Words">${ICON.starOn}${fav.length?`<span class="rb-n">${fav.length}</span>`:''}</button><button type="button" class="round-btn" data-all aria-label="All lessons"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg></button></div>
+ <div class="home-hero"><div class="glow"></div><img class="home-logo" src="/icon-512.png" alt="englii" width="220" height="220"><h1 class="home-title">Learn English every day</h1><p class="home-sub">Short lessons on success stories, finance, world cultures and coffee</p><button type="button" class="home-all" data-all>Browse all ${LS.length} lessons</button></div>
+ <nav class="home-dock" aria-label="Categories">${tiles}</nav>
+ </section>`;
+}
 function render(){
  const tabs=[['All Lessons',-1]].concat(CAT.map((c,i)=>[c[0],i])).map(([n,i])=>{const on=(st.view==='list'&&i===st.cat)||(st.view==='lesson'&&i===LS[st.id].c);return `<button type="button" class="tab${on?' on':''}" data-cat="${i}">${n}</button>`;}).join('');
  document.getElementById('tabs').innerHTML=tabs;
  document.getElementById('favc').textContent=fav.length;
- document.getElementById('main').innerHTML=st.view==='lesson'?viewLesson():st.view==='words'?viewWords():viewList();
+ document.body.classList.toggle('is-home',st.view==='home');
+ document.getElementById('main').innerHTML=st.view==='home'?viewHome():st.view==='lesson'?viewLesson():st.view==='words'?viewWords():viewList();
 }
 document.addEventListener('click',e=>{
  const b=e.target.closest('button');if(!b)return;const d=b.dataset;
@@ -438,11 +449,12 @@ document.addEventListener('click',e=>{
  else if(d.open!==undefined)go({view:'lesson',id:+d.open},true);
  else if(d.cat!==undefined)go({view:'list',cat:+d.cat},true);
  else if(d.lvl!==undefined){st.lvl=+d.lvl;render();}
- else if(d.home!==undefined)go({view:'list',cat:-1},true);
+ else if(d.home!==undefined)go({view:'home'},true);
+ else if(d.all!==undefined)go({view:'list',cat:-1},true);
  else if(d.words!==undefined)go({view:'words'},true);
  else if(d.play!==undefined)play();
 });
-function fromHash(){const h=location.hash.slice(1);let m;if((m=h.match(/^lesson-(\d+)$/))&&LS[+m[1]])Object.assign(st,{view:'lesson',id:+m[1]});else if(h==='words')st.view='words';else if((m=h.match(/^cat-(\d)$/))&&CAT[+m[1]])Object.assign(st,{view:'list',cat:+m[1]});else Object.assign(st,{view:'list',cat:-1});}
+function fromHash(){const h=location.hash.slice(1);let m;if((m=h.match(/^lesson-(\d+)$/))&&LS[+m[1]])Object.assign(st,{view:'lesson',id:+m[1]});else if(h==='words')st.view='words';else if((m=h.match(/^cat-(\d)$/))&&CAT[+m[1]])Object.assign(st,{view:'list',cat:+m[1]});else if(h==='lessons')Object.assign(st,{view:'list',cat:-1});else Object.assign(st,{view:'home'});}
 window.addEventListener('hashchange',()=>{hush();st.playing=false;fromHash();render();});
 fromHash();render();
 
