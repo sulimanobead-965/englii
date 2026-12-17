@@ -426,12 +426,13 @@ function viewLesson(){
  <h2 class="rh">Related Lessons</h2><div class="grid">${rel.map(i=>card(i,true)).join('')}</div>`;
 }
 
+const TILE_IMG=["/cat-success.png","/cat-finance.png","/cat-cultures.png","/cat-coffee.png"];
 const TILE=[["Success","linear-gradient(160deg,#e9f6e4,#cfe8c4)","#3f6b2f"],["Finance","linear-gradient(160deg,#e5eefb,#c7daf5)","#244f86"],["Cultures","linear-gradient(160deg,#fbeee0,#f2d6b8)","#8a4f1c"],["Coffee","linear-gradient(160deg,#f3e8dc,#e2cbb0)","#5f3b1c"]];
 function viewHome(){
- const tiles=CAT.map((c,i)=>{const n=LS.filter(L=>L.c===i).length;const t=TILE[i]||[c[0],'#eef2f7','#334'];return `<button type="button" class="tile" data-cat="${i}" aria-label="${c[0]}, ${n} lessons"><span class="tile-ic" style="background:${t[1]};color:${t[2]}">${ICON['c'+i]}</span><span class="tile-n">${t[0]}</span><span class="tile-c">${n} lessons</span></button>`;}).join('');
+ const tiles=CAT.map((c,i)=>{const n=LS.filter(L=>L.c===i).length;const t=TILE[i]||[c[0],'#eef2f7','#334'];return `<button type="button" class="tile" data-cat="${i}" aria-label="${c[0]}, ${n} lessons">${TILE_IMG[i]?`<img class="tile-img" src="${TILE_IMG[i]}" alt="" width="80" height="80">`:`<span class="tile-ic" style="background:${t[1]};color:${t[2]}">${ICON['c'+i]}</span>`}<span class="tile-n">${t[0]}</span><span class="tile-c">${n} lessons</span></button>`;}).join('');
  return `<section class="home">
  <div class="home-top"><button type="button" class="round-btn" data-words aria-label="My Words">${ICON.starOn}${fav.length?`<span class="rb-n">${fav.length}</span>`:''}</button><button type="button" class="round-btn" data-all aria-label="All lessons"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg></button></div>
- <div class="home-hero"><div class="glow"></div><img class="home-logo" src="/icon-512.png" alt="englii" width="220" height="220"><h1 class="home-title">Learn English every day</h1><p class="home-sub">Short lessons on success stories, finance, world cultures and coffee</p><button type="button" class="home-all" data-all>Browse all ${LS.length} lessons</button></div>
+ <div class="home-hero"><div class="glow"></div><img class="home-logo" src="/icon-512.png" alt="englii" width="220" height="220"><h1 class="sr-only">englii — learn English every day</h1><button type="button" class="home-all" data-all>Browse all ${LS.length} lessons</button></div>
  <nav class="home-dock" aria-label="Categories">${tiles}</nav>
  </section>`;
 }

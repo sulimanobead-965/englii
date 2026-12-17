@@ -115,3 +115,9 @@ body.is-home #main{max-width:560px;padding:0 16px}
 @media (prefers-reduced-motion:reduce){.tile-ic{transition:none}}
 body.is-home .wa{top:calc(14px + env(safe-area-inset-top));bottom:auto;right:16px;width:48px;height:48px}
 body.is-home .wa svg{width:26px;height:26px}
+.tile-img{display:block;width:80px;height:80px;max-width:100%;object-fit:contain;filter:drop-shadow(0 6px 10px rgba(20,40,90,.14));transition:transform .15s}
+.tile:active .tile-img{transform:scale(.94)}
+.home-all{margin-top:28px}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media (max-width:360px){.tile-img{width:68px;height:68px}}
+@media (prefers-reduced-motion:reduce){.tile-img{transition:none}}
