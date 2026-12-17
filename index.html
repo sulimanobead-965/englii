@@ -2,9 +2,30 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>englisha — Daily English Lessons</title>
-<meta name="description" content="Short English lessons on success stories, banks and finance, and world cultures, at three levels.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>englii — Daily English Lessons</title>
+<meta name="description" content="Short English lessons on success stories, banks and finance, and world cultures, at three levels, with pronunciation and Arabic translations.">
+<meta name="theme-color" content="#1e3a8a">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="englii">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="englii">
+<meta property="og:title" content="englii — Daily English Lessons">
+<meta property="og:description" content="Short English lessons on success stories, banks and finance, and world cultures, with pronunciation and Arabic translations.">
+<meta property="og:url" content="https://englii.vercel.app/">
+<meta property="og:image" content="https://englii.vercel.app/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="englii — learn English every day">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="englii — Daily English Lessons">
+<meta name="twitter:description" content="Short English lessons with pronunciation and Arabic translations.">
+<meta name="twitter:image" content="https://englii.vercel.app/og.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Noto+Sans+Arabic:wght@400;600&display=swap">
@@ -13,15 +34,19 @@
 <body>
 <header class="top">
 <div class="bar">
-<button type="button" class="brand" data-home><span class="logo">E</span><span class="bn">englisha</span></button>
+<button type="button" class="brand" data-home aria-label="englii home"><img class="logo" src="/icon-192.png" alt="" width="34" height="34"><span class="bn">englii</span></button>
+<div class="actions">
+<button type="button" class="install" id="install" hidden>Install app</button>
 <button type="button" class="mywords" data-words>
 <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9 6.8 19.6l1-5.8L3.5 9.7l5.9-.9z"/></svg>
 My Words (<span id="favc">0</span>)</button>
 </div>
+</div>
 <nav class="nav" aria-label="Categories"><div class="nt">DAILY LESSONS</div><div id="tabs" class="tabs"></div></nav>
 </header>
+<div class="hero-banner"><img src="/banner.jpg" alt="englii — learn English with lessons, listening and discussion" width="1600" height="686"></div>
 <main id="main" class="wrap"></main>
-<footer class="foot"><div class="wrap">englisha — short English lessons on success stories, banks and finance, and world cultures, at three levels.</div></footer>
+<footer class="foot"><div class="wrap">englii — short English lessons on success stories, banks and finance, and world cultures, at three levels.</div></footer>
 <script src="app.js"></script>
 </body>
 </html>

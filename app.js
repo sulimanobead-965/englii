@@ -330,3 +330,10 @@ document.addEventListener('click',e=>{
 function fromHash(){const h=location.hash.slice(1);let m;if((m=h.match(/^lesson-(\d+)$/))&&LS[+m[1]])Object.assign(st,{view:'lesson',id:+m[1]});else if(h==='words')st.view='words';else if((m=h.match(/^cat-(\d)$/))&&CAT[+m[1]])Object.assign(st,{view:'list',cat:+m[1]});else Object.assign(st,{view:'list',cat:-1});}
 window.addEventListener('hashchange',()=>{hush();st.playing=false;fromHash();render();});
 fromHash();render();
+
+/* ---------- app install & offline ---------- */
+if('serviceWorker' in navigator){window.addEventListener('load',()=>{navigator.serviceWorker.register('/sw.js').catch(()=>{});});}
+let deferredInstall=null;const installBtn=document.getElementById('install');
+window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferredInstall=e;if(installBtn)installBtn.hidden=false;});
+if(installBtn)installBtn.addEventListener('click',async()=>{if(!deferredInstall)return;deferredInstall.prompt();try{await deferredInstall.userChoice;}catch(e){}deferredInstall=null;installBtn.hidden=true;});
+window.addEventListener('appinstalled',()=>{if(installBtn)installBtn.hidden=true;});

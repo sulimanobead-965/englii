@@ -1,10 +1,10 @@
 *{box-sizing:border-box}
 body{margin:0;background:#f1f1f1;color:#3d3d3d;font-family:'Open Sans','Noto Sans Arabic',sans-serif;font-size:15px;-webkit-text-size-adjust:100%}
 button{font-family:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}
-.top{background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.12);position:sticky;top:0;z-index:5}
+.top{background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.12);position:sticky;top:0;z-index:5;padding-top:env(safe-area-inset-top)}
 .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 16px;border-bottom:1px solid #eee}
 .brand{display:flex;align-items:center;gap:8px;border:0;background:none;padding:0;min-height:44px}
-.logo{width:30px;height:30px;border-radius:50%;background:#2b7bb9;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700}
+.logo{width:34px;height:34px;border-radius:9px;display:block}
 .bn{font-size:22px;font-weight:700;color:#2b2b2b}
 .mywords{display:flex;align-items:center;gap:6px;min-height:40px;padding:0 14px;border-radius:20px;border:0;background:#eef5fb;color:#1d5a8a;font-weight:600;font-size:14px}
 .nav{display:flex;flex-wrap:wrap;align-items:center;gap:0 14px;padding:4px 16px}
@@ -74,3 +74,12 @@ button{font-family:inherit;cursor:pointer;-webkit-tap-highlight-color:transparen
  .pic{display:none}.nt{font-size:17px}
 }
 @media (max-width:420px){.grid{grid-template-columns:1fr}}
+
+.actions{display:flex;align-items:center;gap:8px}
+.install{min-height:40px;padding:0 14px;border-radius:20px;border:1px solid #2b7bb9;background:#fff;color:#1d5a8a;font-weight:600;font-size:14px}
+.install[hidden]{display:none}
+.hero-banner{max-width:850px;margin:12px auto 0;padding:0 12px}
+.hero-banner img{display:block;width:100%;height:auto;border-radius:6px;box-shadow:0 1px 3px rgba(0,0,0,.12)}
+.foot{padding-bottom:env(safe-area-inset-bottom)}
+@media (display-mode:standalone){.install{display:none!important}}
+@media (max-width:420px){.bn{font-size:20px}.mywords{padding:0 10px;font-size:13px}.install{padding:0 10px;font-size:13px}}
