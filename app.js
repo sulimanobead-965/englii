@@ -259,6 +259,10 @@ q:["Why might the law treat civil and commercial debts differently?","What is th
 f:["Should the law protect borrowers more than lenders?","How does Kuwaiti law compare with the laws in other countries you know?","Is a fixed legal rate of seven percent fair today?","Should ordinary people learn the basics of commercial law?","How do Islamic banks in Kuwait fit into this legal system?"]}
 );
 
+
+/* ---------- daily lessons (content.js) ---------- */
+if(typeof EXTRA!=='undefined'){Object.assign(V,EXTRA.words||{});Object.assign(F,EXTRA.forms||{});(EXTRA.lessons||[]).forEach(l=>LS.push(l));}
+
 /* ---------- app ---------- */
 const ICON={
 c0:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg>',
@@ -284,11 +288,12 @@ function play(){const s=window.speechSynthesis;if(!s)return;s.cancel();if(st.pla
 
 function toks(s){return s.split(' ').map(w=>{const k=key(w);if(!k)return esc(w);const on=fav.includes(k);return `<button type="button" class="w${on?' on':''}" data-tog="${k}" aria-label="${on?'Remove':'Save'} ${k}">${esc(w)}</button>`;}).join(' ');}
 function badge(l){return `<span class="badge" style="${LEV[l][2]}">${LEV[l][1]}</span><span class="lvl">${LEV[l][0]}</span>`;}
-function card(i,small){const L=LS[i];return `<button type="button" class="card" data-open="${i}"><span class="band${small?' sm':''}" style="${CAT[L.c][1]}">${small?'':ICON['c'+L.c]}</span><span class="cb"><span class="ct">${esc(L.t)}</span>${small?'':`<span class="cn">${CAT[L.c][0]}</span>`}<span class="bl">${badge(L.l)}</span></span></button>`;}
+function fmtDate(d){try{return new Date(d+'T12:00:00').toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'});}catch(e){return d;}}
+function card(i,small){const L=LS[i];return `<button type="button" class="card" data-open="${i}"><span class="band${small?' sm':''}" style="${CAT[L.c][1]}">${small?'':ICON['c'+L.c]}</span><span class="cb"><span class="ct">${esc(L.t)}</span>${small?'':`<span class="cn">${CAT[L.c][0]}${L.d?' · '+fmtDate(L.d):''}</span>`}<span class="bl">${badge(L.l)}</span></span></button>`;}
 function wordRow(k){const e=V[k];return `<div class="fr"><button type="button" class="spk round" data-say="${k}" aria-label="Play pronunciation">${ICON.spk}</button><div class="fm"><div class="fl"><span class="vw">${k}</span><b class="ipa">${e[0]}</b><span class="pos sm">${POS[e[1]]||e[1]}</span></div><div class="def">${esc(e[3])}</div><div class="ar" dir="rtl">${esc(e[2])}</div></div><button type="button" class="icon" data-tog="${k}" aria-label="Remove from My Words">${ICON.x}</button></div>`;}
 
 function viewList(){
- const idx=LS.map((x,i)=>i).filter(i=>(st.cat<0||LS[i].c===st.cat)&&(st.lvl<0||LS[i].l===st.lvl));
+ const idx=LS.map((x,i)=>i).filter(i=>(st.cat<0||LS[i].c===st.cat)&&(st.lvl<0||LS[i].l===st.lvl)).sort((x,y)=>((LS[y].d||'')+String(y).padStart(5,'0'))<((LS[x].d||'')+String(x).padStart(5,'0'))?-1:1);
  const filters=[['All levels',-1]].concat(LEV.map((l,i)=>[l[0],i])).map(([n,i])=>`<button type="button" class="pill${i===st.lvl?' on':''}" data-lvl="${i}">${n}</button>`).join('');
  return `<section class="box head"><div class="crumb">Lessons</div><h1>${st.cat<0?'All Lessons':CAT[st.cat][0]}</h1><p class="sub">${st.cat<0?'Success stories, banks and finance, and world cultures.':CAT[st.cat][2]}</p><div class="pills" role="group" aria-label="Level">${filters}</div></section>
  ${idx.length?'':'<p class="sub pad">No lessons match this filter yet.</p>'}<div class="grid">${idx.map(i=>card(i)).join('')}</div>`;
@@ -302,7 +307,7 @@ function viewLesson(){
  const vocab=L.v.map(k=>{const e=V[k];const on=fav.includes(k);const x=e[4]||['',''];return `<div class="vr"><div class="vl"><div class="vh"><span class="vw">${k}</span><button type="button" class="spk" data-say="${k}" aria-label="Play pronunciation">${ICON.spk}</button></div><div class="vh"><span class="pos">${POS[e[1]]||e[1]}</span><button type="button" class="icon star${on?' on':''}" data-tog="${k}" aria-label="${on?'Remove from':'Save to'} My Words">${on?ICON.starOn:ICON.starOff}</button></div></div><div class="vd"><div class="def"><b class="ipa">${e[0]}</b> ${esc(e[3])}</div><div class="ar" dir="rtl">${esc(e[2])}</div><div class="exs">${esc(x[0])}<b>${k}</b>${esc(x[1])}</div></div></div>`;}).join('');
  const qs=a=>a.map((s,i)=>`<div class="q"><span>${i+1}.</span><div>${toks(s)}</div></div>`).join('');
  const rel=LS.map((x,i)=>i).filter(i=>i!==st.id&&LS[i].c===L.c);
- return `<section class="box head hero"><div class="hm"><div class="crumb"><button type="button" class="lk" data-home>Lessons</button> / <button type="button" class="lk" data-cat="${L.c}">${CAT[L.c][0]}</button></div><h1>${esc(L.t)}</h1><div class="bl">${badge(L.l)}</div></div><div class="pic" style="${CAT[L.c][1]}">${ICON['c'+L.c]}</div></section>
+ return `<section class="box head hero"><div class="hm"><div class="crumb"><button type="button" class="lk" data-home>Lessons</button> / <button type="button" class="lk" data-cat="${L.c}">${CAT[L.c][0]}</button></div><h1>${esc(L.t)}</h1>${L.d?`<div class="date">${fmtDate(L.d)}</div>`:''}<div class="bl">${badge(L.l)}</div></div><div class="pic" style="${CAT[L.c][1]}">${ICON['c'+L.c]}</div></section>
  <section class="box ex">${exHead(1,'Vocabulary','Repeat each word, definition, and example sentence. Tap the star to save a word.')}<div class="tbl">${vocab}</div></section>
  <section class="box ex">${exHead(2,'Article','Read the article aloud. Tap any dotted word to save it to My Words.')}<div class="player"><button type="button" class="playb" data-play aria-label="${st.playing?'Stop':'Listen to the article'}">${st.playing?ICON.stop:ICON.play}</button><div><div class="pl1">AI Generated Audio</div><div class="pl2">${st.playing?'Stop':'Listen to the article'}</div></div><div class="track"></div></div><div class="at">${esc(L.t)}</div>${L.p.map(p=>`<p class="para">${toks(p)}</p>`).join('')}</section>
  <section class="box ex">${exHead(3,'Discussion','Have a discussion based on the following questions.')}${qs(L.q)}</section>

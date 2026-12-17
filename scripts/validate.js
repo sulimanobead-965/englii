@@ -1,0 +1,62 @@
+// Checks every lesson before publishing. Usage: node scripts/validate.js
+const fs = require('fs');
+const path = require('path');
+const vm = require('vm');
+const root = path.join(__dirname, '..');
+
+const app = fs.readFileSync(path.join(root, 'app.js'), 'utf8');
+const content = fs.readFileSync(path.join(root, 'content.js'), 'utf8');
+const dataPart = app.split('/* ---------- app ----------')[0];
+const ctx = {};
+vm.createContext(ctx);
+vm.runInContext((content + '\n' + dataPart + '\n;this.__d={V,F,LS,CAT,LEV,EXTRA};').replace(/^const /gm, 'var '), ctx);
+const { V, F, LS, CAT, EXTRA } = ctx.__d;
+
+const errors = [];
+const warn = [];
+const titles = new Set();
+const key = w => { const c = w.toLowerCase().replace(/[^a-z'-]/g, '').replace(/^['-]+|['-]+$/g, '').replace(/'s$/, ''); return V[c] ? c : F[c]; };
+
+for (const [k, e] of Object.entries(EXTRA.words || {})) {
+  if (!Array.isArray(e) || e.length < 4) errors.push(`word "${k}": must be [ipa, pos, arabic, definition, [before, after]?]`);
+  else {
+    if (!/^\/.+\/$/.test(e[0])) errors.push(`word "${k}": IPA must look like /.../`);
+    if (!['n.', 'v.', 'adj.', 'adv.'].includes(e[1])) errors.push(`word "${k}": pos must be n. v. adj. or adv.`);
+    if (!/[\u0600-\u06FF]/.test(e[2])) errors.push(`word "${k}": Arabic translation missing`);
+    if (k !== k.toLowerCase()) errors.push(`word "${k}": key must be lowercase`);
+  }
+}
+for (const [f, k] of Object.entries(EXTRA.forms || {})) if (!V[k]) errors.push(`form "${f}" points to missing word "${k}"`);
+
+LS.forEach((L, i) => {
+  const id = `lesson ${i} "${L.t}"`;
+  if (titles.has(L.t)) errors.push(`${id}: duplicate title`);
+  titles.add(L.t);
+  if (!CAT[L.c]) errors.push(`${id}: bad category ${L.c}`);
+  if (![0, 1, 2].includes(L.l)) errors.push(`${id}: bad level ${L.l}`);
+  const isDaily = i >= LS.length - (EXTRA.lessons || []).length;
+  if (isDaily) {
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(L.d || '')) errors.push(`${id}: daily lesson needs d: "YYYY-MM-DD"`);
+    if (!L.src) errors.push(`${id}: daily lesson needs src (where the facts came from)`);
+    const words = L.p.join(' ').split(/\s+/).length;
+    const min = [170, 240, 280][L.l];
+    if (L.p.length < 7) errors.push(`${id}: needs at least 7 paragraphs (has ${L.p.length})`);
+    if (words < min) errors.push(`${id}: too short for its level (${words} words, need ${min}+)`);
+    if (L.q.length !== 5 || L.f.length !== 5) errors.push(`${id}: needs exactly 5 discussion and 5 further-discussion questions`);
+    if (L.v.length < 4 || L.v.length > 6) errors.push(`${id}: needs 4-6 vocabulary words`);
+  }
+  const text = (L.p.join(' ') + ' ' + L.q.join(' ') + ' ' + L.f.join(' ')).split(/\s+/);
+  const used = new Set(text.map(key).filter(Boolean));
+  for (const k of L.v) {
+    if (!V[k]) errors.push(`${id}: vocabulary "${k}" is not in the dictionary`);
+    else {
+      if (!used.has(k)) errors.push(`${id}: vocabulary "${k}" does not appear in the article or questions`);
+      if (isDaily && (!V[k][3] || !V[k][4])) errors.push(`${id}: vocabulary "${k}" needs a definition and an example sentence`);
+    }
+  }
+  if (!Array.isArray(L.p) || L.p.some(p => typeof p !== 'string' || !p.trim())) errors.push(`${id}: empty paragraph`);
+});
+
+if (warn.length) console.log(warn.join('\n'));
+if (errors.length) { console.error('FAILED\n' + errors.join('\n')); process.exit(1); }
+console.log(`OK: ${LS.length} lessons (${(EXTRA.lessons || []).length} daily), ${Object.keys(V).length} dictionary words`);

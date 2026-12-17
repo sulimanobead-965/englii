@@ -1,0 +1,51 @@
+# Daily lessons — how the automation adds content
+
+The site is static: `index.html`, `style.css`, `app.js` (built-in lessons, dictionary, app code) and
+`content.js` (daily lessons). Every push to `main` deploys to https://englii.vercel.app via Vercel.
+
+## Rules
+- Add new lessons ONLY to the end of `EXTRA.lessons` in `content.js`. Never reorder, edit or delete
+  existing lessons: lesson links (`#lesson-N`) depend on their position.
+- New dictionary words go in `EXTRA.words`; plural/past forms go in `EXTRA.forms` (`"banks": "bank"`).
+  Do not re-add a word that already exists in `app.js` or `content.js`.
+- Write every article in your own words. Never copy sentences from news sites or books. Facts only,
+  checked against the sources you list in `src`. No quotes longer than a few words.
+- Keep topics educational and neutral: no elections, partisan politics, crime, war, religion debates,
+  medical advice or investment advice.
+- Run `node scripts/validate.js` and fix every error before committing.
+
+## Categories (`c`) and levels (`l`)
+| c | Category | Topics |
+|---|----------|--------|
+| 0 | Success Stories | the history of well-known companies and founders, and company news (new products, anniversaries, expansions) |
+| 1 | Banks & Finance | how banks, central banks, Islamic finance, payments, savings, insurance and markets work; financial news explained simply; history of money and interest |
+| 2 | World Cultures | food, festivals, customs, languages, architecture and traditions around the world, including the Gulf and Kuwait |
+
+| l | Level | Badge | Length |
+|---|-------|-------|--------|
+| 0 | Beginner | 3 | 7–8 short paragraphs, 170+ words, simple sentences |
+| 1 | Intermediate | 5 | 8 paragraphs, 240+ words |
+| 2 | Advanced | 7 | 8–9 paragraphs, 280+ words |
+
+## Lesson format
+```js
+{
+  c: 1, l: 1, d: "2026-12-18",
+  t: "Title in English, Title Case",
+  src: "Based on reporting by Reuters and the Central Bank of Kuwait website.",
+  p: ["Paragraph 1", "Paragraph 2", "..."],
+  v: ["word1", "word2", "word3", "word4"],          // 4-6 words that appear in the text
+  q: ["Discussion question 1", "... 5 total"],
+  f: ["Further discussion question 1", "... 5 total"]
+}
+```
+
+## Dictionary entry format
+```js
+words: {
+  liquidity: ["/lɪˈkwɪdəti/", "n.", "السيولة", "how easily something can be turned into cash",
+              ["Banks must keep enough ", " to pay their customers."]]
+}
+```
+`[IPA, part of speech (n. v. adj. adv.), Arabic translation, simple English definition, [text before, text after]]`.
+The example sentence is shown as before + **word** + after.

@@ -83,3 +83,4 @@ button{font-family:inherit;cursor:pointer;-webkit-tap-highlight-color:transparen
 .foot{padding-bottom:env(safe-area-inset-bottom)}
 @media (display-mode:standalone){.install{display:none!important}}
 @media (max-width:420px){.bn{font-size:20px}.mywords{padding:0 10px;font-size:13px}.install{padding:0 10px;font-size:13px}}
+.date{color:#6b6b6b;font-size:17px;font-weight:600;margin-bottom:6px}
