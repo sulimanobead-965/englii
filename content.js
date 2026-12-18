@@ -452,6 +452,106 @@ const EXTRA = {
         "Every decision has a ",
         "."
       ]
+    ],
+    "passion": [
+      "/ˈpæʃn/",
+      "n.",
+      "شغف",
+      "a very strong interest in or love for something",
+      [
+        "Her ",
+        " for music started when she was a child."
+      ]
+    ],
+    "repository": [
+      "/rɪˈpɒzətri/",
+      "n.",
+      "مستودع (للكود)",
+      "a place where the files and history of a software project are stored",
+      [
+        "Every change is saved in the project's ",
+        "."
+      ]
+    ],
+    "deploy": [
+      "/dɪˈplɔɪ/",
+      "v.",
+      "ينشر (موقعاً أو تطبيقاً)",
+      "to put a website or app online so people can use it",
+      [
+        "The team will ",
+        " the new version tonight."
+      ]
+    ],
+    "connector": [
+      "/kəˈnektə(r)/",
+      "n.",
+      "موصّل",
+      "a link that lets one program read from and work inside another",
+      [
+        "With a ",
+        ", the assistant can open my files directly."
+      ]
+    ],
+    "iterate": [
+      "/ˈɪtəreɪt/",
+      "v.",
+      "يكرّر ويحسّن",
+      "to repeat a process many times, improving the result each time",
+      [
+        "Good designers ",
+        " until the product feels right."
+      ]
+    ],
+    "veto": [
+      "/ˈviːtəʊ/",
+      "n.",
+      "حق النقض (الفيتو)",
+      "the right to stop a decision even if others agree with it",
+      [
+        "The manager used her ",
+        " to block the plan."
+      ]
+    ],
+    "safeguard": [
+      "/ˈseɪfɡɑːd/",
+      "n.",
+      "ضمانة، وسيلة حماية",
+      "something that protects against harm or loss",
+      [
+        "A strong password is a simple ",
+        "."
+      ]
+    ],
+    "volatile": [
+      "/ˈvɒlətaɪl/",
+      "adj.",
+      "متقلّب",
+      "likely to change suddenly and by large amounts",
+      [
+        "Prices in a ",
+        " market can fall very quickly."
+      ]
+    ],
+    "discipline": [
+      "/ˈdɪsəplɪn/",
+      "n.",
+      "انضباط",
+      "the ability to follow rules and a plan, even when it is hard",
+      [
+        "Saving money takes ",
+        " and patience."
+      ]
+    ],
+    "momentum": [
+      "/məˈmentəm/",
+      "n.",
+      "زخم",
+      "the force that keeps something moving in the same direction",
+      [
+        "The coin's price gained ",
+        " after the news."
+      ]
     ]
   },
   "forms": {
@@ -475,7 +575,14 @@ const EXTRA = {
     "trained": "train",
     "training": "train",
     "tokens": "token",
-    "consequences": "consequence"
+    "consequences": "consequence",
+    "repositories": "repository",
+    "deployed": "deploy",
+    "deploys": "deploy",
+    "connectors": "connector",
+    "iterating": "iterate",
+    "safeguards": "safeguard",
+    "passions": "passion"
   },
   "lessons": [
     {
@@ -858,6 +965,92 @@ const EXTRA = {
         "Is it more important for AI to be accurate or to be explainable?",
         "How would you decide whether an AI tool is reliable enough for your work?",
         "Will people become too dependent on AI in the next ten years?"
+      ]
+    },
+    {
+      "c": 5,
+      "l": 2,
+      "d": "2026-12-18",
+      "a": [
+        "robot",
+        "tablet"
+      ],
+      "t": "From Ideas to Apps: How I Build with AI",
+      "src": "Written by Sulaiman about his own projects; facts from the projects' public pages and GitHub repositories.",
+      "p": [
+        "My name is Sulaiman. I am not a professional programmer, but I have always had a passion for technology. When AI tools became able to write real, working code, I saw a chance to turn ideas I had carried for years into apps that people can actually use.",
+        "My first big project was Mashro3i (mashro3i.app), an app for following the costs of building a house. It keeps a table of costs by category, a budget with obligations to contractors and suppliers, what has been paid and what is still due, and reports with 3D charts that can be exported to PDF or Excel. AI can even read an invoice from a simple photo. I built it with Lovable, which also gave me its domain.",
+        "AIMIN (aimin.app) is a library of decisions, academic studies and legal research. You can upload PDF or Word files, and the app pulls out the text and the decisions inside them automatically. It has a smart search that understands meaning, not just keywords, plus an articles section, a forum and email alerts. It was also built with Lovable, and its domain came from Lovable too.",
+        "I also enjoy building games. Tycoon (kuwait-tycoon.vercel.app) is a board game like Monopoly, set on a map of Kuwait. Players choose a Kuwaiti character such as the falconer, the pearl diver or the coffee maker, and an electronic draw replaces the dice. They buy areas, build from houses up to malls, and can play online with friends using an invite code. Claude wrote it. Al-Muhafiz (almohafez.vercel.app) is a 3D city-builder like SimCity: you lay roads, plan homes and shops, supply power and desalinated water, and face sandstorms and blackouts. Its first version was made with Grok's app builder. Finally, englii (englii.vercel.app), the site you are reading now, helps people learn English every day.",
+        "How do these projects go online? I describe the idea in plain words and attach a picture of a design I like. Then I ask for three different designs and pick one. The code goes into a GitHub repository, which saves every change, so nothing is ever lost. I link the repository to Vercel once, and after that every update is deployed automatically in about a minute, on a free vercel.app address. Each site can also be installed on a phone like an app.",
+        "From experience, Claude is the best programmer: it writes the code, tests it, finds its own mistakes and publishes the result. For visual work I use other tools. Gemini, Grok and ChatGPT are stronger at images, icons, banners and video, and many icons on this site came from them. For sound I use ElevenLabs. I write a script, choose a voice from its library or use a copy of my own voice in my Kuwaiti dialect, and add vowel marks to difficult words so they are pronounced correctly. It can even turn a still photo into a talking video.",
+        "The most powerful step was building a connector for Mashro3i and AIMIN. A connector lets Claude work inside the app directly. I copy its link from the app's settings page and add it to Claude as a custom connector. After that, I hardly open the apps. For Mashro3i, I send a photo of an invoice and say \"add it\", and Claude reads the amount, date and item, chooses the category and records it. I can also ask it to log a payment or tell me how much is left to pay.",
+        "For AIMIN, I manage the whole site from a conversation, as if I had an editorial team. I ask Claude to assign agents: one writes an article, another adds a group of decisions, another improves the wording, and an independent reviewer checks the sources before anything is published. The app stores the data, and Claude becomes the place where I work.",
+        "A few skills make all of this possible: scheduled tasks that run by themselves every morning, agents that share a big job, connectors to my services, and saved skills for repeated work such as video editing. My advice is simple: be specific, send examples, set clear rules, iterate, and always review the result. AI makes mistakes, but with a human checking its work, one person can build what used to need a whole team."
+      ],
+      "v": [
+        "passion",
+        "repository",
+        "deploy",
+        "connector",
+        "iterate"
+      ],
+      "q": [
+        "What is Sulaiman's passion, and how did AI help him follow it?",
+        "What can people do with Mashro3i and AIMIN?",
+        "How is Tycoon different from a normal Monopoly game?",
+        "Why does Sulaiman use different AI tools for code, images and sound?",
+        "How does a connector change the way Sulaiman uses his apps?"
+      ],
+      "f": [
+        "Do you have an idea for an app? What would it do?",
+        "Would you trust an AI to add invoices or articles for you? Why or why not?",
+        "Why is it important to review the work that AI produces?",
+        "Which AI tools have you used, and what were they good at?",
+        "Do you think one person with AI can really replace a team? Explain."
+      ]
+    },
+    {
+      "c": 5,
+      "l": 2,
+      "d": "2026-12-18",
+      "a": [
+        "robot",
+        "chart"
+      ],
+      "t": "Building a Team of AI Trading Agents",
+      "src": "Written by Sulaiman about his own projects; facts from the projects' public pages and GitHub repositories.",
+      "p": [
+        "One of my most exciting experiments was building a small \"company\" of AI agents that trade cryptocurrencies on an exchange. My goal was not quick profit. I wanted to find out whether agents could follow a disciplined, well-documented process. I used only a very small amount of money, and this is a learning project, not investment advice.",
+        "I began with a simple program that traded a single coin using moving averages and the RSI indicator. Before risking money, I tested it on past data with different settings and time frames. The results were losing ones, and that taught me my first lesson: test before you trade.",
+        "Next, the program learned to scan the 30 most liquid coins, look for \"momentum breakouts\" and enter the strongest ones. I gave it strict limits: a small number of trades with small amounts, a maximum daily loss and a maximum holding time.",
+        "Running it on my own computer took several careful steps. I installed Python on my Mac and learned to start the program with simple commands in Terminal. In my exchange account I created an API key with trading permission only, and I switched off withdrawals, so even if the key leaked, nobody could take the money out. The key lives in a private file on my computer; it is never uploaded to GitHub or sent in a chat. The program first runs in a practice mode with pretend orders and real prices. Because it stops when the computer sleeps, I start it with a command that keeps the Mac awake, keep the charger plugged in and the lid open, and added a script that restarts it automatically. I also moved the stop-loss order onto the exchange itself, an important safeguard that protects every trade even if my computer is switched off.",
+        "Then I replaced the single program with a team of six agents: breakout, market, trend, volume, momentum and risk. A coin could be bought only after a clear breakout and votes from at least three of four agents, and the market agent had a veto whenever Bitcoin fell sharply. Later I added committees and an investment manager I named Abdulmohsen, who stated his view of the market with a confidence level and made the final call.",
+        "The records were honest with me. Most trades ended at the stop-loss, and the average trade was a small loss. So instead of patching the system, I changed the policy completely. In the \"momentum rotation\" policy, the team meets every four hours. One agent ranks coins by their seven-day performance, a gatekeeper removes stablecoins and newly listed coins, and a market watcher blocks all buying while Bitcoin is below its 20-day average. A risk officer manages trailing stops and a safety switch that halts everything if the portfolio falls too far from its peak.",
+        "In the current version, 17 agents watch a basket of 30 coins every minute, and each has a name and a speciality: trend readers, momentum meters, liquidity scouts, a market guard, a breakout hunter and analysts for indicators such as MACD, Bollinger Bands and ADX. Abdulmohsen's role has now passed to me as team leader with the final decision. Responsibilities are clearly separated: decision-holders can approve a purchase, advisers only give their opinion, and selling agents specialise in taking profit. A dashboard shows each agent's opinion, how often it agreed or refused, and the disagreements in each meeting.",
+        "A scheduled task reads the logs every hour and sends me a short report: Is the program running? What did the team decide? Which trades and errors happened?",
+        "What did I learn? Clear roles, written rules and automatic risk limits matter more than the smartest predictions. Changing a policy based on the records is better than holding on to it. Agents can be disciplined, but crypto markets are volatile and impossible to predict."
+      ],
+      "v": [
+        "momentum",
+        "veto",
+        "safeguard",
+        "discipline",
+        "volatile"
+      ],
+      "q": [
+        "Why did Sulaiman test his first program on past data before using real money?",
+        "Why did he switch off withdrawals on his API key?",
+        "What steps did he take to keep the program running on his Mac?",
+        "What was the market agent's veto, and why was it useful?",
+        "Why did he change the policy instead of patching the old system?"
+      ],
+      "f": [
+        "Why do you think clear roles are important in a team, human or AI?",
+        "Would you let AI agents manage your money? Why or why not?",
+        "What safeguards do you use to protect your accounts online?",
+        "Is discipline more important than intelligence when making decisions? Explain.",
+        "Why are some markets so volatile?"
       ]
     }
   ]
