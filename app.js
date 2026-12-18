@@ -445,12 +445,12 @@ function viewHome(){
  const tiles=CAT.map((c,i)=>{const n=LS.filter(L=>L.c===i).length;const t=TILE[i]||[c[0],'#eef2f7','#334'];return `<button type="button" class="tile" data-cat="${i}" aria-label="${c[0]}, ${n} lessons">${TILE_IMG[i]?`<img class="tile-img" src="${TILE_IMG[i]}" alt="" width="80" height="80">`:`<span class="tile-ic" style="background:${t[1]};color:${t[2]}">${ICON['c'+i]}</span>`}<span class="tile-n">${t[0]}</span><span class="tile-c">${n} lessons</span></button>`;}).join('');
  const ti=newestIdx()[0],T=LS[ti];
  return `<section class="home">
- <div class="home-top"><div class="hs"><label class="sr-only" for="hsearch">Search lessons</label><span class="hs-ic">${IC_SEARCH}</span><input id="hsearch" class="hs-in" type="search" placeholder="Search ${LS.length} lessons" autocomplete="off" enterkeyhint="search"><div id="hres" class="hres" hidden></div></div></div>
- <div class="home-hero"><div class="glow"></div><img class="home-logo" src="/icon-512.png" alt="englii" width="220" height="220"><h1 class="sr-only">englii — learn English every day</h1></div>
+ <div class="home-top"><button type="button" class="round-btn" data-words aria-label="My Words">${ICON.starOn}${fav.length?`<span class="rb-n">${fav.length}</span>`:''}</button><button type="button" class="round-btn" data-all aria-label="All lessons"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg></button></div>
+ <div class="hs"><label class="sr-only" for="hsearch">Search lessons</label><span class="hs-ic">${IC_SEARCH}</span><input id="hsearch" class="hs-in" type="search" placeholder="Search ${LS.length} lessons" autocomplete="off" enterkeyhint="search"><div id="hres" class="hres" hidden></div></div>
+ <div class="home-hero"><img class="home-banner" src="/home-banner.jpg" alt="englii" width="1200" height="514"><h1 class="sr-only">englii — learn English every day</h1></div>
  <button type="button" class="today" data-open="${ti}"><span class="today-pic">${cover(T,'today')}</span><span class="today-b"><span class="today-k">Today's lesson · ${(TILE[T.c]||CAT[T.c])[0]}</span><span class="today-t">${esc(T.t)}</span><span class="today-go">Start lesson <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span></button>
  <nav class="home-dock" aria-label="Categories">${tiles}</nav>
- </section>
- <nav class="bnav" aria-label="Main"><button type="button" class="bn on" data-home aria-current="page">${IC_HOME}<span>Home</span></button><button type="button" class="bn" data-all>${IC_BOOK}<span>Lessons</span></button><button type="button" class="bn" data-words>${ICON.starOn}<span>My Words</span>${fav.length?`<span class="rb-n">${fav.length}</span>`:''}</button><a class="bn" href="https://wa.me/96597815582?text=${encodeURIComponent('Hello! Could you please help me with something on the englii website?')}" target="_blank" rel="noopener">${IC_CHAT}<span>Help</span></a></nav>`;
+ </section>`;
 }
 document.addEventListener('input',e=>{if(e.target.id==='hsearch')renderHits(e.target.value);});
 function render(){
