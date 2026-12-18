@@ -11,8 +11,11 @@ The site is static: `index.html`, `style.css`, `app.js` (built-in lessons, dicti
   Do not re-add a word that already exists in `app.js` or `content.js`.
 - Write every article in your own words. Never copy sentences from news sites or books. Facts only,
   checked against the sources you list in `src`. No quotes longer than a few words.
-- Keep topics educational and neutral: no elections, partisan politics, crime, war, religion debates,
-  medical advice or investment advice.
+- NO POLITICS AT ALL (the owner's firm rule). Never write about politics, governments, rulers, royal families,
+  parliaments, elections, political movements, national/independence days' political history, wars, conflicts,
+  sanctions or diplomatic relations — above all anything political about Kuwait or any Arab country. Do not mention
+  rulers or political figures even in passing; a lesson about a celebration covers its customs only.
+- Also avoid crime, religious debates, medical advice and investment advice.
 - Run `node scripts/validate.js` and fix every error before committing.
 
 ## Categories (`c`) and levels (`l`)

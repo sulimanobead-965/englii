@@ -124,9 +124,9 @@ const EXTRA = {
       "t": "Qatar National Day: Flags, Falcons and Old Traditions",
       "src": "Based on information from Visit Qatar, Qatar Living and Wikipedia.",
       "p": [
-        "Today, 18 December, is Qatar National Day. People in Qatar celebrate it every year. It is also called Founder's Day. Many streets and homes are full of maroon and white flags.",
-        "The date comes from history. On 18 December 1878, Sheikh Jassim bin Mohammed Al Thani became the ruler after his father. People remember him as the founder who brought the country together.",
-        "In the past, Qatar had its national day in September. In 2007, the date moved to 18 December. Now it is a public holiday, and most people do not go to work or school.",
+        "Today, 18 December, is Qatar National Day. People in Qatar celebrate it every year with music, food and family visits. Many streets and homes are full of maroon and white flags and decorations.",
+        "Children often wear traditional clothes on this day. Many boys wear a white thobe, and many girls wear colorful dresses. Families take photos together and share them with relatives.",
+        "It is a public holiday, so most people do not go to work or school. Families have time to visit relatives, share big meals and enjoy the cool winter weather.",
         "Before the big day, there is a festival called Darb Al Saai. Its name means \"the path of the messenger.\" This year, it opened on 10 December in Umm Salal, near Doha. It runs every day until 19 December. Families visit it to learn about the old way of life.",
         "At the festival, children can see camels and learn about life in the desert. At Katara Cultural Village, people can also watch falcons. Qatar has an old kind of weaving called Al Sadu, too. People weave sheep's wool and camel and goat hair to make cloth for desert life. Guests often drink Arabic coffee from a dallah, with dates.",
         "Many people enjoy a group dance called the ardah. The dancers stand in two rows that face each other. They move to the sound of drums, and people say or sing old poems.",
@@ -142,7 +142,7 @@ const EXTRA = {
       ],
       "q": [
         "What date is Qatar National Day?",
-        "What happened on 18 December 1878?",
+        "How do families in Qatar spend the holiday?",
         "What does the name Darb Al Saai mean?",
         "What can people see at Darb Al Saai and at Katara Cultural Village?",
         "What did people do with dhows before oil and gas?"

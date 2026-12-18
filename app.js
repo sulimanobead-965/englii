@@ -110,7 +110,7 @@ f:["Should children learn about money at school?","What is the best way to save 
 "During a financial crisis, a central bank can also lend emergency money to banks that are in trouble, helping to prevent panic and protect the wider economy."],
 v:["stable","inflation","supervise","depositor"],
 q:["Do you know the name of your country's central bank?","Have you noticed prices rising recently? Which ones?","Why is it important to keep prices stable?","Would higher interest rates change how you spend money?","Why do you think people sometimes panic during a financial crisis?"],
-f:["Should central banks be independent from governments?","How does inflation affect young people?","Is it better to save or to spend when prices are rising?","Would you trust a digital currency issued by a central bank?","What did you learn about money from this article?"]},
+f:["Why do you think central banks do not serve ordinary customers?","How does inflation affect young people?","Is it better to save or to spend when prices are rising?","Would you trust a digital currency issued by a central bank?","What did you learn about money from this article?"]},
 {c:1,l:2,t:"Islamic Banking: Understanding Murabaha",p:[
 "Islamic banking has grown from a niche sector into a significant part of the global financial system, with banks in the Gulf, Malaysia and beyond offering products designed to comply with Islamic law, or sharia.",
 "In Kuwait, Kuwait Finance House, founded in 1977, was among the first Islamic banks in the region, and Islamic banks now hold a large share of the country's banking market.",
@@ -152,14 +152,14 @@ f:["Should visitors always follow local customs?","How have greetings changed in
 "In Kuwait, the diwaniya is far more than a sitting room; it is an institution where men gather in the evenings to drink tea and coffee, exchange news and debate everything from business to sport.",
 "The word refers both to the gathering and to the room where it takes place, usually a reception area attached to a family home, often with its own entrance for guests.",
 "Historically, diwaniyas played a practical role in a society built on pearl diving and sea trade. Merchants and community leaders used them to negotiate deals, settle disputes and organize voyages.",
-"Over time, they also became influential in political life. In 1989 and 1990, for example, gatherings known as the Monday diwaniyas brought together citizens calling for the return of parliament.",
-"Today, candidates in parliamentary elections routinely tour diwaniyas to meet voters, and officials often visit them to hear public opinion directly.",
+"Over time, they also became influential in social life. Neighbours, relatives and friends meet there to share family news, such as weddings, new babies and travel plans, so that no one in the community feels forgotten.",
+"Young men often learn good manners at the diwaniya by watching their fathers and grandfathers: how to greet guests, how to serve coffee and how to listen with respect.",
 "Most diwaniyas follow simple customs: they open on fixed evenings each week, guests are welcome without an invitation, and newcomers are greeted by the host and offered Arabic coffee.",
 "Although traditional diwaniyas have mostly been for men, many women now host their own regular gatherings, adapting the custom to a changing society.",
 "Some observers worry that smartphones and social media are drawing younger Kuwaitis away from face-to-face conversation. Yet the diwaniya has proved remarkably adaptable, and many now have active online group chats of their own."],
 v:["institution","debate","negotiate","influential"],
 q:["Is there a similar tradition in your community?","What topics do people usually discuss at gatherings you attend?","Why do face-to-face meetings remain important?","Would you feel comfortable visiting a diwaniya without an invitation?","How do people in your family spend their evenings?"],
-f:["Can social media replace traditions like the diwaniya?","How should traditions change as society changes?","Should politicians visit people in informal settings?","What role do traditions play in national identity?","Which tradition from your culture would you like to protect?"]}];
+f:["Can social media replace traditions like the diwaniya?","How should traditions change as society changes?","Would you like to host a regular gathering for your friends? Why?","What role do traditions play in national identity?","Which tradition from your culture would you like to protect?"]}];
 
 
 /* ---------- lessons: history of interest & Kuwaiti law ---------- */
@@ -242,7 +242,7 @@ f:["Do people today still find ways around financial rules?","Should banks be al
 "Even so, the controversy never fully disappeared. It was simply recast in modern terms: regulated rates versus free markets, and consumer protection versus individual liberty.",
 "Many countries, including the United States, still cap interest rates in certain cases, while Islamic finance offers an entire system built on the prohibition of interest. The argument over what counts as a fair price for money is still with us."],
 v:["widespread","moderate","controversy","liberty","cap"],
-q:["Why do you think religious leaders changed their views on interest?","Do you agree with Bentham that adults should be free to borrow on any terms?","Was Calvin's five percent limit a good idea?","Should governments cap interest rates today?","Why did the Catholic Church change its position so slowly?"],
+q:["Why do you think religious leaders changed their views on interest?","Do you agree with Bentham that adults should be free to borrow on any terms?","Was Calvin's five percent limit a good idea?","Should there be a limit on interest rates today?","Why did the Catholic Church change its position so slowly?"],
 f:["Is it more important to protect borrowers or to protect freedom?","How do moral ideas shape economic laws?","Can a market ever set a fair price for money?","What role should religion play in modern finance?","Which argument in this article do you find most convincing?"]},
 {c:1,l:2,t:"Interest and the Current Account in Kuwaiti Commercial Law",src:"An original learning text summarizing articles of the Kuwaiti Civil Code and Commercial Code as explained in Kuwaiti commercial law books. For language learning only, not legal advice.",p:[
 "Kuwaiti law treats interest very differently depending on whether a transaction is civil or commercial. Understanding this difference helps explain how banks in Kuwait operate.",
@@ -345,16 +345,16 @@ f:["Why do you think coffee shops have so many different drinks?","Is café coff
 {c:3,l:2,t:"How Coffeehouses Changed the World",p:[
 "Few drinks have shaped social and economic life as deeply as coffee, and much of that influence came not from the drink itself but from the places where people gathered to drink it.",
 "By the fifteenth century, coffee was being grown and brewed in Yemen, and the port of Mocha became the center of a profitable trade. From there, coffee drinking spread to Mecca and Cairo, and coffeehouses soon appeared across the Ottoman Empire.",
-"In Istanbul, coffeehouses became lively centers of conversation, music, games and news. Their popularity worried some rulers, who saw them as places where people might criticize those in power, and coffee was banned more than once, though never for long.",
+"In Istanbul, coffeehouses became lively centers of conversation, music, games and news. Not everyone approved of them, and at times coffee was even banned, though never for long.",
 "Coffee reached Europe through Venetian merchants in the early seventeenth century. England's first coffeehouse opened in Oxford around 1650, and within a few decades London had hundreds of them.",
-"Because anyone could enter for the price of a cup and join the conversation, London coffeehouses earned the nickname 'penny universities'. Merchants, scientists, writers and politicians met there to debate ideas and exchange information.",
+"Because anyone could enter for the price of a cup and join the conversation, London coffeehouses earned the nickname 'penny universities'. Merchants, scientists and writers met there to debate ideas and exchange information.",
 "Some of these gatherings grew into lasting institutions. Edward Lloyd's coffeehouse, opened in the late 1680s, became a meeting place for ship owners and investors willing to share the risks of sea voyages, and it gave rise to the famous insurance market Lloyd's of London.",
 "In a similar way, traders who met at Jonathan's Coffee House helped lay the foundations of the London Stock Exchange.",
-"In 1675, King Charles II tried to close London's coffeehouses, fearing they encouraged political plotting, but public anger forced him to withdraw the order within days.",
+"Coffeehouses also spread news. Before newspapers were common, customers came to hear the latest reports on ships, prices and markets, and some coffeehouses kept printed news sheets for their visitors to read.",
 "From Mocha to London, the coffeehouse proved to be more than a place to drink: it was an engine of trade, information and public debate."],
 v:["merchant","ban","insurance","institution","debate"],
-q:["Why do you think coffeehouses became places for news and debate?","Are there places in your city where people meet to discuss ideas?","Why might rulers want to ban coffeehouses?","How is a modern café different from an old coffeehouse?","Do you prefer to work or study in a café? Why?"],
-f:["Can a meeting place really change the economy?","What plays the role of the coffeehouse today: social media, cafés or something else?","Should governments ever limit where people can meet?","Which institution in this article surprised you the most?","How does the diwaniya compare with the coffeehouses of London?"]},
+q:["Why do you think coffeehouses became places for news and debate?","Are there places in your city where people meet to discuss ideas?","Why do you think some people disapproved of coffeehouses?","How is a modern café different from an old coffeehouse?","Do you prefer to work or study in a café? Why?"],
+f:["Can a meeting place really change the economy?","What plays the role of the coffeehouse today: social media, cafés or something else?","Where do people in your city go to meet friends and share news?","Which institution in this article surprised you the most?","How does the diwaniya compare with the coffeehouses of London?"]},
 {c:3,l:2,t:"The Science of Brewing a Better Cup",p:[
 "Brewing coffee may look simple, but every cup is the result of chemistry. When hot water meets ground coffee, it dissolves hundreds of compounds that give coffee its flavor, aroma and body. This process is called extraction.",
 "The goal is balance. If too little is extracted, the coffee tastes sour and thin; if too much is extracted, it becomes harsh and bitter. Many experts aim to dissolve roughly 18 to 22 percent of the coffee's weight.",
