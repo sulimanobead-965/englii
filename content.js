@@ -2,30 +2,482 @@
    The daily scheduled task APPENDS new lessons to the end of EXTRA.lessons (never reorders or deletes:
    lesson links use their position). See AUTOMATION.md for the format. Run `node scripts/validate.js` before pushing. */
 const EXTRA = {
-  words: {
-    "carpenter": ["/ˈkɑːrpəntər/","n.","نجّار","a person whose job is to make and repair things made of wood",["My uncle is a skilled "," who builds kitchen cabinets."]],
-    "workshop": ["/ˈwɜːrkʃɑːp/","n.","ورشة","a room or building where things are made or repaired by hand or with tools",["He spends every weekend fixing old chairs in his ","."]],
-    "patent": ["/ˈpætənt/","n.","براءة اختراع","an official right that stops other people from copying an invention for a period of time",["The engineer applied for a "," to protect her new design."]],
-    "generation": ["/ˌdʒenəˈreɪʃən/","n.","جيل","all the people in a family or society who were born at about the same time",["The house has belonged to our family for more than one ","."]],
-    "survive": ["/sərˈvaɪv/","v.","ينجو؛ يصمد","to continue to live or exist, especially after a difficult time",["Only strong companies can "," a long economic crisis."]],
-    "factory": ["/ˈfæktəri/","n.","مصنع","a building where people and machines make goods in large numbers",["The new car "," employs more than two thousand workers."]],
-    "peg": ["/peɡ/","n.","ربط (سعر العملة)","an arrangement that keeps a currency at a fixed value against another currency",["The country kept its "," to the dollar for many years."]],
-    "benchmark": ["/ˈbentʃmɑːrk/","n.","معيار؛ سعر مرجعي","a standard or main rate that other things are measured against or based on",["Many loan rates rise when the central bank raises its "," rate."]],
-    "unanimous": ["/juˈnænɪməs/","adj.","بالإجماع","agreed by every person in a group",["The board's decision was ",", so nobody voted against it."]],
-    "flexibility": ["/ˌfleksəˈbɪləti/","n.","مرونة","the ability to change or adapt easily to new conditions",["Working from home gives her more "," in her daily schedule."]],
-    "celebrate": ["/ˈselɪbreɪt/","v.","يحتفل","to do something special and happy for an important day or event",["We "," my sister's birthday with a big cake."]],
-    "flag": ["/flæɡ/","n.","علم","a piece of cloth with colors and shapes that is a sign of a country",["The children waved a small "," at the parade."]],
-    "festival": ["/ˈfestɪvəl/","n.","مهرجان","a special event with music, food, shows or games, often held every year",["Our town has a food "," every summer."]],
-    "falcon": ["/ˈfælkən/","n.","صقر","a strong, fast bird that hunts other animals",["The "," flew high above the desert."]],
-    "weave": ["/wiːv/","v.","ينسج","to make cloth by crossing threads over and under each other",["My grandmother can "," a carpet by hand."]],
-    "port": ["/pɔːrt/","n.","ميناء","a town or place by the sea where ships load and unload goods",["The ship stayed in the "," for three days before sailing again."]],
-    "monopoly": ["/məˈnɑːpəli/","n.","احتكار","complete control of the trade in a product, so no one else can sell it",["For many years, one company had a "," on train travel in the country."]],
-    "decline": ["/dɪˈklaɪn/","v.","يتراجع","to become smaller, weaker or less important",["Sales began to "," after the new shop opened next door."]],
-    "compete": ["/kəmˈpiːt/","v.","ينافس","to try to be more successful than others who are doing the same thing",["Small cafés must "," with large coffee chains for customers."]],
-    "flavor": ["/ˈfleɪvər/","n.","نكهة","the special taste of a food or drink",["I love the sweet "," of fresh strawberries."]]
+  "words": {
+    "carpenter": [
+      "/ˈkɑːrpəntər/",
+      "n.",
+      "نجّار",
+      "a person whose job is to make and repair things made of wood",
+      [
+        "My uncle is a skilled ",
+        " who builds kitchen cabinets."
+      ]
+    ],
+    "workshop": [
+      "/ˈwɜːrkʃɑːp/",
+      "n.",
+      "ورشة",
+      "a room or building where things are made or repaired by hand or with tools",
+      [
+        "He spends every weekend fixing old chairs in his ",
+        "."
+      ]
+    ],
+    "patent": [
+      "/ˈpætənt/",
+      "n.",
+      "براءة اختراع",
+      "an official right that stops other people from copying an invention for a period of time",
+      [
+        "The engineer applied for a ",
+        " to protect her new design."
+      ]
+    ],
+    "generation": [
+      "/ˌdʒenəˈreɪʃən/",
+      "n.",
+      "جيل",
+      "all the people in a family or society who were born at about the same time",
+      [
+        "The house has belonged to our family for more than one ",
+        "."
+      ]
+    ],
+    "survive": [
+      "/sərˈvaɪv/",
+      "v.",
+      "ينجو؛ يصمد",
+      "to continue to live or exist, especially after a difficult time",
+      [
+        "Only strong companies can ",
+        " a long economic crisis."
+      ]
+    ],
+    "factory": [
+      "/ˈfæktəri/",
+      "n.",
+      "مصنع",
+      "a building where people and machines make goods in large numbers",
+      [
+        "The new car ",
+        " employs more than two thousand workers."
+      ]
+    ],
+    "peg": [
+      "/peɡ/",
+      "n.",
+      "ربط (سعر العملة)",
+      "an arrangement that keeps a currency at a fixed value against another currency",
+      [
+        "The country kept its ",
+        " to the dollar for many years."
+      ]
+    ],
+    "benchmark": [
+      "/ˈbentʃmɑːrk/",
+      "n.",
+      "معيار؛ سعر مرجعي",
+      "a standard or main rate that other things are measured against or based on",
+      [
+        "Many loan rates rise when the central bank raises its ",
+        " rate."
+      ]
+    ],
+    "unanimous": [
+      "/juˈnænɪməs/",
+      "adj.",
+      "بالإجماع",
+      "agreed by every person in a group",
+      [
+        "The board's decision was ",
+        ", so nobody voted against it."
+      ]
+    ],
+    "flexibility": [
+      "/ˌfleksəˈbɪləti/",
+      "n.",
+      "مرونة",
+      "the ability to change or adapt easily to new conditions",
+      [
+        "Working from home gives her more ",
+        " in her daily schedule."
+      ]
+    ],
+    "celebrate": [
+      "/ˈselɪbreɪt/",
+      "v.",
+      "يحتفل",
+      "to do something special and happy for an important day or event",
+      [
+        "We ",
+        " my sister's birthday with a big cake."
+      ]
+    ],
+    "flag": [
+      "/flæɡ/",
+      "n.",
+      "علم",
+      "a piece of cloth with colors and shapes that is a sign of a country",
+      [
+        "The children waved a small ",
+        " at the parade."
+      ]
+    ],
+    "festival": [
+      "/ˈfestɪvəl/",
+      "n.",
+      "مهرجان",
+      "a special event with music, food, shows or games, often held every year",
+      [
+        "Our town has a food ",
+        " every summer."
+      ]
+    ],
+    "falcon": [
+      "/ˈfælkən/",
+      "n.",
+      "صقر",
+      "a strong, fast bird that hunts other animals",
+      [
+        "The ",
+        " flew high above the desert."
+      ]
+    ],
+    "weave": [
+      "/wiːv/",
+      "v.",
+      "ينسج",
+      "to make cloth by crossing threads over and under each other",
+      [
+        "My grandmother can ",
+        " a carpet by hand."
+      ]
+    ],
+    "port": [
+      "/pɔːrt/",
+      "n.",
+      "ميناء",
+      "a town or place by the sea where ships load and unload goods",
+      [
+        "The ship stayed in the ",
+        " for three days before sailing again."
+      ]
+    ],
+    "monopoly": [
+      "/məˈnɑːpəli/",
+      "n.",
+      "احتكار",
+      "complete control of the trade in a product, so no one else can sell it",
+      [
+        "For many years, one company had a ",
+        " on train travel in the country."
+      ]
+    ],
+    "decline": [
+      "/dɪˈklaɪn/",
+      "v.",
+      "يتراجع",
+      "to become smaller, weaker or less important",
+      [
+        "Sales began to ",
+        " after the new shop opened next door."
+      ]
+    ],
+    "compete": [
+      "/kəmˈpiːt/",
+      "v.",
+      "ينافس",
+      "to try to be more successful than others who are doing the same thing",
+      [
+        "Small cafés must ",
+        " with large coffee chains for customers."
+      ]
+    ],
+    "flavor": [
+      "/ˈfleɪvər/",
+      "n.",
+      "نكهة",
+      "the special taste of a food or drink",
+      [
+        "I love the sweet ",
+        " of fresh strawberries."
+      ]
+    ],
+    "solstice": [
+      "/ˈsɑːlstɪs/",
+      "n.",
+      "الانقلاب الشمسي",
+      "the day of the year with the longest or the shortest daylight",
+      [
+        "The summer ",
+        " is in June."
+      ]
+    ],
+    "tilt": [
+      "/tɪlt/",
+      "v.",
+      "يميل",
+      "to lean or move to one side",
+      [
+        "Please don't ",
+        " your chair back."
+      ]
+    ],
+    "daylight": [
+      "/ˈdeɪlaɪt/",
+      "n.",
+      "ضوء النهار",
+      "natural light from the Sun during the day",
+      [
+        "In winter we have less ",
+        "."
+      ]
+    ],
+    "lean": [
+      "/liːn/",
+      "v.",
+      "يميل، ينحني",
+      "to bend or slope in one direction",
+      [
+        "The old tree began to ",
+        " to the left."
+      ]
+    ],
+    "monument": [
+      "/ˈmɑːnjumənt/",
+      "n.",
+      "معلم أثري، نُصب",
+      "an old building or structure that is important in history",
+      [
+        "The city has many old ",
+        "s."
+      ]
+    ],
+    "satellite": [
+      "/ˈsætəlaɪt/",
+      "n.",
+      "قمر صناعي",
+      "a machine sent into space to travel around the Earth",
+      [
+        "Our TV signal comes from a ",
+        "."
+      ]
+    ],
+    "orbit": [
+      "/ˈɔːrbɪt/",
+      "n.",
+      "مدار",
+      "the curved path of something moving around a planet or star",
+      [
+        "The Moon takes about a month to complete its ",
+        "."
+      ]
+    ],
+    "instrument": [
+      "/ˈɪnstrəmənt/",
+      "n.",
+      "جهاز قياس",
+      "a tool used to measure or observe something",
+      [
+        "The pilot checked every ",
+        " before take-off."
+      ]
+    ],
+    "forecaster": [
+      "/ˈfɔːrkæstər/",
+      "n.",
+      "خبير الأرصاد",
+      "a person who says what the weather will be",
+      [
+        "The ",
+        " said it would rain tomorrow."
+      ]
+    ],
+    "extreme": [
+      "/ɪkˈstriːm/",
+      "adj.",
+      "شديد، قاسٍ",
+      "very great or very strong",
+      [
+        "The desert has ",
+        " heat in summer."
+      ]
+    ],
+    "technology": [
+      "/tekˈnɑːlədʒi/",
+      "n.",
+      "تقنية",
+      "scientific knowledge used to make useful machines and tools",
+      [
+        "New ",
+        " has changed the way we shop."
+      ]
+    ],
+    "recognize": [
+      "/ˈrekəɡnaɪz/",
+      "v.",
+      "يتعرّف على",
+      "to know who or what someone or something is",
+      [
+        "I didn't ",
+        " him with his new haircut."
+      ]
+    ],
+    "pattern": [
+      "/ˈpætərn/",
+      "n.",
+      "نمط",
+      "a regular way in which something happens or is repeated",
+      [
+        "Scientists study the ",
+        " of the weather."
+      ]
+    ],
+    "mistake": [
+      "/mɪˈsteɪk/",
+      "n.",
+      "خطأ",
+      "something that is wrong",
+      [
+        "I made a ",
+        " in my homework."
+      ]
+    ],
+    "tool": [
+      "/tuːl/",
+      "n.",
+      "أداة",
+      "something you use to help you do a job",
+      [
+        "A dictionary is a useful ",
+        " for students."
+      ]
+    ],
+    "predict": [
+      "/prɪˈdɪkt/",
+      "v.",
+      "يتنبأ",
+      "to say what will happen in the future",
+      [
+        "It is hard to ",
+        " the weather a month ahead."
+      ]
+    ],
+    "train": [
+      "/treɪn/",
+      "v.",
+      "يُدرّب",
+      "to teach a person, animal or computer a skill",
+      [
+        "They ",
+        " new staff for two weeks."
+      ]
+    ],
+    "token": [
+      "/ˈtoʊkən/",
+      "n.",
+      "وحدة نصية",
+      "a small piece of text that an AI model reads or writes",
+      [
+        "The model wrote the word one ",
+        " at a time."
+      ]
+    ],
+    "feedback": [
+      "/ˈfiːdbæk/",
+      "n.",
+      "ملاحظات، تقييم",
+      "comments about how good or bad something is",
+      [
+        "My teacher gave me helpful ",
+        " on my essay."
+      ]
+    ],
+    "convincing": [
+      "/kənˈvɪnsɪŋ/",
+      "adj.",
+      "مقنع",
+      "making you believe that something is true",
+      [
+        "She gave a ",
+        " reason for being late."
+      ]
+    ],
+    "bias": [
+      "/ˈbaɪəs/",
+      "n.",
+      "تحيّز",
+      "an unfair preference for or against something",
+      [
+        "The judges tried to avoid any ",
+        "."
+      ]
+    ],
+    "transparency": [
+      "/trænsˈpærənsi/",
+      "n.",
+      "الشفافية",
+      "being open and easy to understand",
+      [
+        "Customers want more ",
+        " about prices."
+      ]
+    ],
+    "reliable": [
+      "/rɪˈlaɪəbəl/",
+      "adj.",
+      "موثوق",
+      "able to be trusted",
+      [
+        "This is a ",
+        " car that rarely breaks down."
+      ]
+    ],
+    "inevitably": [
+      "/ɪnˈevɪtəbli/",
+      "adv.",
+      "حتماً",
+      "in a way that cannot be avoided",
+      [
+        "Prices ",
+        " rise when demand grows."
+      ]
+    ],
+    "consequence": [
+      "/ˈkɑːnsəkwens/",
+      "n.",
+      "عاقبة، نتيجة",
+      "a result of an action",
+      [
+        "Every decision has a ",
+        "."
+      ]
+    ]
   },
-  forms: {"generations":"generation","flags":"flag","falcons":"falcon","weaving":"weave","ports":"port"},
-  lessons: [
+  "forms": {
+    "generations": "generation",
+    "flags": "flag",
+    "falcons": "falcon",
+    "weaving": "weave",
+    "ports": "port",
+    "tilted": "tilt",
+    "leans": "lean",
+    "monuments": "monument",
+    "satellites": "satellite",
+    "instruments": "instrument",
+    "forecasters": "forecaster",
+    "recognizes": "recognize",
+    "patterns": "pattern",
+    "mistakes": "mistake",
+    "tools": "tool",
+    "predicts": "predict",
+    "predicting": "predict",
+    "trained": "train",
+    "training": "train",
+    "tokens": "token",
+    "consequences": "consequence"
+  },
+  "lessons": [
     {
       "c": 0,
       "l": 1,
@@ -196,6 +648,216 @@ const EXTRA = {
         "What do you think happens to a town when its main business moves somewhere else?",
         "Have you ever tried Yemeni coffee or a café mocha? How would you describe the taste?",
         "Should towns like Mocha try to use their famous history to attract visitors today? Why or why not?"
+      ]
+    },
+    {
+      "c": 4,
+      "l": 0,
+      "d": "2026-12-18",
+      "a": [
+        "sun",
+        "globe"
+      ],
+      "t": "The Shortest Day of the Year Is Almost Here",
+      "src": "Based on information from EarthSky, Royal Museums Greenwich and In-The-Sky.org.",
+      "p": [
+        "On Monday, 21 December 2026, people in the north of the world will have the shortest day of the year. This day is called the winter solstice.",
+        "Why does this happen? The Earth is tilted. It does not stand straight as it moves around the Sun.",
+        "In December, the north part of the Earth leans away from the Sun. So the Sun stays low in the sky, and there are only a few hours of daylight.",
+        "In Kuwait, the Sun rises later and sets earlier in December than in summer. The nights are long and cool, and many people enjoy sitting outside in the evening.",
+        "In the south of the world, it is the opposite. In Australia and South Africa, 21 December is the longest day of the year, and it is summer there.",
+        "After the solstice, the days slowly get longer again. Every day, there are a few more minutes of sunlight.",
+        "Long ago, people in many cultures watched the Sun carefully. Some old stone monuments, like Stonehenge in England, line up with the Sun at the winter solstice.",
+        "The solstice is also a good time to look at the night sky. Long, dark nights are perfect for watching the stars and the Moon."
+      ],
+      "v": [
+        "solstice",
+        "tilt",
+        "daylight",
+        "lean",
+        "monument"
+      ],
+      "q": [
+        "What is the weather like in your country in December?",
+        "Do you prefer long days or long nights? Why?",
+        "What time does the Sun set where you live now?",
+        "Have you ever watched a sunrise or a sunset on purpose?",
+        "What do you like to do on long winter evenings?"
+      ],
+      "f": [
+        "Why do you think people long ago watched the Sun so carefully?",
+        "How do short days change people's moods and habits?",
+        "Would you like to visit a country where it is summer in December?",
+        "Have you ever seen a famous old monument? Which one?",
+        "How can long winter nights help us learn about the sky?"
+      ]
+    },
+    {
+      "c": 4,
+      "l": 1,
+      "d": "2026-12-18",
+      "a": [
+        "satellite",
+        "globe"
+      ],
+      "t": "A New Weather Satellite Joins Europe's Eyes in the Sky",
+      "src": "Based on an Airbus press release (15 December 2026), Astronomy magazine's weekly launch schedule and information from the European Space Agency.",
+      "p": [
+        "Europe's newest weather satellite, MetOp-SG B1, was scheduled to lift off on 17 December 2026 on an Ariane 6 rocket from Europe's spaceport in Kourou, French Guiana.",
+        "The satellite was built by Airbus and developed under the lead of the European Space Agency for EUMETSAT, the European organization that runs weather satellites. It weighs about four tonnes.",
+        "MetOp-SG B1 is the second satellite in a new series called MetOp Second Generation. The first one, MetOp-SG A1, went into orbit in August 2025.",
+        "The two satellites are designed to work as a pair. They fly in a polar orbit about 800 kilometers above the Earth, passing near the North and South Poles, so together they can observe the whole planet.",
+        "Each type carries different instruments. The B satellites use microwave instruments, which can see through clouds. One measures the speed and direction of winds over the oceans, another measures rain and sea ice, and a third studies the ice inside clouds.",
+        "This information goes into the computer models that forecasters use to predict the weather. Better data can mean earlier warnings about storms, heavy rain and other extreme weather.",
+        "The full program includes six satellites, launched in pairs over the coming years, and is planned to provide data until 2049. Each satellite is expected to work for at least seven and a half years.",
+        "More than 110 companies from 16 European countries and Canada helped to build the satellites, showing how many different skills are needed for a single space project."
+      ],
+      "v": [
+        "satellite",
+        "orbit",
+        "instrument",
+        "forecaster",
+        "extreme"
+      ],
+      "q": [
+        "How do you usually check the weather forecast?",
+        "Why do you think satellites need to see through clouds?",
+        "How can weather information help people in your country?",
+        "Would you like to watch a rocket launch? Why or why not?",
+        "Which kind of extreme weather worries you the most?"
+      ],
+      "f": [
+        "Why is it useful for many companies to work together on one big project?",
+        "How accurate are weather forecasts where you live?",
+        "What other jobs do satellites do for us every day?",
+        "Is it worth spending a lot of money on space projects?",
+        "How might better forecasts help farmers and fishermen?"
+      ]
+    },
+    {
+      "c": 5,
+      "l": 0,
+      "d": "2026-12-18",
+      "a": [
+        "robot",
+        "chip"
+      ],
+      "t": "What Is Artificial Intelligence?",
+      "src": "An original learning text based on widely known facts about the history of artificial intelligence.",
+      "p": [
+        "Artificial intelligence, or AI, is technology that helps computers do things that usually need human thinking. For example, AI can understand speech, recognize faces in photos and translate languages.",
+        "You probably use AI every day. When your phone suggests the next word in a message, or a map app finds the fastest road, AI is helping you.",
+        "AI learns from examples. To teach a computer to recognize cats, people show it thousands of photos of cats. Slowly, the computer learns the patterns.",
+        "The name artificial intelligence is not new. Scientists first used it in the 1950s, at a meeting in the United States.",
+        "In 1997, a computer called Deep Blue beat the world chess champion, Garry Kasparov. Many people were surprised that a machine could win.",
+        "Today, there are AI chatbots that can answer questions, write stories and help students practice English.",
+        "But AI is not perfect. It can make mistakes, and sometimes it gives a wrong answer that sounds right. That is why people should always check important information.",
+        "AI is a powerful tool. If we use it carefully, it can save us time and help us learn new things."
+      ],
+      "v": [
+        "technology",
+        "recognize",
+        "pattern",
+        "mistake",
+        "tool"
+      ],
+      "q": [
+        "Which apps on your phone use AI?",
+        "Have you ever talked to an AI chatbot? What did you ask?",
+        "How does AI help you in your daily life?",
+        "Can AI help you learn English? How?",
+        "Have you ever seen AI make a mistake?"
+      ],
+      "f": [
+        "Do you think AI will change the way people work?",
+        "What jobs do you think AI cannot do?",
+        "Should students use AI for their homework? Why or why not?",
+        "How can we check if an AI answer is correct?",
+        "What would you like AI to help you with in the future?"
+      ]
+    },
+    {
+      "c": 5,
+      "l": 1,
+      "d": "2026-12-18",
+      "a": [
+        "bubbles",
+        "chip"
+      ],
+      "t": "How Do AI Chatbots Write Their Answers?",
+      "src": "An original learning text based on general, publicly available explanations of how large language models work.",
+      "p": [
+        "Since late 2022, when ChatGPT was released to the public, AI chatbots have become part of everyday life for millions of people. They can write emails, explain homework and hold surprisingly natural conversations.",
+        "Most of these chatbots are built on large language models. A language model is a computer program trained to predict which word is likely to come next in a piece of text.",
+        "During training, the model reads an enormous amount of text from books, websites and other sources. It does not simply memorize everything; instead, it learns patterns in how words, sentences and ideas usually fit together.",
+        "When you type a question, the model breaks your words into small pieces called tokens. It then builds its answer one token at a time, each time choosing a likely next piece based on everything written so far.",
+        "After this first stage, developers usually train the model further using feedback from people, who compare and rate its answers. This helps the chatbot become more helpful, polite and safe.",
+        "Because the model is predicting likely words rather than looking up facts in a database, it can sometimes produce answers that sound convincing but are wrong. Experts call these mistakes hallucinations.",
+        "Some chatbots can now search the web or read documents that users share, which helps them give more up-to-date and accurate answers.",
+        "Understanding how chatbots work helps us use them wisely: they are excellent assistants for drafting and explaining ideas, but important facts should still be checked."
+      ],
+      "v": [
+        "predict",
+        "train",
+        "token",
+        "feedback",
+        "convincing"
+      ],
+      "q": [
+        "How often do you use an AI chatbot?",
+        "What do you usually ask a chatbot to help you with?",
+        "Why do you think chatbots sometimes give wrong answers?",
+        "Have you ever checked an answer a chatbot gave you? How?",
+        "Does talking to a chatbot feel natural to you?"
+      ],
+      "f": [
+        "Should schools teach students how to use AI chatbots?",
+        "Is it acceptable to use a chatbot to write an email for you?",
+        "How might chatbots change the way people learn languages?",
+        "What kind of feedback would you give a chatbot to improve it?",
+        "Will people trust chatbots more or less in the future?"
+      ]
+    },
+    {
+      "c": 5,
+      "l": 2,
+      "d": "2026-12-18",
+      "a": [
+        "robot",
+        "scales"
+      ],
+      "t": "Can We Trust AI? Errors, Bias and the Human in the Loop",
+      "src": "An original learning text based on general, publicly known research on AI reliability and fairness.",
+      "p": [
+        "As artificial intelligence moves from research labs into hospitals, banks and classrooms, a practical question has become urgent: how much should we trust what these systems tell us?",
+        "One challenge is that modern AI models are trained on vast collections of data, and they inevitably absorb the patterns in that data, including its gaps and imbalances. If a system learns mostly from one kind of example, it may perform worse for people or situations that were underrepresented. This problem is usually called bias.",
+        "A well-known illustration comes from research on facial recognition, which found that some early commercial systems were noticeably less accurate for certain groups of people than for others. Findings like these pushed developers to test their systems more carefully across different populations.",
+        "A second challenge is transparency. Large neural networks contain billions of adjustable values, which makes it difficult, even for their designers, to explain exactly why a particular answer was produced.",
+        "Language models add a third difficulty: they can generate fluent, confident text that is simply incorrect. In high-stakes areas such as medicine or finance, an unchecked error can have serious consequences.",
+        "For these reasons, many organizations adopt a 'human in the loop' approach, in which AI drafts, sorts or recommends, but a qualified person reviews the output before an important decision is made.",
+        "Researchers are also developing techniques to make AI more reliable, such as testing systems against deliberately difficult cases, measuring how often they are wrong, and training models to admit uncertainty instead of guessing.",
+        "Ultimately, trust in AI is not a simple yes-or-no question. Like trust in a new colleague, it should be earned gradually, matched to the task, and constantly checked against the evidence."
+      ],
+      "v": [
+        "bias",
+        "inevitably",
+        "transparency",
+        "consequence",
+        "reliable"
+      ],
+      "q": [
+        "In which areas of life would you be comfortable letting AI make suggestions?",
+        "Why might an AI system work better for some people than for others?",
+        "Why is it difficult to explain how a large AI model reaches an answer?",
+        "Have you ever trusted an answer that later turned out to be wrong?",
+        "What does 'human in the loop' mean in your own words?"
+      ],
+      "f": [
+        "Should important decisions ever be made by AI alone?",
+        "How can ordinary users protect themselves from AI errors?",
+        "Is it more important for AI to be accurate or to be explainable?",
+        "How would you decide whether an AI tool is reliable enough for your work?",
+        "Will people become too dependent on AI in the next ten years?"
       ]
     }
   ]

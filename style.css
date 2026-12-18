@@ -104,7 +104,7 @@ body.is-home #main{max-width:560px;padding:0 16px}
 .home-title{position:relative;margin:24px 0 6px;font-size:26px;font-weight:700;color:#1b2a5a;letter-spacing:-.5px}
 .home-sub{position:relative;margin:0 0 16px;color:#5b6577;font-size:15px;max-width:300px;line-height:1.5}
 .home-all{position:relative;min-height:44px;padding:0 20px;border-radius:22px;border:0;background:#1e3a8a;color:#fff;font-weight:600;font-size:15px;box-shadow:0 6px 16px rgba(30,58,138,.25)}
-.home-dock{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;background:#fff;border-radius:30px;padding:20px 12px 16px;box-shadow:0 10px 30px rgba(20,40,90,.10)}
+.home-dock{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px 8px;background:#fff;border-radius:30px;padding:20px 12px 16px;box-shadow:0 10px 30px rgba(20,40,90,.10)}
 .tile{display:flex;flex-direction:column;align-items:center;gap:8px;border:0;background:none;padding:0;color:#1b2a5a}
 .tile-ic{width:72px;height:72px;max-width:100%;aspect-ratio:1;border-radius:22px;display:flex;align-items:center;justify-content:center;box-shadow:inset 0 2px 0 rgba(255,255,255,.8),inset 0 -3px 0 rgba(0,0,0,.06),0 6px 14px rgba(20,40,90,.14);border:1px solid rgba(255,255,255,.7);transition:transform .15s}
 .tile-ic svg{width:36px;height:36px;stroke-width:1.8}

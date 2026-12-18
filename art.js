@@ -4,11 +4,18 @@ const PAL = [
   {a:'#5b8c4a', d:'#2f4f26', l:'#cfe6c3', bg1:'#f3faef', bg2:'#d9edcf'},
   {a:'#3b6fb0', d:'#1f3d66', l:'#cddcf2', bg1:'#f1f6fd', bg2:'#d3e2f6'},
   {a:'#d07a32', d:'#7a4216', l:'#f5dcc2', bg1:'#fdf6ee', bg2:'#f6dfc6'},
-  {a:'#a0683a', d:'#5a3418', l:'#ecdcc8', bg1:'#fbf5ee', bg2:'#ecd9c2'}
+  {a:'#a0683a', d:'#5a3418', l:'#ecdcc8', bg1:'#fbf5ee', bg2:'#ecd9c2'},
+  {a:'#3f51a3', d:'#1f2a66', l:'#d3d9f2', bg1:'#f3f5fd', bg2:'#d8def4'},
+  {a:'#7b45b0', d:'#43216b', l:'#e5d6f5', bg1:'#f8f3fd', bg2:'#e4d4f4'}
 ];
 const GOLD = '#f2b632', GOLD_D = '#c98a12', BROWN = '#7b4a27', BROWN_D = '#4a2a12';
 const bean = (x, y, r) => `<g transform="translate(${x} ${y}) rotate(${r})"><ellipse rx="13" ry="19" fill="${BROWN}"/><path d="M0 -16c-6 8 6 17 0 32" stroke="${BROWN_D}" stroke-width="3" fill="none" stroke-linecap="round"/></g>`;
 const MOTIFS = {
+  newspaper: p => `<rect x="8" y="16" width="92" height="90" rx="6" fill="#fff" stroke="${p.d}" stroke-width="3"/><path d="M100 36h10v62a8 8 0 0 1-8 8h-2" fill="${p.l}" stroke="${p.d}" stroke-width="3"/><rect x="18" y="26" width="72" height="14" rx="2" fill="${p.a}"/><rect x="18" y="48" width="32" height="26" rx="2" fill="${p.l}"/><path d="M58 52h32M58 62h32M58 72h24M18 84h72M18 94h56" stroke="${p.d}" stroke-width="4" stroke-linecap="round" opacity=".7"/>`,
+  robot: p => `<path d="M60 8v12" stroke="${p.d}" stroke-width="4" stroke-linecap="round"/><circle cx="60" cy="8" r="6" fill="${GOLD}"/><rect x="22" y="20" width="76" height="54" rx="16" fill="#fff" stroke="${p.d}" stroke-width="3"/><rect x="32" y="32" width="56" height="28" rx="12" fill="${p.d}"/><circle cx="48" cy="46" r="6" fill="#7fe3ff"/><circle cx="72" cy="46" r="6" fill="#7fe3ff"/><rect x="14" y="38" width="8" height="18" rx="3" fill="${p.a}"/><rect x="98" y="38" width="8" height="18" rx="3" fill="${p.a}"/><rect x="34" y="78" width="52" height="34" rx="10" fill="${p.a}"/><circle cx="60" cy="94" r="7" fill="${GOLD}"/>`,
+  chip: p => `${[30,48,66,84].map(x => `<path d="M${x} 6v18M${x} 96v18M6 ${x}h18M96 ${x}h18" stroke="${p.d}" stroke-width="4" stroke-linecap="round"/>`).join('')}<rect x="22" y="22" width="76" height="76" rx="12" fill="${p.a}"/><rect x="36" y="36" width="48" height="48" rx="8" fill="${p.d}"/><path d="M50 72l10-26 10 26M53 64h14" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`,
+  satellite: p => `<rect x="44" y="44" width="32" height="32" rx="4" fill="${GOLD}" stroke="${GOLD_D}" stroke-width="3" transform="rotate(45 60 60)"/><g transform="rotate(45 60 60)"><rect x="-6" y="48" width="42" height="24" rx="2" fill="${p.a}"/><rect x="84" y="48" width="42" height="24" rx="2" fill="${p.a}"/><path d="M8 48v24M22 48v24M98 48v24M112 48v24" stroke="#fff" stroke-width="2" opacity=".6"/></g><path d="M78 30c8-4 16 0 18 8M84 20c14-6 26 2 30 14" stroke="${p.d}" stroke-width="3" fill="none" stroke-linecap="round"/>`,
+  sun: p => `${[0,1,2,3,4,5,6,7].map(i => `<rect x="56" y="2" width="8" height="20" rx="4" fill="${GOLD}" transform="rotate(${i * 45} 60 60)"/>`).join('')}<circle cx="60" cy="60" r="30" fill="${GOLD}"/><circle cx="60" cy="60" r="22" fill="#ffd866"/>`,
   cup: p => `<ellipse cx="58" cy="104" rx="50" ry="8" fill="${p.d}" opacity=".85"/><path d="M14 52h78v26a39 24 0 0 1-78 0z" fill="#fff" stroke="${p.d}" stroke-width="3"/><path d="M92 58a13 13 0 0 1 0 24" stroke="${p.d}" stroke-width="7" fill="none" stroke-linecap="round"/><ellipse cx="53" cy="52" rx="39" ry="7" fill="${BROWN}"/><path d="M38 40c-7-9 7-13 0-24M54 40c-7-9 7-13 0-24M70 40c-7-9 7-13 0-24" stroke="${p.a}" stroke-width="4" fill="none" stroke-linecap="round" opacity=".7"/>`,
   beans: p => bean(35, 70, -25) + bean(70, 55, 20) + bean(85, 92, -60) + bean(48, 100, 75),
   box: p => `<path d="M60 18l46 21-46 21-46-21z" fill="#e2b67c"/><path d="M14 39l46 21v50l-46-21z" fill="#c4904f"/><path d="M60 60l46-21v50l-46 21z" fill="#a97a3e"/><path d="M37 28.5l46 21v12l-8 3.5v-12l-46-21z" fill="#f4dfb8" opacity=".85"/>`,
@@ -38,7 +45,7 @@ const MOTIFS = {
   espresso: p => `<rect x="10" y="8" width="100" height="26" rx="6" fill="${p.d}"/><rect x="16" y="34" width="88" height="56" fill="#cfd6dd"/><rect x="44" y="34" width="32" height="14" rx="3" fill="${p.d}"/><path d="M56 48v14M64 48v14" stroke="${BROWN}" stroke-width="3"/><path d="M46 66h28v10a14 10 0 0 1-28 0z" fill="#fff" stroke="${p.d}" stroke-width="2"/><rect x="10" y="90" width="100" height="18" rx="4" fill="${p.d}"/><circle cx="28" cy="21" r="5" fill="${GOLD}"/><circle cx="92" cy="21" r="5" fill="${p.l}"/>`,
   dripper: p => `<path d="M24 14h72L72 56H48z" fill="${p.a}"/><rect x="20" y="8" width="80" height="8" rx="4" fill="${p.d}"/><path d="M58 56v10M62 56v14" stroke="${BROWN}" stroke-width="3" stroke-linecap="round"/><path d="M30 64h60v30c0 10-8 16-30 16s-30-6-30-16z" fill="#eaf4fb" stroke="${p.d}" stroke-width="3" opacity=".95"/><path d="M32 86h56v8c0 8-8 14-28 14s-28-6-28-14z" fill="${BROWN}"/>`
 };
-const CAT_DEFAULT = [['chart', 'house'], ['bank', 'coins'], ['globe', 'bubbles'], ['cup', 'beans']];
+const CAT_DEFAULT = [['chart', 'house'], ['bank', 'coins'], ['globe', 'bubbles'], ['cup', 'beans'], ['newspaper', 'globe'], ['robot', 'chip']];
 const ART = {
   "Starbucks: From One Small Shop to the World": ['cup', 'house'],
   "How IKEA Turned a Simple Idea into a Global Brand": ['box', 'chair'],

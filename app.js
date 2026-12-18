@@ -369,6 +369,9 @@ q:["How do you usually make coffee at home?","Have you ever had coffee that tast
 f:["Is making coffee more of a science or an art?","Is it worth buying expensive equipment to make coffee at home?","Why do you think specialty coffee has become so popular?","What other everyday activities involve hidden science?","If you opened a café, which brewing methods would you offer?"]}
 );
 
+/* ---------- categories: News & AI ---------- */
+CAT.push(["News","background:#e6e9f5;color:#2d3a7a;","Science, space, technology and world news explained simply — never politics."],["Artificial Intelligence","background:#efe6f8;color:#5b2d86;","How AI works, how to use it well, and the latest AI news."]);
+
 /* ---------- daily lessons (content.js) ---------- */
 if(typeof EXTRA!=='undefined'){Object.assign(V,EXTRA.words||{});Object.assign(F,EXTRA.forms||{});(EXTRA.lessons||[]).forEach(l=>LS.push(l));}
 
@@ -378,6 +381,8 @@ c0:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6
 c1:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10l9-6 9 6"/><path d="M5 10v8M9 10v8M15 10v8M19 10v8M3 20h18"/></svg>',
 c2:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>',
 c3:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h13v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M17 10h1.5a2.5 2.5 0 0 1 0 5H17"/><path d="M8 3c-.6.8-.6 1.7 0 2.5M12 3c-.6.8-.6 1.7 0 2.5"/><path d="M3 21h16"/></svg>',
+c4:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h13v14H6a2 2 0 0 1-2-2z"/><path d="M17 9h3v8a2 2 0 0 1-2 2"/><path d="M7 9h7M7 12h7M7 15h4"/></svg>',
+c5:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/><path d="M10 14l2-5 2 5M10.6 12.5h2.8"/></svg>',
 spk:'<svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>',
 starOn:'<svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9 6.8 19.6l1-5.8L3.5 9.7l5.9-.9z"/></svg>',
 starOff:'<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9 6.8 19.6l1-5.8L3.5 9.7l5.9-.9z"/></svg>',
@@ -427,7 +432,7 @@ function viewLesson(){
 }
 
 const TILE_IMG=["/cat-success.png","/cat-finance.png","/cat-cultures.png","/cat-coffee.png"];
-const TILE=[["Success","linear-gradient(160deg,#e9f6e4,#cfe8c4)","#3f6b2f"],["Finance","linear-gradient(160deg,#e5eefb,#c7daf5)","#244f86"],["Cultures","linear-gradient(160deg,#fbeee0,#f2d6b8)","#8a4f1c"],["Coffee","linear-gradient(160deg,#f3e8dc,#e2cbb0)","#5f3b1c"]];
+const TILE=[["Success","linear-gradient(160deg,#e9f6e4,#cfe8c4)","#3f6b2f"],["Finance","linear-gradient(160deg,#e5eefb,#c7daf5)","#244f86"],["Cultures","linear-gradient(160deg,#fbeee0,#f2d6b8)","#8a4f1c"],["Coffee","linear-gradient(160deg,#f3e8dc,#e2cbb0)","#5f3b1c"],["News","linear-gradient(160deg,#eef1fb,#cfd6f0)","#2d3a7a"],["AI","linear-gradient(160deg,#f5eefc,#dccaf0)","#5b2d86"]];
 function viewHome(){
  const tiles=CAT.map((c,i)=>{const n=LS.filter(L=>L.c===i).length;const t=TILE[i]||[c[0],'#eef2f7','#334'];return `<button type="button" class="tile" data-cat="${i}" aria-label="${c[0]}, ${n} lessons">${TILE_IMG[i]?`<img class="tile-img" src="${TILE_IMG[i]}" alt="" width="80" height="80">`:`<span class="tile-ic" style="background:${t[1]};color:${t[2]}">${ICON['c'+i]}</span>`}<span class="tile-n">${t[0]}</span><span class="tile-c">${n} lessons</span></button>`;}).join('');
  return `<section class="home">

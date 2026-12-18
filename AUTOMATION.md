@@ -24,6 +24,8 @@ The site is static: `index.html`, `style.css`, `app.js` (built-in lessons, dicti
 | 0 | Success Stories | the history of well-known companies and founders, and company news (new products, anniversaries, expansions) |
 | 1 | Banks & Finance | how banks, central banks, Islamic finance, payments, savings, insurance and markets work; financial news explained simply; history of money and interest |
 | 2 | World Cultures | food, festivals, customs, languages, architecture and traditions around the world, including the Gulf and Kuwait |
+| 4 | News | non-political news only: science, space, technology, environment and nature, weather, health research (no medical advice), sport results and records, inventions and human-interest stories |
+| 5 | Artificial Intelligence | how AI works, using AI tools well, AI in daily life and work, and recent AI news (products, research, companies) — no politics or regulation debates |
 | 3 | Coffee | the history of coffee, bean types and origins, drinks and how to prepare them, historical stories, coffee culture (including Arabic coffee), and coffee news (prices, harvests, producers, cafés) |
 
 | l | Level | Badge | Length |
@@ -58,5 +60,5 @@ The example sentence is shown as before + **word** + after.
 
 ## Cover illustrations (`a`)
 Every lesson card shows a drawn cover made from 1–2 motifs defined in `art.js`. Pick the motifs that best fit the topic:
-`cup, beans, box, chair, gear, car, jar, coins, bank, chart, house, teapot, glass, bubbles, globe, dallah, tent, tablet, book, scales, ship, scroll, quill, goat, finjan, mountain, espresso, dripper`.
+`newspaper, robot, chip, satellite, sun, cup, beans, box, chair, gear, car, jar, coins, bank, chart, house, teapot, glass, bubbles, globe, dallah, tent, tablet, book, scales, ship, scroll, quill, goat, finjan, mountain, espresso, dripper`.
 If none fits well, a new motif may be added to `MOTIFS` in `art.js` (simple flat SVG drawn in a 120×120 box, using the palette `p.a`, `p.d`, `p.l`). Never use logos, brand marks or real people.
