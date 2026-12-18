@@ -434,14 +434,25 @@ function viewLesson(){
 
 const TILE_IMG=["/cat-success.png","/cat-finance.png","/cat-cultures.png","/cat-coffee.png","/cat-news.png","/cat-ai.png"];
 const TILE=[["Success","linear-gradient(160deg,#e9f6e4,#cfe8c4)","#3f6b2f"],["Finance","linear-gradient(160deg,#e5eefb,#c7daf5)","#244f86"],["Cultures","linear-gradient(160deg,#fbeee0,#f2d6b8)","#8a4f1c"],["Coffee","linear-gradient(160deg,#f3e8dc,#e2cbb0)","#5f3b1c"],["News","linear-gradient(160deg,#eef1fb,#cfd6f0)","#2d3a7a"],["AI","linear-gradient(160deg,#f5eefc,#dccaf0)","#5b2d86"]];
+function newestIdx(){return LS.map((x,i)=>i).sort((x,y)=>((LS[y].d||'')+String(y).padStart(5,'0'))<((LS[x].d||'')+String(x).padStart(5,'0'))?-1:1);}
+const IC_SEARCH='<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>';
+const IC_HOME='<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>';
+const IC_BOOK='<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5"/></svg>';
+const IC_CHAT='<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/></svg>';
+function searchHits(q){q=q.trim().toLowerCase();if(q.length<2)return [];return newestIdx().filter(i=>{const L=LS[i];return L.t.toLowerCase().includes(q)||CAT[L.c][0].toLowerCase().includes(q)||L.v.some(w=>w.includes(q));}).slice(0,6);}
+function renderHits(q){const box=document.getElementById('hres');if(!box)return;const h=searchHits(q);if(q.trim().length<2){box.hidden=true;box.innerHTML='';return;}box.hidden=false;box.innerHTML=h.length?h.map(i=>`<button type="button" class="hit" data-open="${i}"><span class="hit-t">${esc(LS[i].t)}</span><span class="hit-c">${CAT[LS[i].c][0]} · ${LEV[LS[i].l][0]}</span></button>`).join(''):`<div class="hit-none">No lessons found</div>`;}
 function viewHome(){
  const tiles=CAT.map((c,i)=>{const n=LS.filter(L=>L.c===i).length;const t=TILE[i]||[c[0],'#eef2f7','#334'];return `<button type="button" class="tile" data-cat="${i}" aria-label="${c[0]}, ${n} lessons">${TILE_IMG[i]?`<img class="tile-img" src="${TILE_IMG[i]}" alt="" width="80" height="80">`:`<span class="tile-ic" style="background:${t[1]};color:${t[2]}">${ICON['c'+i]}</span>`}<span class="tile-n">${t[0]}</span><span class="tile-c">${n} lessons</span></button>`;}).join('');
+ const ti=newestIdx()[0],T=LS[ti];
  return `<section class="home">
- <div class="home-top"><button type="button" class="round-btn" data-words aria-label="My Words">${ICON.starOn}${fav.length?`<span class="rb-n">${fav.length}</span>`:''}</button><button type="button" class="round-btn" data-all aria-label="All lessons"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg></button></div>
- <div class="home-hero"><div class="glow"></div><img class="home-logo" src="/icon-512.png" alt="englii" width="220" height="220"><h1 class="sr-only">englii — learn English every day</h1><button type="button" class="home-all" data-all>Browse all ${LS.length} lessons</button></div>
+ <div class="home-top"><div class="hs"><label class="sr-only" for="hsearch">Search lessons</label><span class="hs-ic">${IC_SEARCH}</span><input id="hsearch" class="hs-in" type="search" placeholder="Search ${LS.length} lessons" autocomplete="off" enterkeyhint="search"><div id="hres" class="hres" hidden></div></div></div>
+ <div class="home-hero"><div class="glow"></div><img class="home-logo" src="/icon-512.png" alt="englii" width="220" height="220"><h1 class="sr-only">englii — learn English every day</h1></div>
+ <button type="button" class="today" data-open="${ti}"><span class="today-pic">${cover(T,'today')}</span><span class="today-b"><span class="today-k">Today's lesson · ${(TILE[T.c]||CAT[T.c])[0]}</span><span class="today-t">${esc(T.t)}</span><span class="today-go">Start lesson <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span></button>
  <nav class="home-dock" aria-label="Categories">${tiles}</nav>
- </section>`;
+ </section>
+ <nav class="bnav" aria-label="Main"><button type="button" class="bn on" data-home aria-current="page">${IC_HOME}<span>Home</span></button><button type="button" class="bn" data-all>${IC_BOOK}<span>Lessons</span></button><button type="button" class="bn" data-words>${ICON.starOn}<span>My Words</span>${fav.length?`<span class="rb-n">${fav.length}</span>`:''}</button><a class="bn" href="https://wa.me/96597815582?text=${encodeURIComponent('Hello! Could you please help me with something on the englii website?')}" target="_blank" rel="noopener">${IC_CHAT}<span>Help</span></a></nav>`;
 }
+document.addEventListener('input',e=>{if(e.target.id==='hsearch')renderHits(e.target.value);});
 function render(){
  const tabs=[['All Lessons',-1]].concat(CAT.map((c,i)=>[c[0],i])).map(([n,i])=>{const on=(st.view==='list'&&i===st.cat)||(st.view==='lesson'&&i===LS[st.id].c);return `<button type="button" class="tab${on?' on':''}" data-cat="${i}">${n}</button>`;}).join('');
  document.getElementById('tabs').innerHTML=tabs;
