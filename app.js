@@ -431,7 +431,7 @@ function viewLesson(){
  <h2 class="rh">Related Lessons</h2><div class="grid">${rel.map(i=>card(i,true)).join('')}</div>`;
 }
 
-const TILE_IMG=["/cat-success.png","/cat-finance.png","/cat-cultures.png","/cat-coffee.png"];
+const TILE_IMG=["/cat-success.png","/cat-finance.png","/cat-cultures.png","/cat-coffee.png","/cat-news.png","/cat-ai.png"];
 const TILE=[["Success","linear-gradient(160deg,#e9f6e4,#cfe8c4)","#3f6b2f"],["Finance","linear-gradient(160deg,#e5eefb,#c7daf5)","#244f86"],["Cultures","linear-gradient(160deg,#fbeee0,#f2d6b8)","#8a4f1c"],["Coffee","linear-gradient(160deg,#f3e8dc,#e2cbb0)","#5f3b1c"],["News","linear-gradient(160deg,#eef1fb,#cfd6f0)","#2d3a7a"],["AI","linear-gradient(160deg,#f5eefc,#dccaf0)","#5b2d86"]];
 function viewHome(){
  const tiles=CAT.map((c,i)=>{const n=LS.filter(L=>L.c===i).length;const t=TILE[i]||[c[0],'#eef2f7','#334'];return `<button type="button" class="tile" data-cat="${i}" aria-label="${c[0]}, ${n} lessons">${TILE_IMG[i]?`<img class="tile-img" src="${TILE_IMG[i]}" alt="" width="80" height="80">`:`<span class="tile-ic" style="background:${t[1]};color:${t[2]}">${ICON['c'+i]}</span>`}<span class="tile-n">${t[0]}</span><span class="tile-c">${n} lessons</span></button>`;}).join('');
