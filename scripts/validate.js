@@ -60,6 +60,16 @@ LS.forEach((L, i) => {
   if (L.a && (!Array.isArray(L.a) || L.a.length < 1 || L.a.length > 2)) errors.push(`${id}: a must list 1-2 motifs`);
   if (L.a && artMotifs.size && L.a.some(k => !artMotifs.has(k))) errors.push(`${id}: unknown cover motif in a: ${L.a.join(', ')}`);
   if (!Array.isArray(L.p) || L.p.some(p => typeof p !== 'string' || !p.trim())) errors.push(`${id}: empty paragraph`);
+  (L.tb || []).forEach((T, j) => {
+    if (!T.t || !Array.isArray(T.h) || !Array.isArray(T.r)) errors.push(`${id}: table ${j} needs t, h and r`);
+    else if (T.r.some(r => !Array.isArray(r) || r.length !== T.h.length)) errors.push(`${id}: table ${j} rows must have ${T.h.length} cells`);
+  });
+  (L.ch || []).forEach((C, j) => {
+    if (!C.t || !Array.isArray(C.x) || !Array.isArray(C.y) || C.x.length !== C.y.length || !C.y.length) errors.push(`${id}: chart ${j} needs t and matching x/y lists`);
+    else if (C.y.some(v => typeof v !== 'number' || !isFinite(v))) errors.push(`${id}: chart ${j} values must be numbers`);
+    if (C.type && !['bar', 'line'].includes(C.type)) errors.push(`${id}: chart ${j} type must be bar or line`);
+  });
+  (L.ex || []).forEach((P, j) => { if (!P.q || !P.a) errors.push(`${id}: practice problem ${j} needs q and a`); });
 });
 
 if (warn.length) console.log(warn.join('\n'));

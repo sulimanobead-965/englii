@@ -912,6 +912,316 @@ const EXTRA = {
         "The company will ",
         " its prices at the end of the year."
       ]
+    ],
+    "treasury": [
+      "/ˈtreʒəri/",
+      "n.",
+      "الخزينة (في البنك)",
+      "the department of a bank that manages its cash, investments and currency deals",
+      [
+        "The bank's ",
+        " lends its spare cash to other banks every day."
+      ]
+    ],
+    "liquidity": [
+      "/lɪˈkwɪdəti/",
+      "n.",
+      "السيولة",
+      "how easily money is available or something can be turned into cash",
+      [
+        "Banks must keep enough ",
+        " to pay their customers on time."
+      ]
+    ],
+    "counterparty": [
+      "/ˈkaʊntəpɑːti/",
+      "n.",
+      "الطرف المقابل (في الصفقة)",
+      "the other person or company in a financial deal",
+      [
+        "Before the trade, the dealer checked the ",
+        "'s credit rating."
+      ]
+    ],
+    "maturity": [
+      "/məˈtʃʊərəti/",
+      "n.",
+      "تاريخ الاستحقاق",
+      "the date when a loan, deposit or bond must be paid back",
+      [
+        "The deposit will be returned with profit at ",
+        "."
+      ]
+    ],
+    "surplus": [
+      "/ˈsɜːpləs/",
+      "n.",
+      "فائض",
+      "an amount that is more than what is needed",
+      [
+        "The company invested its cash ",
+        " in short-term deposits."
+      ]
+    ],
+    "regime": [
+      "/reɪˈʒiːm/",
+      "n.",
+      "نظام (سعر الصرف)",
+      "a system or set of rules for managing something, such as exchange rates",
+      [
+        "Under a floating ",
+        ", the currency's price changes every day."
+      ]
+    ],
+    "fluctuate": [
+      "/ˈflʌktʃueɪt/",
+      "v.",
+      "يتذبذب؛ يتقلّب",
+      "to go up and down in amount or value",
+      [
+        "Fruit prices ",
+        " during the year."
+      ]
+    ],
+    "reserve": [
+      "/rɪˈzɜːv/",
+      "n.",
+      "احتياطي",
+      "a supply of money or something else kept for future use",
+      [
+        "The central bank keeps foreign currency in ",
+        " to defend the peg."
+      ]
+    ],
+    "depreciation": [
+      "/dɪˌpriːʃiˈeɪʃn/",
+      "n.",
+      "انخفاض قيمة العملة",
+      "a fall in the value of a currency compared with other currencies",
+      [
+        "The ",
+        " of the currency made imported cars more expensive."
+      ]
+    ],
+    "reciprocal": [
+      "/rɪˈsɪprəkl/",
+      "n.",
+      "المقلوب (رياضياً)",
+      "the number you get when you divide 1 by another number",
+      [
+        "The ",
+        " of 4 is 0.25."
+      ]
+    ],
+    "bid": [
+      "/bɪd/",
+      "n.",
+      "سعر الشراء (العرض للشراء)",
+      "the price at which a dealer is ready to buy",
+      [
+        "The dealer's ",
+        " for the dollar was 1.3023."
+      ]
+    ],
+    "quote": [
+      "/kwəʊt/",
+      "n.",
+      "تسعيرة",
+      "a price that a dealer gives for buying or selling something",
+      [
+        "She asked three banks for a ",
+        " before changing her money."
+      ]
+    ],
+    "pip": [
+      "/pɪp/",
+      "n.",
+      "نقطة سعرية (في سوق العملات)",
+      "the smallest standard change in a currency price, usually 0.0001",
+      [
+        "The price moved by just one ",
+        " after the news."
+      ]
+    ],
+    "volatility": [
+      "/ˌvɒləˈtɪləti/",
+      "n.",
+      "التقلّب",
+      "how quickly and how much a price goes up and down",
+      [
+        "High ",
+        " makes traders more careful."
+      ]
+    ],
+    "derive": [
+      "/dɪˈraɪv/",
+      "v.",
+      "يستنتج؛ يشتقّ",
+      "to get something, such as a number, from another source",
+      [
+        "You can ",
+        " the cross rate from two dollar prices."
+      ]
+    ],
+    "forward": [
+      "/ˈfɔːwəd/",
+      "adj.",
+      "آجل",
+      "agreed now but carried out on a later date",
+      [
+        "The company signed a ",
+        " contract to buy euros in three months."
+      ]
+    ],
+    "differential": [
+      "/ˌdɪfəˈrenʃl/",
+      "n.",
+      "فارق",
+      "a difference between two amounts, such as two interest rates",
+      [
+        "The interest rate ",
+        " between the two currencies is 2%."
+      ]
+    ],
+    "hedge": [
+      "/hedʒ/",
+      "v.",
+      "يتحوّط",
+      "to protect yourself against a possible loss",
+      [
+        "Importers often ",
+        " their currency risk with forward deals."
+      ]
+    ],
+    "negotiable": [
+      "/nɪˈɡəʊʃiəbl/",
+      "adj.",
+      "قابل للتداول",
+      "able to be sold or passed to another person before it is due",
+      [
+        "A certificate of deposit is a ",
+        " instrument."
+      ]
+    ],
+    "yield": [
+      "/jiːld/",
+      "n.",
+      "العائد",
+      "the profit you get from an investment, shown as a percentage",
+      [
+        "The bond offers a ",
+        " of 4% a year."
+      ]
+    ],
+    "equivalent": [
+      "/ɪˈkwɪvələnt/",
+      "adj.",
+      "مكافئ؛ معادل",
+      "equal in value, amount or meaning",
+      [
+        "A monthly rate of 1% is not ",
+        " to 12% paid once a year."
+      ]
+    ],
+    "frequency": [
+      "/ˈfriːkwənsi/",
+      "n.",
+      "تكرار؛ عدد مرات الدفع",
+      "how often something happens",
+      [
+        "The ",
+        " of profit payments is twice a year."
+      ]
+    ],
+    "agent": [
+      "/ˈeɪdʒənt/",
+      "n.",
+      "وكيل",
+      "a person or company that acts for someone else",
+      [
+        "The bank acts as an ",
+        " to invest the customer's money."
+      ]
+    ],
+    "commodity": [
+      "/kəˈmɒdəti/",
+      "n.",
+      "سلعة",
+      "a basic product, such as metal or oil, that is bought and sold",
+      [
+        "Copper is a ",
+        " traded on international markets."
+      ]
+    ],
+    "broker": [
+      "/ˈbrəʊkə(r)/",
+      "n.",
+      "وسيط",
+      "a person or company that buys and sells for others",
+      [
+        "The ",
+        " sold the metal within minutes."
+      ]
+    ],
+    "certificate": [
+      "/səˈtɪfɪkət/",
+      "n.",
+      "شهادة؛ صك",
+      "an official document that shows ownership or a fact",
+      [
+        "Each ",
+        " gives its holder a share of the assets."
+      ]
+    ],
+    "lease": [
+      "/liːs/",
+      "v.",
+      "يؤجّر",
+      "to let someone use something for a period in return for rent",
+      [
+        "The company decided to ",
+        " the building instead of buying it."
+      ]
+    ],
+    "mismatch": [
+      "/ˈmɪsmætʃ/",
+      "n.",
+      "عدم تطابق؛ فجوة",
+      "a situation in which two things do not match",
+      [
+        "There is a ",
+        " between when the money is due and when it arrives."
+      ]
+    ],
+    "bucket": [
+      "/ˈbʌkɪt/",
+      "n.",
+      "شريحة زمنية (في التقارير المالية)",
+      "a group into which items are sorted, for example by time period",
+      [
+        "All deposits due within a week go into the first ",
+        "."
+      ]
+    ],
+    "utilization": [
+      "/ˌjuːtəlaɪˈzeɪʃn/",
+      "n.",
+      "نسبة الاستخدام",
+      "how much of something available is actually being used",
+      [
+        "The ",
+        " of the credit line reached 90%."
+      ]
+    ],
+    "limit": [
+      "/ˈlɪmɪt/",
+      "n.",
+      "حدّ؛ سقف",
+      "the greatest amount that is allowed",
+      [
+        "The bank stayed within its lending ",
+        "."
+      ]
     ]
   },
   "forms": {
@@ -966,7 +1276,31 @@ const EXTRA = {
     "repayments": "repay",
     "reviews": "review",
     "reviewed": "review",
-    "margins": "margin"
+    "margins": "margin",
+    "counterparties": "counterparty",
+    "maturities": "maturity",
+    "surpluses": "surplus",
+    "regimes": "regime",
+    "fluctuates": "fluctuate",
+    "fluctuating": "fluctuate",
+    "reserves": "reserve",
+    "bids": "bid",
+    "quotes": "quote",
+    "quoted": "quote",
+    "pips": "pip",
+    "derived": "derive",
+    "differentials": "differential",
+    "hedging": "hedge",
+    "yields": "yield",
+    "agents": "agent",
+    "commodities": "commodity",
+    "brokers": "broker",
+    "certificates": "certificate",
+    "leases": "lease",
+    "mismatches": "mismatch",
+    "buckets": "bucket",
+    "limits": "limit",
+    "frequencies": "frequency"
   },
   "lessons": [
     {
@@ -1809,6 +2143,1004 @@ const EXTRA = {
             ]
           ],
           "n": "Conventional banks; the installment is recalculated for the remaining 20 years."
+        }
+      ]
+    },
+    {
+      "c": 1,
+      "l": 1,
+      "d": "2026-12-21",
+      "a": [
+        "bank",
+        "coins"
+      ],
+      "t": "Treasury in Islamic Banks (1): The Bank's Money Engine",
+      "src": "Based on the course \"Introduction to Treasury in Islamic Banks\" (Institute of Banking Studies, Kuwait, October 2022, presented by Meshal Alsaleh). Worked examples were recalculated by englii; rates and prices are teaching examples, not current market data.",
+      "p": [
+        "Every bank has a department that customers rarely see but that touches almost every dinar the bank holds. It is called the treasury. Its main job is to make sure the bank always has enough cash to meet its obligations, while putting any surplus money to work safely.",
+        "In this short series, we follow a training course on treasury in Islamic banks and turn its main ideas into simple lessons, tables and practice problems.",
+        "A treasury works in three main markets. In the foreign exchange market, it buys and sells currencies. In the capital market, it deals in long-term instruments such as shares, bonds and their Islamic version, sukuk. In the money market, it borrows and lends for short periods, from one night to just under a year.",
+        "Islamic banks start from a particular view of money. In conventional economics, money can be traded as a product and can earn money by itself through interest. In Islamic economics, money is a tool for trade: profit should come from real trade, leasing or partnership, not from lending money alone.",
+        "This idea shapes the instruments that an Islamic treasury uses. Instead of interest-bearing loans, it uses contracts such as wakala, in which the bank invests money as an agent, and commodity murabaha, in which goods are bought and sold at a known profit.",
+        "Who does a treasury deal with? Mainly other banks, other financial institutions, large companies and wealthy individuals. Each trading partner is called a counterparty, and the treasury must judge how reliable each one is before dealing with it.",
+        "Every money market deal has the same basic details: the counterparty, the instrument, and whether the bank is accepting money (borrowing) or placing it (lending). It also records the trade date, the value date when money actually moves, the maturity date when it comes back, and the rate of profit.",
+        "The treasury's balancing act is simple to describe but hard to do. Too much idle cash means lost profit; too little liquidity means the bank cannot pay its customers on time. The coming lessons explain the tools that help it find the right balance."
+      ],
+      "v": [
+        "treasury",
+        "liquidity",
+        "counterparty",
+        "maturity",
+        "surplus"
+      ],
+      "q": [
+        "What is the main job of a bank's treasury?",
+        "What are the three markets in which a treasury works?",
+        "How is money viewed differently in conventional and Islamic economics?",
+        "What is a counterparty?",
+        "What details does every money market deal record?"
+      ],
+      "f": [
+        "Why do you think customers rarely see the treasury department?",
+        "Why is it risky for a bank to keep too much cash, and also too little?",
+        "Why must a treasury check the reliability of each counterparty?",
+        "Which of the three markets sounds most interesting to you, and why?",
+        "How does a family manage its own 'treasury' at home?"
+      ],
+      "tb": [
+        {
+          "t": "The three markets of a bank treasury",
+          "h": [
+            "Market",
+            "What is traded",
+            "Typical term",
+            "Islamic examples"
+          ],
+          "r": [
+            [
+              "Foreign exchange",
+              "Currencies",
+              "Spot (2 days) or forward",
+              "Spot deals, wa'ad forwards"
+            ],
+            [
+              "Capital market",
+              "Shares, bonds, sukuk",
+              "More than 1 year",
+              "Sovereign and corporate sukuk"
+            ],
+            [
+              "Money market",
+              "Short-term funds",
+              "Overnight to under 1 year",
+              "Wakala, commodity murabaha"
+            ]
+          ]
+        },
+        {
+          "t": "The details of every money market deal",
+          "h": [
+            "Item",
+            "Example"
+          ],
+          "r": [
+            [
+              "Counterparty",
+              "Bank A"
+            ],
+            [
+              "Instrument",
+              "Wakala"
+            ],
+            [
+              "Type",
+              "Placement (the bank lends)"
+            ],
+            [
+              "Trade date",
+              "21 January"
+            ],
+            [
+              "Value date",
+              "21 January"
+            ],
+            [
+              "Maturity date",
+              "21 February (31 days)"
+            ],
+            [
+              "Rate of profit",
+              "1.5% a year"
+            ]
+          ]
+        }
+      ],
+      "ex": [
+        {
+          "q": "A treasury places KWD 1,000,000 with another bank for 31 days at an expected profit rate of 1.5% a year. Using a 365-day year, how much profit will it receive?",
+          "a": "Profit = 1,000,000 × 1.5% × 31 / 365\nProfit = KWD 1,273.97"
+        },
+        {
+          "q": "In the same deal, is the treasury accepting or placing money? Which date tells it when the money comes back?",
+          "a": "It is placing money (lending its surplus).\nThe money comes back on the maturity date (21 February)."
+        },
+        {
+          "q": "Name the three markets a treasury works in, and give one instrument from each.",
+          "a": "Foreign exchange: a spot currency deal.\nCapital market: sukuk.\nMoney market: wakala or commodity murabaha."
+        }
+      ]
+    },
+    {
+      "c": 1,
+      "l": 2,
+      "d": "2026-12-21",
+      "a": [
+        "globe",
+        "coins"
+      ],
+      "t": "Treasury in Islamic Banks (2): Exchange Rate Regimes and Currency Quotes",
+      "src": "Based on the course \"Introduction to Treasury in Islamic Banks\" (Institute of Banking Studies, Kuwait, October 2022, presented by Meshal Alsaleh). Worked examples were recalculated by englii; rates and prices are teaching examples, not current market data.",
+      "p": [
+        "Foreign exchange simply means swapping one currency for another. Because one currency is always valued against another, prices are always quoted in pairs, such as USD/KWD or GBP/USD. Before a treasury can trade, it needs to understand how each currency's price is set.",
+        "There are two broad regimes. Under a fixed regime, the exchange rate is not allowed to fluctuate freely; it is tied to a standard such as gold or the US dollar. To defend that price, the central bank must hold sufficient foreign currency reserves, and any official change is called a revaluation (up) or a devaluation (down).",
+        "Under a floating regime, the rate moves with supply and demand in the market, and the central bank does not need to intervene. When a floating currency rises, we speak of appreciation; when it falls, depreciation.",
+        "In practice, many arrangements sit between these extremes. Several Gulf currencies, including the Omani rial, the Bahraini dinar, the UAE dirham and the Qatari riyal, are pegged to the US dollar alone. The Kuwaiti dinar is instead pegged to a basket, a weighted mix of major currencies. At the other end, the US dollar, the euro, the British pound and the Japanese yen float independently.",
+        "What moves exchange rates? Analysts usually separate two groups of factors. Fundamental factors include the balance of payments, economic growth, monetary policy and interest rates. Technical factors come from price charts themselves, such as moving averages and levels of support and resistance.",
+        "Quotes can be written in two ways. A direct quote shows one unit of foreign currency in terms of the home currency; in Kuwait, for example, 1 USD = 0.30760 KWD. An indirect quote shows one unit of the home currency in foreign terms; in the United Kingdom, 1 GBP = 1.1731 USD.",
+        "A useful rule of thumb is that an indirect quote is simply the reciprocal of the direct one. If one dollar costs 0.30760 dinars, then one dinar buys 1 ÷ 0.30760, or about 3.2510 dollars.",
+        "To avoid confusion, most markets quote currencies against one US dollar. The main exceptions are the euro, the pound, the Australian dollar and the New Zealand dollar, which are quoted as EUR/USD, GBP/USD, AUD/USD and NZD/USD.",
+        "The basket helps explain why USD/KWD moves only within a narrow range. In the course's five-year chart, from 2017 to 2022, the rate never went below 0.29767 or above 0.30990 dinars per dollar, a difference of only about 4%."
+      ],
+      "v": [
+        "regime",
+        "fluctuate",
+        "reserve",
+        "depreciation",
+        "reciprocal"
+      ],
+      "q": [
+        "Why are currencies always quoted in pairs?",
+        "What is the main difference between a fixed and a floating regime?",
+        "Why does a central bank with a fixed rate need large reserves?",
+        "How is the Kuwaiti dinar's arrangement different from the Omani rial's?",
+        "What is the difference between a direct and an indirect quote?"
+      ],
+      "f": [
+        "What are the advantages of a stable exchange rate for a trading economy?",
+        "Why might a country prefer a basket of currencies to a single peg?",
+        "Which fundamental factor do you think moves currencies most? Explain.",
+        "Do you think technical charts can really predict prices? Why or why not?",
+        "How does a change in exchange rates affect travellers and shoppers?"
+      ],
+      "tb": [
+        {
+          "t": "Fixed and floating exchange rate regimes",
+          "h": [
+            "Feature",
+            "Fixed regime",
+            "Floating regime"
+          ],
+          "r": [
+            [
+              "Can the rate fluctuate?",
+              "No",
+              "Yes"
+            ],
+            [
+              "Price set by",
+              "A standard (gold, USD, a basket)",
+              "Supply and demand"
+            ],
+            [
+              "Central bank",
+              "Needs large FX reserves",
+              "No need to intervene"
+            ],
+            [
+              "Change is called",
+              "Revaluation / devaluation",
+              "Appreciation / depreciation"
+            ]
+          ]
+        },
+        {
+          "t": "Examples of exchange rate arrangements",
+          "h": [
+            "Arrangement",
+            "Examples"
+          ],
+          "r": [
+            [
+              "Pegged to one currency",
+              "OMR, BHD, AED, QAR (to USD)"
+            ],
+            [
+              "Pegged to a basket",
+              "KWD"
+            ],
+            [
+              "Independent floating",
+              "USD, EUR, GBP, JPY"
+            ]
+          ]
+        }
+      ],
+      "ch": [
+        {
+          "t": "USD/KWD, 2017–2022 (dinars per dollar)",
+          "type": "bar",
+          "x": [
+            "Low",
+            "Average",
+            "High",
+            "Aug 2022"
+          ],
+          "y": [
+            0.29767,
+            0.30347,
+            0.3099,
+            0.30765
+          ],
+          "min": 0.29,
+          "n": "From the five-year chart in the course (August 2017 to August 2022)."
+        }
+      ],
+      "ex": [
+        {
+          "q": "In Kuwait, 1 USD = 0.30760 KWD. How many US dollars does one Kuwaiti dinar buy?",
+          "a": "1 ÷ 0.30760 = 3.2510\nOne dinar buys about 3.2510 US dollars."
+        },
+        {
+          "q": "In the UK, 1 GBP = 1.1731 USD. Write the reciprocal quote: how many pounds does one dollar buy?",
+          "a": "1 ÷ 1.1731 = 0.8524\nOne dollar buys about 0.8524 pounds."
+        },
+        {
+          "q": "Between 2017 and 2022, USD/KWD moved between 0.29767 and 0.30990. By what percentage is the high above the low?",
+          "a": "(0.30990 − 0.29767) ÷ 0.29767 × 100\n= 0.01223 ÷ 0.29767 × 100 ≈ 4.11%"
+        },
+        {
+          "q": "A floating currency falls from 1.20 to 1.14 against the dollar. Is this appreciation or depreciation, and by how much in percent?",
+          "a": "It is depreciation.\n(1.20 − 1.14) ÷ 1.20 × 100 = 5%"
+        }
+      ]
+    },
+    {
+      "c": 1,
+      "l": 2,
+      "d": "2026-12-21",
+      "a": [
+        "chart",
+        "coins"
+      ],
+      "t": "Treasury in Islamic Banks (3): Bid, Offer and the Spread",
+      "src": "Based on the course \"Introduction to Treasury in Islamic Banks\" (Institute of Banking Studies, Kuwait, October 2022, presented by Meshal Alsaleh). Worked examples were recalculated by englii; rates and prices are teaching examples, not current market data.",
+      "p": [
+        "When a dealer gives a currency price, it always contains two numbers. Take the quote USD/CAD 1.3023 / 1.3043. The first number is the bid and the second is the offer, also called the ask. The gap between them is the spread, and it is how the dealer earns a living.",
+        "In this pair, the US dollar is the base currency and the Canadian dollar is the quoted, or second, currency. The price tells us how many Canadian dollars one US dollar is worth.",
+        "The quoter, meaning the bank that gives the price, is ready to buy the base currency at the bid and sell it at the offer. So at 1.3023 it buys US dollars and pays Canadian dollars, and at 1.3043 it sells US dollars and receives Canadian dollars.",
+        "The spread here is 1.3043 − 1.3023 = 0.0020, or 20 points. In the currency market, the smallest standard step is called a pip, so dealers say the spread is 20 pips.",
+        "Dealers rarely repeat the whole price. The first part, 1.30, is the big figure, which everyone in the market already knows. The last two digits, 23 and 43, are the small figures. So when a dealer simply says \"23/43\", the full price is understood to be 1.3023 / 1.3043.",
+        "The same logic works for every pair. For USD/JPY at 137.52 / 137.76, the quoter buys dollars and sells yen at 137.52, and sells dollars and buys yen at 137.76. For EUR/GBP at 0.84790 / 0.85000, it buys euros at the bid and sells them at the offer.",
+        "Why are some spreads wide and others narrow? The course lists six reasons: the liquidity of the pair, its volatility, the counterparty, the dealer's current position, the dealer's views on where the market is going, and the size of the deal.",
+        "A simple way to avoid mistakes is to remember that the quoter always wins the spread. Whoever asks for the price buys at the higher number and sells at the lower one, so the price the customer gets is always the one that is less favourable to the customer.",
+        "This simple rule is the foundation for everything that follows, from cross rates to forward prices."
+      ],
+      "v": [
+        "bid",
+        "quote",
+        "pip",
+        "volatility"
+      ],
+      "q": [
+        "In the quote USD/CAD 1.3023 / 1.3043, which number is the bid and which is the offer?",
+        "Which currency is the base currency in USD/JPY?",
+        "How large is the spread in the USD/CAD example, in pips?",
+        "What do dealers mean when they say only \"23/43\"?",
+        "Name three things that can make a spread wider."
+      ],
+      "f": [
+        "Why do you think the spread is wider for a less liquid currency?",
+        "Have you ever exchanged money while travelling? Did you notice a buying and a selling rate?",
+        "Why might a dealer change the spread when the market is very volatile?",
+        "Is it fair that the customer always gets the less favourable price? Explain.",
+        "How could technology make spreads smaller for ordinary customers?"
+      ],
+      "tb": [
+        {
+          "t": "Reading a two-way price",
+          "h": [
+            "Pair",
+            "Bid",
+            "Offer",
+            "At the bid, the quoter…",
+            "At the offer, the quoter…"
+          ],
+          "r": [
+            [
+              "USD/CAD",
+              "1.3023",
+              "1.3043",
+              "buys USD, sells CAD",
+              "sells USD, buys CAD"
+            ],
+            [
+              "USD/JPY",
+              "137.52",
+              "137.76",
+              "buys USD, sells JPY",
+              "sells USD, buys JPY"
+            ],
+            [
+              "EUR/GBP",
+              "0.84790",
+              "0.85000",
+              "buys EUR, sells GBP",
+              "sells EUR, buys GBP"
+            ]
+          ]
+        }
+      ],
+      "ch": [
+        {
+          "t": "Spreads in the course's example quotes (pips)",
+          "type": "bar",
+          "x": [
+            "USD/CHF",
+            "GBP/USD",
+            "USD/CAD",
+            "EUR/GBP",
+            "USD/JPY"
+          ],
+          "y": [
+            10,
+            10,
+            20,
+            21,
+            24
+          ],
+          "n": "Spread = offer − bid. For yen pairs, one pip is 0.01; for the others, 0.0001."
+        }
+      ],
+      "ex": [
+        {
+          "q": "You are quoted GBP/USD 1.1740/50, GBP/CHF 1.1340/50, CHF/JPY 142.60/70 and USD/CHF 0.9660/70. At what rate does the quoter buy USD against CHF?",
+          "a": "USD is the base currency in USD/CHF, and the quoter buys the base at the bid.\nAnswer: 0.9660"
+        },
+        {
+          "q": "Using the same quotes, at what rate does the quoter sell USD against GBP?",
+          "a": "In GBP/USD, selling USD means buying GBP, the base currency, so the quoter uses the bid.\nAnswer: 1.1740"
+        },
+        {
+          "q": "At what rate do you buy CHF against JPY?",
+          "a": "CHF is the base in CHF/JPY. You buy the base, so the quoter sells it to you at the offer.\nAnswer: 142.70"
+        },
+        {
+          "q": "At what rate do you sell JPY against CHF?",
+          "a": "Selling JPY for CHF means buying CHF, the base currency, so again you pay the offer.\nAnswer: 142.70"
+        },
+        {
+          "q": "A dealer buys USD 1,000,000 at 1.3023 and sells the same amount at 1.3043. What is the profit, and in which currency?",
+          "a": "1,000,000 × (1.3043 − 1.3023) = 1,000,000 × 0.0020\nProfit = CAD 2,000"
+        }
+      ]
+    },
+    {
+      "c": 1,
+      "l": 2,
+      "d": "2026-12-21",
+      "a": [
+        "globe",
+        "chart"
+      ],
+      "t": "Treasury in Islamic Banks (4): Cross Rates and Forward Prices",
+      "src": "Based on the course \"Introduction to Treasury in Islamic Banks\" (Institute of Banking Studies, Kuwait, October 2022, presented by Meshal Alsaleh). Worked examples were recalculated by englii; rates and prices are teaching examples, not current market data.",
+      "p": [
+        "Most currencies are quoted against the US dollar. A price between two currencies that does not include the dollar, such as Swiss francs against Japanese yen, is called a cross rate. It can be derived from two dollar quotes that share a common currency.",
+        "Suppose USD/CHF is 0.9660 / 0.9670 and USD/JPY is 137.52 / 137.76. To find the CHF/JPY bid, the quoter must buy francs and sell yen. Through the dollar, that means selling dollars for francs at 0.9670 and buying dollars with yen at 137.52. So the bid is 137.52 ÷ 0.9670 = 142.21 yen per franc.",
+        "For the offer, the steps are reversed: 137.76 ÷ 0.9660 = 142.61. The cross rate is therefore 142.21 / 142.61. The course sums up the method in a short rule: when the common currency is the base in both quotes, or the quoted currency in both, cross the numbers and divide; when it is the base in one and the quoted currency in the other, multiply.",
+        "Time adds a second layer. A spot deal normally settles two working days after the trade, while a forward deal settles later, sometimes years later. Forward prices are not forecasts of where the spot rate will be; they are calculated from today's spot rate and the interest rate differential between the two currencies.",
+        "The logic is that there is no free lunch, because time has a value. If a bank agrees today to buy dollars in one month, it can protect itself by selling dollars now, borrowing them for a month and lending the francs it receives. The net cost of that borrowing and lending must be built into the forward price.",
+        "The formula is: forward = spot × (1 + quoted-currency rate × days/basis) ÷ (1 + base-currency rate × days/basis).",
+        "In the course example, spot USD/CHF is 0.9660 / 0.9670, one-month dollar rates are 3.0% to 3.5%, franc rates are 1.0% to 1.5%, and the month has 31 days. The forward bid is 0.9660 × (1 + 1.0% × 31/365) ÷ (1 + 3.5% × 31/365) = 0.96395, about 20 pips below spot.",
+        "The rule to remember is that the currency with the higher interest rate trades at a lower forward price. Because dollar rates are higher than franc rates here, the forward USD/CHF price falls further below spot as the period gets longer.",
+        "For Islamic banks, a conventional forward contract raises concerns about deferred exchange of currencies. To hedge, they commonly use a wa'ad, a binding promise to exchange currencies on a future date at an agreed rate, or an exchange of deposits structured as a currency swap."
+      ],
+      "v": [
+        "derive",
+        "forward",
+        "differential",
+        "hedge"
+      ],
+      "q": [
+        "What is a cross rate?",
+        "How is the CHF/JPY bid calculated from USD/CHF and USD/JPY?",
+        "When should you multiply instead of divide to find a cross rate?",
+        "Why are forward prices not forecasts of the future spot rate?",
+        "Which tool do Islamic banks commonly use instead of a conventional forward?"
+      ],
+      "f": [
+        "Why do you think most currencies are quoted against the US dollar?",
+        "Can you explain the idea of \"no free lunch\" in your own words?",
+        "Why would a company want to fix an exchange rate months in advance?",
+        "What risks does a bank face if it does not hedge its currency positions?",
+        "Why is it useful for students to practise these calculations by hand?"
+      ],
+      "tb": [
+        {
+          "t": "Cross-rate rule",
+          "h": [
+            "Where is the common currency?",
+            "Example",
+            "Method"
+          ],
+          "r": [
+            [
+              "Base in both quotes",
+              "USD/CHF and USD/JPY",
+              "Cross and divide"
+            ],
+            [
+              "Quoted in both quotes",
+              "EUR/USD and GBP/USD",
+              "Cross and divide"
+            ],
+            [
+              "Base in one, quoted in the other",
+              "EUR/USD and USD/JPY",
+              "Multiply"
+            ]
+          ]
+        },
+        {
+          "t": "One-month forward USD/CHF (31 days)",
+          "h": [
+            "",
+            "Spot",
+            "Rates used",
+            "Forward",
+            "Forward points"
+          ],
+          "r": [
+            [
+              "Bid",
+              "0.9660",
+              "CHF 1.0%, USD 3.5%",
+              "0.96395",
+              "−20.45"
+            ],
+            [
+              "Offer",
+              "0.9670",
+              "CHF 1.5%, USD 3.0%",
+              "0.96577",
+              "−12.29"
+            ]
+          ]
+        }
+      ],
+      "ch": [
+        {
+          "t": "Forward USD/CHF bid falls as time passes",
+          "type": "line",
+          "x": [
+            "Spot",
+            "1M",
+            "3M",
+            "6M",
+            "1Y"
+          ],
+          "y": [
+            0.966,
+            0.964,
+            0.96,
+            0.9542,
+            0.9427
+          ],
+          "min": 0.94,
+          "n": "Calculated with the same rates (USD 3.5%, CHF 1.0%) for 31, 91, 182 and 365 days."
+        }
+      ],
+      "ex": [
+        {
+          "q": "USD/CHF is 0.9660 / 0.9670 and USD/JPY is 137.52 / 137.76. Calculate the CHF/JPY bid.",
+          "a": "Bid = 137.52 ÷ 0.9670 = 142.21 yen per franc"
+        },
+        {
+          "q": "Using the same quotes, calculate the CHF/JPY offer.",
+          "a": "Offer = 137.76 ÷ 0.9660 = 142.61 yen per franc\nCross rate: 142.21 / 142.61"
+        },
+        {
+          "q": "Calculate the one-month forward USD/CHF offer: spot offer 0.9670, CHF rate 1.5%, USD rate 3.0%, 31 days, 365-day basis.",
+          "a": "0.9670 × (1 + 0.015 × 31/365) ÷ (1 + 0.030 × 31/365)\n= 0.9670 × 1.001274 ÷ 1.002548 = 0.96577\nForward points = 0.96577 − 0.9670 ≈ −12.3 pips"
+        },
+        {
+          "q": "The base currency has a higher interest rate than the quoted currency. Will the forward price be above or below spot?",
+          "a": "Below spot. The currency with the higher interest rate trades at a lower forward price."
+        }
+      ]
+    },
+    {
+      "c": 1,
+      "l": 2,
+      "d": "2026-12-21",
+      "a": [
+        "chart",
+        "bank"
+      ],
+      "t": "Treasury in Islamic Banks (5): The Money Market and the Value of Time",
+      "src": "Based on the course \"Introduction to Treasury in Islamic Banks\" (Institute of Banking Studies, Kuwait, October 2022, presented by Meshal Alsaleh). Worked examples were recalculated by englii; rates and prices are teaching examples, not current market data.",
+      "p": [
+        "The money market is the part of the financial market where instruments with very short maturities and high liquidity are traded. Banks, companies and investors use it to borrow and lend for periods from one night to just under a year.",
+        "At its heart, it moves funds between those with a surplus and those with a deficit. It is mostly a wholesale market with very large deals, and prices are usually two-way, with a bid and an offer. Some instruments are negotiable, meaning they can be sold to someone else before maturity, while others, such as interbank deposits, cannot.",
+        "Interbank deposits are unsecured, so rates are tiered according to the borrower's credit quality. Domestic deposits tend to be less liquid, carry wider spreads and must meet local reserve requirements, while euromarket deposits, held outside the currency's home country, are very liquid with narrower spreads.",
+        "Every deal rests on the time value of money. With simple interest, the future value is FV = PV × (1 + R × d/B), where R is the yearly rate, d the number of days and B the year basis of 360 or 365 days, depending on the currency.",
+        "When profit is reinvested, it compounds. If the period is split into shorter steps, each step earns profit on the profit already earned, so FV = PV × (1 + R × d/B) raised to the number of periods. A deposit compounded every 90 days therefore grows a little faster than one paid at simple interest.",
+        "Because rates can be quoted with different frequencies, the treasury often needs equivalent rates. The key principle is that two rates are equivalent when they produce the same future value. For example, 10% paid every six months is equivalent to 10.25% paid once a year.",
+        "Returns are measured in three common ways: the holding period return, or the total gain over the deal; the annual percentage return, which scales that gain to a year; and the effective annual return, which also includes compounding.",
+        "Interest rates also differ by maturity. Plotting them gives a yield curve. In the course's example of Kuwaiti dinar deposit rates, the curve rises from 1.56% overnight to 3.19% for one year, because lenders usually want more profit for tying up money longer.",
+        "Islamic banks follow the same mathematics, but they describe the return as a profit rate and earn it through Shariah-compliant contracts, which the next lesson explains."
+      ],
+      "v": [
+        "negotiable",
+        "yield",
+        "equivalent",
+        "frequency"
+      ],
+      "q": [
+        "What kinds of instruments are traded in the money market?",
+        "What does it mean that an instrument is negotiable?",
+        "How do domestic and euromarket interbank deposits differ?",
+        "What is the difference between simple and compound interest?",
+        "Why does the example yield curve slope upwards?"
+      ],
+      "f": [
+        "Why do you think the money market is mainly a wholesale market?",
+        "When would a bank choose a short deposit instead of a long one?",
+        "Why is it important to compare rates on the same basis and frequency?",
+        "How does compounding affect a family's savings over many years?",
+        "What could make a yield curve slope downwards instead of upwards?"
+      ],
+      "tb": [
+        {
+          "t": "Money market instruments compared",
+          "h": [
+            "Instrument",
+            "Form",
+            "Maturity",
+            "Main attraction"
+          ],
+          "r": [
+            [
+              "Interbank deposits",
+              "Interest-bearing",
+              "Overnight to 12 months",
+              "Covers short-term funding needs"
+            ],
+            [
+              "Certificates of deposit",
+              "Interest-bearing",
+              "7 days to 1 year",
+              "Bank funding; liquid for investors"
+            ],
+            [
+              "Treasury bills",
+              "Discount",
+              "Up to 1 year",
+              "Safe and liquid"
+            ],
+            [
+              "Bankers' acceptances",
+              "Discount",
+              "Up to 6 months",
+              "Relatively safe, low cost"
+            ],
+            [
+              "Commercial paper",
+              "Discount",
+              "30 to 270 days",
+              "Cheaper than bank borrowing"
+            ],
+            [
+              "Repos",
+              "Interest or discount",
+              "Overnight to 12 months",
+              "Secured and liquid"
+            ]
+          ]
+        },
+        {
+          "t": "Domestic and euromarket interbank deposits",
+          "h": [
+            "Feature",
+            "Domestic",
+            "Euromarket"
+          ],
+          "r": [
+            [
+              "Liquidity",
+              "Less liquid",
+              "Very liquid"
+            ],
+            [
+              "Spread",
+              "Wider",
+              "Narrower"
+            ],
+            [
+              "Reserve requirements",
+              "Yes",
+              "No"
+            ],
+            [
+              "Settlement",
+              "Can be same day",
+              "Usually two working days"
+            ]
+          ]
+        }
+      ],
+      "ch": [
+        {
+          "t": "Example KWD deposit curve (% a year)",
+          "type": "line",
+          "x": [
+            "O/N",
+            "1W",
+            "1M",
+            "3M",
+            "6M",
+            "1Y"
+          ],
+          "y": [
+            1.56,
+            2.03,
+            2.31,
+            2.63,
+            2.88,
+            3.19
+          ],
+          "u": "%",
+          "n": "Rates from the course example (2022), shown to illustrate the shape of a yield curve."
+        }
+      ],
+      "ex": [
+        {
+          "q": "A bank deposits KWD 2,000,000 for 90 days at 2.63% simple interest on a 365-day basis. What is the future value?",
+          "a": "FV = 2,000,000 × (1 + 0.0263 × 90/365)\n= 2,000,000 × 1.0064849 = KWD 2,012,969.86\nProfit = KWD 12,969.86"
+        },
+        {
+          "q": "USD 1,000,000 is invested for 360 days at 3% a year, compounded every 90 days (360-day basis). What is the future value, and how much more is it than simple interest?",
+          "a": "Each period: 1 + 0.03 × 90/360 = 1.0075; there are 4 periods.\nFV = 1,000,000 × 1.0075⁴ = USD 1,030,339.10\nSimple interest gives 1,030,000, so compounding adds USD 339.10."
+        },
+        {
+          "q": "An investment pays 10% a year with profit paid every six months. What is the equivalent rate paid once a year?",
+          "a": "(1 + 0.10/2)² − 1 = 1.1025 − 1 = 0.1025\nEquivalent annual rate = 10.25%"
+        },
+        {
+          "q": "What is the quarterly rate that is equivalent to 5% paid semi-annually?",
+          "a": "(1 + R/4)⁴ = (1 + 0.05/2)²\nR = 4 × ((1.025)^(1/2) − 1) = 4.969% a year, paid quarterly"
+        },
+        {
+          "q": "USD is invested for 120 days at 3% (360-day basis), compounded every 40 days. What is the effective annual rate?",
+          "a": "FV for 120 days = (1 + 0.03 × 40/360)³ = 1.0100334\nEAR = (1.0100334^(365/120) − 1) × 100 = 3.083% a year\nOn an ACT/360 basis: 3.083 × 360/365 = 3.041%"
+        }
+      ]
+    },
+    {
+      "c": 1,
+      "l": 2,
+      "d": "2026-12-21",
+      "a": [
+        "scales",
+        "scroll"
+      ],
+      "t": "Treasury in Islamic Banks (6): Wakala, Commodity Murabaha and Sukuk",
+      "src": "Based on the course \"Introduction to Treasury in Islamic Banks\" (Institute of Banking Studies, Kuwait, October 2022, presented by Meshal Alsaleh). Worked examples were recalculated by englii; rates and prices are teaching examples, not current market data.",
+      "p": [
+        "An Islamic treasury needs the same things as any other: a safe place for spare cash and a quick way to raise funds. It meets these needs with contracts built on agency, trade and ownership rather than interest. The course highlights four main tools: wakala investment agreements, commodity murabaha, sukuk issued by the International Islamic Liquidity Management Corporation (IILM) and sukuk issued by the Islamic Development Bank.",
+        "In a wakala agreement, a customer appoints the bank as its agent to invest money. The customer, called the muwakkil, provides the funds with investment instructions, and the bank, the wakil, invests them for an agreed period and charges an agency fee.",
+        "When the investment matures, the customer receives the capital plus the expected profit agreed at the start. If the realized profit is higher than that expectation, the extra is usually kept by the bank as an incentive, under the terms of the agreement.",
+        "Commodity murabaha uses real goods, usually metals traded in international markets. In the first step, the bank buys a commodity from a broker and becomes its owner. It then sells the commodity to the customer at cost plus a known profit, with payment deferred, which creates a debt.",
+        "If the customer needs cash rather than metal, it can appoint the bank as its agent to sell the commodity immediately to a second broker. The broker pays at once, the bank passes the cash to the customer, and the customer repays the deferred price later. This version is known as tawarruq, and it is widely used to manage short-term liquidity.",
+        "Sukuk are certificates that represent ownership of assets. In a common ijara structure, a special purpose vehicle buys assets from the originator, leases them back and passes the rental income to the sukuk holders. At maturity, the originator buys the assets back, and the investors receive their capital.",
+        "Sukuk can be issued by governments or companies, can pay a fixed or a floating return, and can repay the capital all at once, known as a bullet, or gradually, known as amortizing. Treasuries use them both as liquidity tools and as investments.",
+        "Each tool must be judged on three points: counterparty risk, how it appears on the balance sheet, and how complex it is to process and settle. A wakala is simple to process, a commodity murabaha needs brokers and several documents, and sukuk require a market where they can be traded."
+      ],
+      "v": [
+        "agent",
+        "commodity",
+        "broker",
+        "certificate",
+        "lease"
+      ],
+      "q": [
+        "What is the role of the bank in a wakala agreement?",
+        "What happens to profit above the expected rate in a wakala?",
+        "How does a commodity murabaha create a debt?",
+        "What is tawarruq, and why do treasuries use it?",
+        "What do sukuk holders own in an ijara structure?"
+      ],
+      "f": [
+        "Why do you think Islamic banks use real commodities in murabaha deals?",
+        "Which tool seems simplest to you, and which seems most complex? Why?",
+        "What risks might a customer face in a wakala agreement?",
+        "Why is a market for trading sukuk important for liquidity?",
+        "How might technology make commodity murabaha faster to process?"
+      ],
+      "tb": [
+        {
+          "t": "Islamic money market tools compared",
+          "h": [
+            "Tool",
+            "Basis",
+            "How the return is earned",
+            "Typical use"
+          ],
+          "r": [
+            [
+              "Wakala",
+              "Agency",
+              "Profit from the invested funds, minus the bank's fee",
+              "Placing and accepting short-term funds"
+            ],
+            [
+              "Commodity murabaha",
+              "Sale at cost plus profit",
+              "Agreed mark-up on a commodity sale",
+              "Short-term funding and placement"
+            ],
+            [
+              "Sukuk (ijara)",
+              "Ownership of leased assets",
+              "Rental income",
+              "Liquidity buffer or investment"
+            ]
+          ]
+        },
+        {
+          "t": "The seven steps of a commodity murabaha",
+          "h": [
+            "Step",
+            "What happens"
+          ],
+          "r": [
+            [
+              "1",
+              "The bank buys a commodity from Broker A and pays for it"
+            ],
+            [
+              "2",
+              "The bank sells it to the customer at cost plus profit, on deferred payment"
+            ],
+            [
+              "3",
+              "The customer asks the bank, as its agent, to sell the commodity"
+            ],
+            [
+              "4",
+              "The bank sells it to Broker B"
+            ],
+            [
+              "5",
+              "Broker B pays immediately and takes ownership"
+            ],
+            [
+              "6",
+              "The bank passes the cash to the customer"
+            ],
+            [
+              "7",
+              "The customer pays the deferred price at maturity"
+            ]
+          ]
+        }
+      ],
+      "ex": [
+        {
+          "q": "A customer places KWD 1,000,000 with a bank under a wakala for 90 days at an expected profit rate of 1.625% a year (365-day basis). How much expected profit will the customer receive?",
+          "a": "1,000,000 × 1.625% × 90/365 = KWD 4,006.85"
+        },
+        {
+          "q": "In the same wakala, the investment actually earns 2.0% a year. How much extra profit is there, and who usually keeps it?",
+          "a": "Realized profit = 1,000,000 × 2.0% × 90/365 = KWD 4,931.51\nExtra = 4,931.51 − 4,006.85 = KWD 924.66, usually kept by the bank as an incentive under the agreement."
+        },
+        {
+          "q": "A bank buys metal for KWD 500,000 and sells it to a customer at cost plus a profit of 1.5% a year for 31 days (365-day basis). What is the deferred sale price?",
+          "a": "500,000 × (1 + 0.015 × 31/365) = KWD 500,636.99\nProfit = KWD 636.99"
+        },
+        {
+          "q": "A 100 million ijara sukuk pays a fixed rental return of 4% a year in two equal payments. How much does each payment total?",
+          "a": "100,000,000 × 4% ÷ 2 = 2,000,000 every six months"
+        }
+      ]
+    },
+    {
+      "c": 1,
+      "l": 2,
+      "d": "2026-12-21",
+      "a": [
+        "scales",
+        "bank"
+      ],
+      "t": "Treasury in Islamic Banks (7): Financing Limits and Liquidity Gaps",
+      "src": "Based on the course \"Introduction to Treasury in Islamic Banks\" (Institute of Banking Studies, Kuwait, October 2022, presented by Meshal Alsaleh). Worked examples were recalculated by englii; rates and prices are teaching examples, not current market data.",
+      "p": [
+        "A bank's biggest promise is that depositors can get their money back when it is due. Two simple tools help the treasury keep that promise: a maximum financing limit and a maturity mismatch, or gap, report.",
+        "The financing limit links lending to stable sources of funds. In the course example, each type of deposit is multiplied by a deployment percentage to find how much of it may be used for financing. Customer deposits and deposits from non-bank institutions count at 90%, while deposits from other banks count at 0%.",
+        "With KWD 135 million of government deposits, 465 million of private sector deposits and 70 million from non-bank financial institutions, the bank may finance up to 603 million. Its actual financing assets are 542.05 million, so it still has a surplus capacity of 60.95 million, and its utilization is 89.9%.",
+        "The second tool looks at timing. Assets and liabilities are sorted into maturity buckets: up to 7 days, 7 days to 1 month, 1 to 3 months, 3 to 6 months, 6 months to 1 year, and over 1 year.",
+        "For each bucket, the gap is assets minus liabilities. A positive gap means more money is coming in than going out during that period; a negative gap means the bank must find funds from elsewhere. Adding the gaps from the shortest bucket onwards gives the cumulative gap.",
+        "Dividing the cumulative gap by total liabilities shows its size in percentage terms. In the course example, the cumulative gap for each short-term bucket is compared with a limit that becomes looser as the period gets longer: −10% for up to 7 days, −20% to 1 month, −30% to 3 months and −40% to 6 months.",
+        "In our worked example, the cumulative gap moves from +0.92% in the first week to −7.34% by the one-year bucket. Every figure stays well inside its limit, so the bank's short-term position looks comfortable.",
+        "Banks prepare this report for all currencies together and also separately for dinars and for foreign currencies, because a surplus in one currency cannot always be used to cover a shortage in another.",
+        "Taken together, these two reports turn a vague question, \"Are we liquid enough?\", into clear numbers that the treasury can watch every day."
+      ],
+      "v": [
+        "mismatch",
+        "bucket",
+        "utilization",
+        "limit"
+      ],
+      "q": [
+        "What are the two tools that help a treasury manage liquidity?",
+        "Why do deposits from other banks count at 0% in the financing limit?",
+        "How is utilization calculated?",
+        "What does a negative gap in a maturity bucket mean?",
+        "Why are gap reports also prepared separately for each currency?"
+      ],
+      "f": [
+        "Why is it dangerous for a bank to finance long-term assets with short-term deposits?",
+        "Why do you think the limits become looser for longer periods?",
+        "What could a bank do if its one-month gap went beyond the limit?",
+        "How is a household budget similar to a liquidity gap report?",
+        "Which of these two tools do you find easier to understand, and why?"
+      ],
+      "tb": [
+        {
+          "t": "Maximum financing limit (KWD)",
+          "h": [
+            "Source of funds",
+            "Balance",
+            "Deployment",
+            "Allowed financing"
+          ],
+          "r": [
+            [
+              "Government deposits",
+              "135,000,000",
+              "90%",
+              "121,500,000"
+            ],
+            [
+              "Private sector deposits",
+              "465,000,000",
+              "90%",
+              "418,500,000"
+            ],
+            [
+              "Non-bank FI deposits",
+              "70,000,000",
+              "90%",
+              "63,000,000"
+            ],
+            [
+              "Deposits from banks",
+              "95,000,000",
+              "0%",
+              "0"
+            ],
+            [
+              "Total",
+              "765,000,000",
+              "",
+              "603,000,000"
+            ]
+          ],
+          "n": "Actual financing assets: 542,050,000. Surplus capacity: 60,950,000. Utilization: 89.9%."
+        },
+        {
+          "t": "Liquidity gap report (KWD million)",
+          "h": [
+            "Bucket",
+            "Assets",
+            "Liabilities",
+            "Gap",
+            "Cumulative gap",
+            "Cumulative %"
+          ],
+          "r": [
+            [
+              "Up to 7 days",
+              "150",
+              "140",
+              "+10",
+              "+10",
+              "+0.92%"
+            ],
+            [
+              "7 days–1 month",
+              "160",
+              "150",
+              "+10",
+              "+20",
+              "+1.83%"
+            ],
+            [
+              "1–3 months",
+              "230",
+              "250",
+              "−20",
+              "0",
+              "0.00%"
+            ],
+            [
+              "3–6 months",
+              "180",
+              "200",
+              "−20",
+              "−20",
+              "−1.83%"
+            ],
+            [
+              "6 months–1 year",
+              "40",
+              "100",
+              "−60",
+              "−80",
+              "−7.34%"
+            ],
+            [
+              "Over 1 year",
+              "400",
+              "250",
+              "+150",
+              "+70",
+              "+6.42%"
+            ]
+          ],
+          "n": "Worked example. Cumulative % = cumulative gap ÷ total liabilities (1,090)."
+        }
+      ],
+      "ch": [
+        {
+          "t": "Cumulative gap as % of total liabilities",
+          "type": "bar",
+          "x": [
+            "7D",
+            "1M",
+            "3M",
+            "6M",
+            "1Y",
+            "1Y+"
+          ],
+          "y": [
+            0.92,
+            1.83,
+            0,
+            -1.83,
+            -7.34,
+            6.42
+          ],
+          "u": "%",
+          "n": "Limits in the course example: −10% (7 days), −20% (1 month), −30% (3 months), −40% (6 months)."
+        }
+      ],
+      "ex": [
+        {
+          "q": "A bank has KWD 200 million of private sector deposits and KWD 50 million of deposits from other banks. With deployment rates of 90% and 0%, what is its maximum financing?",
+          "a": "200,000,000 × 90% + 50,000,000 × 0% = KWD 180,000,000"
+        },
+        {
+          "q": "The same bank has financing assets of KWD 162 million. What is its utilization, and how much capacity is left?",
+          "a": "Utilization = 162 ÷ 180 = 90%\nRemaining capacity = 180 − 162 = KWD 18 million"
+        },
+        {
+          "q": "In the 3–6 month bucket, assets are 180 and liabilities are 200. The cumulative gap before this bucket is 0. What are the gap and the new cumulative gap?",
+          "a": "Gap = 180 − 200 = −20\nCumulative gap = 0 + (−20) = −20"
+        },
+        {
+          "q": "Total liabilities are 1,090 and the cumulative gap at one month is −250. The limit is −20%. Is the bank within the limit?",
+          "a": "−250 ÷ 1,090 = −22.9%\nThis is beyond the −20% limit, so the bank would need to raise or extend funding."
         }
       ]
     }

@@ -151,9 +151,26 @@ body.is-home .wa svg{width:26px;height:26px}
 .dt table{width:100%;border-collapse:collapse;font-size:15px;font-variant-numeric:tabular-nums}
 .dt th{background:#1d5a8a;color:#fff;font-weight:600;font-size:13px;padding:11px 12px;text-align:right;vertical-align:bottom;line-height:1.3}
 .dt th:first-child,.dt td.k{text-align:left}
-.dt td{padding:11px 12px;border-top:1px solid #e6ebf1;text-align:right;white-space:nowrap}
+.dt td{padding:11px 12px;border-top:1px solid #e6ebf1;text-align:left;line-height:1.4;vertical-align:top;min-width:64px}
+.dt td.n,.dt th.n{text-align:right;white-space:nowrap}.dt th.t{text-align:left}
 .dt tbody tr:nth-child(even){background:#f6f9fc}
 .dt td.k{font-weight:600;color:#2b2b2b}
 .dt td.up{color:#b4540f;font-weight:700}.dt td.down{color:#1d5a8a;font-weight:700}
 .dtn{font-size:13px;color:#6b6b6b;margin-top:8px;line-height:1.5}
-@media(max-width:600px){.dt table{font-size:14px}.dt th{font-size:12px}.dt th,.dt td{padding:9px 7px}}
+@media(max-width:600px){.dt table{font-size:13px}.dt th{font-size:12px}.dt th,.dt td{padding:8px 6px}.dt td{min-width:0}}
+.dc svg{width:100%;height:auto;display:block;border:1px solid #dfe6ee;border-radius:10px;background:#fbfcfe}
+.dc .cg{stroke:#e3e9f0;stroke-width:1}.dc .c0{stroke:#9aa6b4}
+.dc .cy{font-size:12px;fill:#6b6b6b;text-anchor:end;font-family:inherit}
+.dc .cx{font-size:13px;fill:#3d3d3d;text-anchor:middle;font-weight:600;font-family:inherit}
+.dc .cv{font-size:13px;fill:#1b2a5a;text-anchor:middle;font-weight:700;font-family:inherit}
+.dc .cb{fill:#2b7bb9}.dc .cb.neg{fill:#d0742a}
+.dc .cl{fill:none;stroke:#2b7bb9;stroke-width:3;stroke-linejoin:round}.dc .cd{fill:#fff;stroke:#1d5a8a;stroke-width:3}
+.pb{border-bottom:1px solid #eee;padding-bottom:6px;margin-bottom:6px}
+.ans{margin:0 8px 12px 38px}
+.ans summary{cursor:pointer;color:#1d5a8a;font-weight:600;font-size:15px;min-height:40px;display:flex;align-items:center;list-style:none}
+.ans summary::-webkit-details-marker{display:none}
+.ans summary::before{content:'▸';display:inline-block;margin-right:8px;transition:transform .2s}
+.ans[open] summary::before{transform:rotate(90deg)}
+.ans>div{background:#f3f8fd;border-left:3px solid #2b7bb9;padding:10px 14px;font-size:15px;line-height:1.6;font-variant-numeric:tabular-nums}
+.ans p{margin:4px 0}
+@media(max-width:600px){.ans{margin-left:8px}}
