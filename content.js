@@ -552,6 +552,326 @@ const EXTRA = {
         "The coin's price gained ",
         " after the news."
       ]
+    ],
+    "venture": [
+      "/ˈventʃə/",
+      "n.",
+      "مشروع تجاري جديد (فيه مخاطرة)",
+      "a new business activity that may or may not succeed",
+      [
+        "Opening a food truck was her first business ",
+        ", and it went very well."
+      ]
+    ],
+    "engineer": [
+      "/ˌendʒɪˈnɪə/",
+      "n.",
+      "مهندس",
+      "a person who designs, builds or repairs machines and systems",
+      [
+        "The ",
+        " fixed the broken machine in less than an hour."
+      ]
+    ],
+    "handheld": [
+      "/ˈhændheld/",
+      "adj.",
+      "محمول باليد",
+      "small enough to be held and used in your hands",
+      [
+        "My brother plays on a ",
+        " game during long car trips."
+      ]
+    ],
+    "console": [
+      "/ˈkɒnsəʊl/",
+      "n.",
+      "جهاز ألعاب فيديو",
+      "a machine for playing video games, usually connected to a television",
+      [
+        "We connected the new game ",
+        " to the TV in the living room."
+      ]
+    ],
+    "reinvent": [
+      "/ˌriːɪnˈvent/",
+      "v.",
+      "يعيد ابتكار؛ يغيّر نفسه كليًا",
+      "to change something or yourself so much that it seems completely new",
+      [
+        "After twenty years, the old bakery decided to ",
+        " itself as a modern café."
+      ]
+    ],
+    "dissent": [
+      "/dɪˈsent/",
+      "v.",
+      "يعترض / يخالف الرأي",
+      "to disagree with a decision that most others support",
+      [
+        "Most of the team agreed, but two members chose to ",
+        " and voted no."
+      ]
+    ],
+    "cumulative": [
+      "/ˈkjuːmjələtɪv/",
+      "adj.",
+      "تراكمي",
+      "growing bigger as more and more is added over time",
+      [
+        "Small daily savings have a large ",
+        " effect after many years."
+      ]
+    ],
+    "accommodative": [
+      "/əˈkɒmədeɪtɪv/",
+      "adj.",
+      "تيسيري / داعم (في السياسة النقدية)",
+      "making money easy and cheap to borrow in order to support the economy",
+      [
+        "Low interest rates are a sign of an ",
+        " policy by the central bank."
+      ]
+    ],
+    "mortgage": [
+      "/ˈmɔːɡɪdʒ/",
+      "n.",
+      "قرض عقاري / رهن عقاري",
+      "a long-term loan used to buy a house or flat",
+      [
+        "They took out a twenty-year ",
+        " to buy their first home."
+      ]
+    ],
+    "gradual": [
+      "/ˈɡrædʒuəl/",
+      "adj.",
+      "تدريجي",
+      "happening slowly, in small steps, over a period of time",
+      [
+        "The company made a ",
+        " move to its new office over three months."
+      ]
+    ],
+    "pomegranate": [
+      "/ˈpɒmɪɡrænɪt/",
+      "n.",
+      "رُمّان",
+      "a round red fruit with many small sweet seeds inside",
+      [
+        "My grandmother cut a big red ",
+        " and gave everyone a spoon."
+      ]
+    ],
+    "seed": [
+      "/siːd/",
+      "n.",
+      "بِذرة؛ حبّة",
+      "a small hard part of a plant or fruit that a new plant can grow from",
+      [
+        "A watermelon has many small black ",
+        " inside."
+      ]
+    ],
+    "nut": [
+      "/nʌt/",
+      "n.",
+      "حبّة من المكسّرات (كالجوز واللوز)",
+      "a dry fruit with a hard shell, such as an almond or a walnut",
+      [
+        "A walnut is a kind of ",
+        " with a hard shell."
+      ]
+    ],
+    "poem": [
+      "/ˈpəʊɪm/",
+      "n.",
+      "قصيدة",
+      "a piece of writing with short lines, often about feelings, with a nice sound",
+      [
+        "The teacher asked us to write a short ",
+        " about the sea."
+      ]
+    ],
+    "wish": [
+      "/wɪʃ/",
+      "n.",
+      "أُمنية",
+      "something that you hope will happen",
+      [
+        "She closed her eyes and made a ",
+        " before she blew out the candles on her cake."
+      ]
+    ],
+    "candle": [
+      "/ˈkændl/",
+      "n.",
+      "شمعة",
+      "a stick of wax that gives light when you burn the string in the middle",
+      [
+        "We lit a ",
+        " when the lights went off."
+      ]
+    ],
+    "forecast": [
+      "/ˈfɔːkɑːst/",
+      "v.",
+      "يتوقّع؛ يتنبّأ",
+      "to say what you think will happen in the future, using information you have",
+      [
+        "Experts ",
+        " a warm and sunny summer this year."
+      ]
+    ],
+    "harvest": [
+      "/ˈhɑːvɪst/",
+      "n.",
+      "المحصول؛ الحصاد",
+      "the crops that are collected from the fields in one season",
+      [
+        "The farmers were happy because this year's ",
+        " was very large."
+      ]
+    ],
+    "consumption": [
+      "/kənˈsʌmpʃən/",
+      "n.",
+      "الاستهلاك",
+      "the amount of something that people use, eat or drink",
+      [
+        "Water ",
+        " goes up in the hot summer months."
+      ]
+    ],
+    "warehouse": [
+      "/ˈweəhaʊs/",
+      "n.",
+      "مستودع؛ مخزن",
+      "a large building where goods are stored before they are sold",
+      [
+        "The boxes of rice are kept in a ",
+        " near the port."
+      ]
+    ],
+    "supply": [
+      "/səˈplaɪ/",
+      "n.",
+      "العرض؛ الكمية المتوفّرة",
+      "the amount of something that is available to buy or use",
+      [
+        "When the ",
+        " of fresh fruit is low, the price goes up."
+      ]
+    ],
+    "wound": [
+      "/wuːnd/",
+      "n.",
+      "جُرح",
+      "an injury where the skin or body is cut or broken",
+      [
+        "The nurse cleaned the ",
+        " on his knee and covered it with a bandage."
+      ]
+    ],
+    "raid": [
+      "/reɪd/",
+      "n.",
+      "غارة؛ هجوم مفاجئ",
+      "a sudden attack on a place or group",
+      [
+        "The wolves made a night ",
+        " on the farmer's sheep."
+      ]
+    ],
+    "colony": [
+      "/ˈkɒləni/",
+      "n.",
+      "مستعمرة (من الحيوانات أو الحشرات)",
+      "a large group of the same kind of animals or insects living together",
+      [
+        "A single bee ",
+        " can hold tens of thousands of bees."
+      ]
+    ],
+    "secretion": [
+      "/sɪˈkriːʃən/",
+      "n.",
+      "إفراز",
+      "a liquid that a part of a plant or animal's body produces",
+      [
+        "Some frogs protect themselves with a poisonous ",
+        " on their skin."
+      ]
+    ],
+    "cooperation": [
+      "/kəʊˌɒpəˈreɪʃən/",
+      "n.",
+      "تعاون",
+      "working together with others to reach a shared goal",
+      [
+        "The project was finished early thanks to the ",
+        " of the whole team."
+      ]
+    ],
+    "prompt": [
+      "/prɒmpt/",
+      "n.",
+      "موجِّه؛ طلب أو تعليمات مكتوبة تُعطى للذكاء الاصطناعي",
+      "the message or question you type to tell an AI tool what you want",
+      [
+        "I typed a short ",
+        " and the chatbot wrote a poem for me."
+      ]
+    ],
+    "specific": [
+      "/spəˈsɪfɪk/",
+      "adj.",
+      "محدَّد؛ دقيق",
+      "clear and exact, with details",
+      [
+        "Please give me a ",
+        " time for the meeting, not just \"in the afternoon\"."
+      ]
+    ],
+    "context": [
+      "/ˈkɒntekst/",
+      "n.",
+      "السياق؛ المعلومات الخلفية",
+      "the background facts that help someone understand a situation",
+      [
+        "Without any ",
+        ", it is hard to know what her message really means."
+      ]
+    ],
+    "format": [
+      "/ˈfɔːmæt/",
+      "n.",
+      "الشكل؛ التنسيق",
+      "the way something is arranged or shown, for example as a list or a table",
+      [
+        "My teacher wants the report in a simple ",
+        ", with a title and three short parts."
+      ]
+    ],
+    "instruction": [
+      "/ɪnˈstrʌkʃən/",
+      "n.",
+      "تعليمات؛ إرشاد",
+      "words that tell someone what to do or how to do something",
+      [
+        "Read each ",
+        " carefully before you start the test."
+      ]
+    ],
+    "improve": [
+      "/ɪmˈpruːv/",
+      "v.",
+      "يُحسِّن",
+      "to make something better",
+      [
+        "Reading every day can ",
+        " your English very quickly."
+      ]
     ]
   },
   "forms": {
@@ -582,7 +902,25 @@ const EXTRA = {
     "connectors": "connector",
     "iterating": "iterate",
     "safeguards": "safeguard",
-    "passions": "passion"
+    "passions": "passion",
+    "ventures": "venture",
+    "dissented": "dissent",
+    "mortgages": "mortgage",
+    "pomegranates": "pomegranate",
+    "seeds": "seed",
+    "nuts": "nut",
+    "poems": "poem",
+    "candles": "candle",
+    "forecasts": "forecast",
+    "warehouses": "warehouse",
+    "harvests": "harvest",
+    "wounds": "wound",
+    "wounded": "wound",
+    "raids": "raid",
+    "raiding": "raid",
+    "colonies": "colony",
+    "survived": "survive",
+    "instructions": "instruction"
   },
   "lessons": [
     {
@@ -1051,6 +1389,264 @@ const EXTRA = {
         "What safeguards do you use to protect your accounts online?",
         "Is discipline more important than intelligence when making decisions? Explain.",
         "Why are some markets so volatile?"
+      ]
+    },
+    {
+      "c": 0,
+      "l": 1,
+      "d": "2026-12-21",
+      "a": [
+        "tablet",
+        "chip"
+      ],
+      "t": "Nintendo: From Playing Cards to Video Game Consoles",
+      "src": "Based on Nintendo's official company history page and Wikipedia's History of Nintendo article.",
+      "p": [
+        "In 1889, a craftsman named Fusajiro Yamauchi opened a small shop in Kyoto, Japan. He made hanafuda, colourful playing cards painted with flowers and plants. Few people could have guessed that his little business would one day become Nintendo, one of the most famous names in video games.",
+        "Yamauchi's cards were made by hand, and people in Kyoto liked to play with them. In 1902, the company became the first in Japan to make Western-style playing cards, the kind with hearts, spades, diamonds and clubs. For more than half a century, cards were the heart of the business.",
+        "Later leaders tried many new ventures to help the company grow. In the 1960s, for example, Nintendo ran a taxi company and even sold instant rice. Most of these ideas did not last, but they showed that the company was willing to experiment.",
+        "A turning point came thanks to a young engineer named Gunpei Yokoi. He built a toy arm that could stretch out and grab things, and in 1966 Nintendo sold it as the Ultra Hand. It was a hit, and Yokoi moved on to designing new products.",
+        "In 1980, Yokoi created Game & Watch, a series of small handheld games with simple screens. Together, they sold more than 40 million units around the world. A year later, the designer Shigeru Miyamoto made the arcade game Donkey Kong, which introduced the character who later became Mario.",
+        "In 1983, Nintendo launched the Family Computer in Japan. Two years later, the same machine began to appear in North America as the Nintendo Entertainment System. The game Super Mario Bros., released in 1985, sold about 40 million copies and helped make home video games popular again.",
+        "The company kept surprising players. The Game Boy, released in 1989 with the puzzle game Tetris, let people play anywhere. The Wii, from 2006, invited whole families to play by moving their arms. The Switch, launched in 2017, could be used as a home console or carried around. In 2025, the Switch 2 followed.",
+        "Nintendo's story shows that a company can reinvent itself many times without forgetting what it does best. From paper cards to digital worlds, its main product has always been the same: fun."
+      ],
+      "v": [
+        "venture",
+        "engineer",
+        "handheld",
+        "console",
+        "reinvent"
+      ],
+      "q": [
+        "What did Fusajiro Yamauchi make when he started his business in 1889?",
+        "What kind of cards did the company begin making in 1902?",
+        "Name two unusual ventures Nintendo tried in the 1960s.",
+        "How did the engineer Gunpei Yokoi help change the company?",
+        "Which character first appeared in the game Donkey Kong?"
+      ],
+      "f": [
+        "Why do you think most of Nintendo's 1960s ventures did not last?",
+        "Is it a good idea for a company to try products far away from its main business? Why or why not?",
+        "Which Nintendo product or game do you know best, and what do you think of it?",
+        "Do you prefer playing games on a handheld device or on a home console? Explain your choice.",
+        "Can you think of another company that reinvented itself? How did it change?"
+      ]
+    },
+    {
+      "c": 1,
+      "l": 2,
+      "d": "2026-12-21",
+      "a": [
+        "bank",
+        "chart"
+      ],
+      "t": "Japan Lifts Interest Rates to a 31-Year High",
+      "src": "Based on reporting by Al Jazeera and Stock Analysis, and the Bank of Japan's official statement.",
+      "p": [
+        "On Friday, 18 December 2026, the Bank of Japan raised its benchmark interest rate from 1.25 per cent to 1.5 per cent. The new rate takes effect today, 21 December. It is the highest level in Japan since 1995, more than thirty years ago, and the news was followed closely by banks and markets around the world.",
+        "For decades Japan was an unusual case. After an asset bubble burst in the early 1990s, prices barely rose and sometimes even fell. To encourage people and firms to spend, the central bank kept rates extremely low, and for several years it even used a negative rate of minus 0.1 per cent, which in effect charged banks for parking spare money with it.",
+        "That era ended in March 2024, when the bank made its first increase in 17 years. Since then it has moved in small, gradual steps. This year alone it raised rates in June, from 0.75 to 1 per cent, and again in September, to 1.25 per cent. December's move is the seventh increase since early 2024.",
+        "Why act now? The main reason is inflation. Core consumer prices, which leave out fresh food, rose 2.6 per cent in November compared with a year earlier, up from 2.2 per cent in October. That is above the bank's 2 per cent target. Energy prices have climbed, a weak yen makes imported goods more expensive, and growing global demand linked to artificial intelligence is supporting the economy.",
+        "The decision was not unanimous. Seven board members voted for the hike, but two dissented and wanted to keep the rate at 1.25 per cent. One wanted more time to study the delayed effects of past increases; the other pointed to greater uncertainty and wished to assess their cumulative effect first. Their caution is understandable: the economy shrank at an annual rate of 0.8 per cent in the July to September quarter.",
+        "Even at 1.5 per cent, the bank describes financial conditions as still accommodative. In other words, once rising prices are taken into account, borrowing remains fairly cheap, so the economy is still being supported rather than held back.",
+        "What does this mean for ordinary people? In general, when a central bank raises its rate, commercial banks soon follow. Savers may receive slightly better returns on their deposits, while families with variable-rate mortgages, whose payments move with market rates, may have to pay more each month. Companies also face higher costs when they borrow in order to expand.",
+        "The bank has signalled that it expects to keep raising rates if the economy and prices develop as it forecasts, although it will keep a close eye on risks such as movements in exchange rates. Some economists expect the next step, to 1.75 per cent, as early as April 2027, while others believe further increases will become increasingly difficult.",
+        "Japan's experience is a useful reminder that setting interest rates is a balancing act. Raise them too quickly and growth may stall; raise them too slowly and inflation can settle in. Central banks everywhere, including those in the Gulf, face the same delicate trade-off."
+      ],
+      "v": [
+        "dissent",
+        "cumulative",
+        "accommodative",
+        "mortgage",
+        "gradual",
+        "benchmark"
+      ],
+      "q": [
+        "What did the Bank of Japan decide on 18 December 2026?",
+        "Why did Japan keep interest rates so low, and even negative, for so many years?",
+        "Which reasons did the bank have for raising rates this time?",
+        "Why did two board members vote against the increase?",
+        "How can a higher interest rate affect savers and people with mortgages?"
+      ],
+      "f": [
+        "Do you think it is better for a central bank to raise rates in small, gradual steps or in big jumps? Why?",
+        "Why might a weak currency make prices rise inside a country?",
+        "If you were a saver, how would higher interest rates change your plans?",
+        "Why is it useful for a central bank board to have members who dissent?",
+        "Can you think of other situations in daily life that are a 'balancing act' like setting interest rates?"
+      ]
+    },
+    {
+      "c": 2,
+      "l": 0,
+      "d": "2026-12-21",
+      "a": [
+        "house",
+        "book"
+      ],
+      "t": "Yalda Night: Pomegranates, Poems and Family",
+      "src": "Based on information from The Canadian Encyclopedia and the Remitly culture blog.",
+      "p": [
+        "Tonight, many families have a special party. It is called Yalda Night, or Shab-e Yalda. In 2026, it starts on the evening of Monday, 21 December.",
+        "Yalda is the longest night of the year. People in Iran and in many Persian-speaking homes around the world celebrate it. They stay together and wait for the morning light.",
+        "Families often meet at the home of the oldest person, like a grandmother or a grandfather. Children, parents and cousins sit together. They talk, laugh and share a big meal.",
+        "The table is full of red fruit. Pomegranates are very popular. People open them and eat the small, sweet seeds. Many families also cut a big watermelon. It is a bright, happy colour for a dark winter night.",
+        "There are also bowls of nuts and dried fruit. This mix is called ajil. It has almonds, walnuts, figs and raisins. People believe these foods bring a good and happy year.",
+        "Poetry is part of the night too. Many families read poems by Hafez, a famous Persian poet. A person makes a wish and opens the book at a random page. Then an older person reads the poem aloud.",
+        "People stay awake until late at night. Some light candles. Others play games, tell stories or listen to music. Family members who live far away often join by phone or video call.",
+        "Yalda is a simple tradition. It is about light, good food and time with the people you love."
+      ],
+      "v": [
+        "pomegranate",
+        "seed",
+        "nut",
+        "poem",
+        "wish",
+        "candle"
+      ],
+      "q": [
+        "What is Yalda Night, and when is it in 2026?",
+        "Where do families usually meet on Yalda Night?",
+        "Which fruits do people eat on this night?",
+        "What is ajil, and what is in it?",
+        "What do families do with the poems of Hafez?"
+      ],
+      "f": [
+        "Do you have a family night like Yalda in your culture? What happens on it?",
+        "Who is the oldest person in your family? Do people often visit their home?",
+        "Do you like pomegranates or watermelon? When do you usually eat them?",
+        "If you opened a book of poems and made a wish, what would you wish for?",
+        "Why do you think people like to stay together on a long, dark night?"
+      ]
+    },
+    {
+      "c": 3,
+      "l": 1,
+      "d": "2026-12-21",
+      "a": [
+        "beans",
+        "chart"
+      ],
+      "t": "Record Coffee Harvests Push Prices Down",
+      "src": "Based on reporting by Comunicaffe, Coffee Geography Magazine, Perfect Daily Grind and the StoneX daily coffee report, using the USDA's December coffee market report.",
+      "p": [
+        "This week brought big news for coffee lovers. On 16 December, the US Department of Agriculture (USDA) published its twice-yearly report on the world coffee market. It forecasts that farmers will grow a record 191.6 million bags of coffee in the 2026/27 season. Each bag holds 60 kilograms of green, unroasted beans, and the total is about six percent more than last season.",
+        "Brazil, the biggest coffee producer in the world, leads the increase. The USDA expects a record 72.5 million bags there, about 15 percent more than a year ago. Most of the growth comes from arabica, the mild and sweet bean that many cafés prefer. Brazil's arabica crop could jump by almost 30 percent.",
+        "Vietnam, the largest grower of robusta, also expects a record of 33.2 million bags. Robusta is a stronger, more bitter bean that is often used in instant coffee and espresso blends. Colombia and Ethiopia are forecast to grow more coffee too. Indonesia is an exception: too much rain in southern Sumatra is expected to make its harvest smaller.",
+        "People around the world are drinking more coffee, especially in the United States and Europe. Total consumption is forecast to reach a record 179.3 million bags. However, production is rising even faster, so the amount of coffee kept in warehouses should grow to about 25.4 million bags by the end of the season.",
+        "How do these numbers affect prices? Traders buy and sell coffee through futures, which are contracts for delivery at a later date. When they expect more supply, prices usually go down. In the week to 18 December, robusta futures for March fell almost eight percent, to around 2,650 dollars a tonne, their lowest level in three years.",
+        "Arabica is traded in New York and is priced in cents per pound. On 16 December, arabica for March delivery closed at about 2.73 dollars per pound. That is still expensive compared with a few years ago, but it is far below the record prices reached in early 2025.",
+        "The weather can still change the story. Some experts in Vietnam warn that El Niño, a natural weather pattern, could bring less rain to the Central Highlands before the coffee trees flower between February and April. A dry flowering season could reduce the 2027 harvest and push prices up again.",
+        "So will your morning cup become cheaper? In the European Union, coffee prices for shoppers in October were 1.9 percent lower than a year earlier. Changes are slow, because roasters often buy beans months in advance. Still, if the big harvests arrive as expected, coffee drinkers may slowly start to feel the difference."
+      ],
+      "v": [
+        "forecast",
+        "harvest",
+        "consumption",
+        "warehouse",
+        "supply"
+      ],
+      "q": [
+        "How many cups of coffee do you drink in a normal day?",
+        "Which country is expected to produce the most coffee in the 2026/27 season?",
+        "What is the difference between arabica and robusta beans, according to the lesson?",
+        "Why do coffee prices usually fall when traders expect more supply?",
+        "Have you noticed any change in the price of coffee in your local café or shop?"
+      ],
+      "f": [
+        "Why do you think people in many countries are drinking more coffee than before?",
+        "How can weather in one country change the price of coffee all over the world?",
+        "If coffee beans become cheaper, should cafés lower their prices? Why or why not?",
+        "Would you prefer to buy coffee from a big farm or from a small farmer? Explain your choice.",
+        "What other foods or drinks can become more expensive or cheaper because of the weather?"
+      ]
+    },
+    {
+      "c": 4,
+      "l": 2,
+      "d": "2026-12-21",
+      "a": [
+        "globe",
+        "mountain"
+      ],
+      "t": "Army Ants Give First Aid in the Middle of a Raid",
+      "src": "Based on a University of Würzburg news release published on EurekAlert! and reporting by Popular Science.",
+      "p": [
+        "Scientists have discovered that army ants in the rainforests of Costa Rica give first aid to injured nestmates while a raid is still going on. The study, by researchers at the University of Würzburg in Germany, appeared in the journal PNAS on 16 December, and the university shared the findings with the public two days later.",
+        "Army ants of the species Eciton burchellii live in enormous colonies that can contain more than a million workers. Instead of staying in one permanent nest, they hunt in huge groups, sweeping across the forest floor and attacking other insects. Hundreds of thousands of workers may take part in a single raid.",
+        "Such hunting is dangerous work. According to the researchers, roughly one in nine raiding workers ends up with an open wound, which adds up to about 100,000 injured ants in a typical colony. Without help, many of these wounds would become infected.",
+        "The team, led by PhD student Juan José Lagos-Oviedo, studied the ants at La Selva Biological Station, in the lowland rainforest of Costa Rica, watching closely how they respond. They found that a wounded ant signals for help by curling its abdomen under its body and opening its jaws wide.",
+        "Care then happens in two stages. First, right at the scene, nestmates lick the wound for several minutes, even while the raid continues around them. Later, back at the bivouac, a temporary nest the ants build from their own bodies, workers apply an antimicrobial secretion from a special gland to the injury.",
+        "The treatment works remarkably well. Infected ants that received care survived at about the same rate as ants whose wounds were never infected, while untreated ants with infections died. Interestingly, the smallest workers make up only around 20 percent of a raid but carry out roughly 80 percent of the wound care.",
+        "Why do army ants need on-the-spot first aid? Earlier research described wound care in an African ant, Megaponera analis, whose raids usually last less than half an hour, so injured ants can wait until they get home. Army ant raids, by contrast, can continue for twelve hours or more, which gives an untreated injury plenty of time to turn deadly.",
+        "Using mathematical models, the researchers estimated that without this care, a colony's growth rate would be about 32 percent lower. Healed workers return to later raids, so every rescued ant helps the whole society thrive and saves the colony the cost of raising a replacement.",
+        "The authors say they are the first to describe this kind of on-site care in animals, and their results challenge the old idea that caring for the injured only pays off in small colonies. Their work is a reminder that even tiny creatures can show surprisingly sophisticated forms of cooperation."
+      ],
+      "v": [
+        "wound",
+        "raid",
+        "colony",
+        "secretion",
+        "survive",
+        "cooperation"
+      ],
+      "q": [
+        "Where did the researchers carry out their fieldwork, and which ant species did they study?",
+        "How does a wounded army ant signal that it needs help?",
+        "What are the two stages of care that injured ants receive?",
+        "Why do army ants need first aid during a raid, while Megaponera analis ants can wait until they get home?",
+        "According to the scientists' models, how would a colony be affected if there were no wound care?"
+      ],
+      "f": [
+        "Why do you think the smallest workers do most of the wound care instead of the large soldiers?",
+        "Can you think of other animals that help injured or sick members of their group?",
+        "What can humans learn from the way ant colonies cooperate?",
+        "Why might behaviours like this be hard for scientists to notice and study in the wild?",
+        "Would you enjoy spending months in a rainforest observing insects? Why or why not?"
+      ]
+    },
+    {
+      "c": 5,
+      "l": 0,
+      "d": "2026-12-21",
+      "a": [
+        "robot",
+        "tablet"
+      ],
+      "t": "How to Write a Good Prompt for AI",
+      "src": "Based on the official prompting guides from Anthropic (Claude) and Google Workspace (Gemini).",
+      "p": [
+        "When you use an AI chatbot, you type a message to it. This message is called a prompt. A good prompt helps the AI give you a better answer. A weak prompt often gets a weak answer.",
+        "First, be clear and specific. Do not just write \"Tell me about coffee.\" Say what you really want. For example, write: \"Give me five easy facts about coffee for a ten-year-old child.\"",
+        "Second, give context. Context is the background information. Tell the AI who you are and why you need the answer. Anthropic, the company that makes Claude, says we can think of the AI as a smart new worker. It is clever, but it does not know your situation yet.",
+        "Third, ask for a format. Do you want a list, a table, a short email or one paragraph? Say it in your prompt. You can also say how long the answer should be.",
+        "Google's guide for its Gemini tools gives a simple plan with four parts. The first part is a role for the AI, like \"You are a friendly teacher.\" The other parts are the task, the context and the format. You do not always need all four, but they make a good checklist.",
+        "You can also show an example. If you want a certain style, paste a short sample into your prompt. The AI can then follow the same style and shape.",
+        "Next, talk with the AI. Your first prompt does not need to be perfect. Read the answer, and then add new instructions to improve it. For example, you can write \"Make it shorter\" or \"Use simpler words.\"",
+        "Finally, always check the answer. AI tools can make mistakes. Google's guide says you should review the result carefully before you use it."
+      ],
+      "v": [
+        "prompt",
+        "specific",
+        "context",
+        "format",
+        "instruction",
+        "improve"
+      ],
+      "q": [
+        "Have you ever used an AI chatbot? What did you ask it?",
+        "Why does a specific prompt usually get a better answer than a short, general one?",
+        "What context would you give an AI if you asked it to help you plan a trip?",
+        "Which format do you like best for answers: a list, a table or a paragraph? Why?",
+        "Why is it a good idea to check an AI answer before you use it?"
+      ],
+      "f": [
+        "Write a weak prompt and then a better version of it. What did you change?",
+        "Is writing a good prompt like explaining a task to a new person at work? How is it the same or different?",
+        "What role would you give an AI to help you practise English, and why?",
+        "Do you think people will need to learn prompt writing at school in the future? Why or why not?",
+        "When should you not use AI for a task, even with a very good prompt?"
       ]
     }
   ]
