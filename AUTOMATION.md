@@ -54,6 +54,12 @@ Optional comparison tables, shown under the article (use them for numbers that a
 ```
 The first column is the row label; a cell starting with `+` is shown in orange and one starting with `−` in blue.
 
+Optional charts (simple bar or line, drawn under the article) and practice problems (shown as their own exercise, with a hidden answer):
+```js
+  ch: [{ t: "Chart title", type: "bar", x: ["1M", "3M"], y: [2.31, 2.63], u: "%", min: 0, n: "Optional note" }],  // type: bar | line; min: optional axis start
+  ex: [{ q: "Problem text", a: "Answer line 1\nAnswer line 2" }]
+```
+
 ## Dictionary entry format
 ```js
 words: {
