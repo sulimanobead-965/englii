@@ -48,6 +48,12 @@ The site is static: `index.html`, `style.css`, `app.js` (built-in lessons, dicti
 }
 ```
 
+Optional comparison tables, shown under the article (use them for numbers that are easier to compare in a grid):
+```js
+  tb: [{ t: "Table title", h: ["Column 1", "Column 2"], r: [["row label", "1,000"], ["...", "+108"]], n: "Optional small note" }]
+```
+The first column is the row label; a cell starting with `+` is shown in orange and one starting with `−` in blue.
+
 ## Dictionary entry format
 ```js
 words: {

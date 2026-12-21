@@ -145,3 +145,15 @@ body.is-home .wa svg{width:26px;height:26px}
 .today-t{font-size:16px;font-weight:700;line-height:1.3}
 .today-go{display:flex;align-items:center;gap:6px;font-size:14px;font-weight:700;color:#1e3a8a;margin-top:2px}
 @media (max-width:360px){.today-pic{width:76px;height:76px}}
+.dt{margin:26px 0 8px}
+.dtt{font-size:17px;font-weight:600;color:#1b2a5a;margin-bottom:10px}
+.dts{overflow-x:auto;border-radius:10px;border:1px solid #dfe6ee}
+.dt table{width:100%;border-collapse:collapse;font-size:15px;font-variant-numeric:tabular-nums}
+.dt th{background:#1d5a8a;color:#fff;font-weight:600;font-size:13px;padding:11px 12px;text-align:right;vertical-align:bottom;line-height:1.3}
+.dt th:first-child,.dt td.k{text-align:left}
+.dt td{padding:11px 12px;border-top:1px solid #e6ebf1;text-align:right;white-space:nowrap}
+.dt tbody tr:nth-child(even){background:#f6f9fc}
+.dt td.k{font-weight:600;color:#2b2b2b}
+.dt td.up{color:#b4540f;font-weight:700}.dt td.down{color:#1d5a8a;font-weight:700}
+.dtn{font-size:13px;color:#6b6b6b;margin-top:8px;line-height:1.5}
+@media(max-width:600px){.dt table{font-size:14px}.dt th{font-size:12px}.dt th,.dt td{padding:9px 7px}}

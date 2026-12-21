@@ -417,6 +417,7 @@ function viewList(){
 function viewWords(){
  return `<section class="box ex"><div class="exn">Saved vocabulary</div><h1>My Words <span class="cnt">(${fav.length})</span></h1>${fav.length?`<div class="tbl">${fav.filter(k=>V[k]).map(wordRow).join('')}</div>`:'<p class="sub">Your list is empty. Tap any dotted word in a lesson to save it.</p>'}</section>`;
 }
+function dataTable(T){const cls=c=>/^\+/.test(c)?' up':/^[−-]\d/.test(c)?' down':'';return `<figure class="dt"><figcaption class="dtt">${esc(T.t)}</figcaption><div class="dts"><table><thead><tr>${T.h.map(h=>`<th scope="col">${esc(h)}</th>`).join('')}</tr></thead><tbody>${T.r.map(r=>`<tr>${r.map((c,i)=>`<td class="${i?'n':'k'}${cls(String(c))}">${esc(String(c))}</td>`).join('')}</tr>`).join('')}</tbody></table></div>${T.n?`<div class="dtn">${esc(T.n)}</div>`:''}</figure>`;}
 function exHead(n,t,hint){return `<div class="exn">Exercise ${n}</div><h2>${t}</h2><div class="hint">${hint}</div>`;}
 function viewLesson(){
  const L=LS[st.id];
@@ -425,7 +426,7 @@ function viewLesson(){
  const rel=LS.map((x,i)=>i).filter(i=>i!==st.id&&LS[i].c===L.c);
  return `<section class="box head hero"><div class="hm"><div class="crumb"><button type="button" class="lk" data-home>Lessons</button> / <button type="button" class="lk" data-cat="${L.c}">${CAT[L.c][0]}</button></div><h1>${esc(L.t)}</h1>${L.d?`<div class="date">${fmtDate(L.d)}</div>`:''}<div class="bl">${badge(L.l)}</div></div><div class="pic">${cover(L,'p'+st.id)}</div></section>
  <section class="box ex">${exHead(1,'Vocabulary','Repeat each word, definition, and example sentence. Tap the star to save a word.')}<div class="tbl">${vocab}</div></section>
- <section class="box ex">${exHead(2,'Article','Read the article aloud. Tap any dotted word to save it to My Words.')}<div class="player"><button type="button" class="playb" data-play aria-label="${st.playing?'Stop':'Listen to the article'}">${st.playing?ICON.stop:ICON.play}</button><div><div class="pl1">AI Generated Audio</div><div class="pl2">${st.playing?'Stop':'Listen to the article'}</div></div><div class="track"></div></div><div class="at">${esc(L.t)}</div>${L.p.map(p=>`<p class="para">${toks(p)}</p>`).join('')}</section>
+ <section class="box ex">${exHead(2,'Article','Read the article aloud. Tap any dotted word to save it to My Words.')}<div class="player"><button type="button" class="playb" data-play aria-label="${st.playing?'Stop':'Listen to the article'}">${st.playing?ICON.stop:ICON.play}</button><div><div class="pl1">AI Generated Audio</div><div class="pl2">${st.playing?'Stop':'Listen to the article'}</div></div><div class="track"></div></div><div class="at">${esc(L.t)}</div>${L.p.map(p=>`<p class="para">${toks(p)}</p>`).join('')}${(L.tb||[]).map(dataTable).join('')}</section>
  <section class="box ex">${exHead(3,'Discussion','Have a discussion based on the following questions.')}${qs(L.q)}</section>
  <section class="box ex">${exHead(4,'Further Discussion','Have a discussion based on the following questions.')}${qs(L.f)}</section>
  <section class="src"><div class="srct">Source</div><p>${esc(L.src||'An original learning text based on general, publicly known information.')}</p></section>

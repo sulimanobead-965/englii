@@ -872,6 +872,46 @@ const EXTRA = {
         "Reading every day can ",
         " your English very quickly."
       ]
+    ],
+    "margin": [
+      "/ˈmɑːdʒɪn/",
+      "n.",
+      "هامش (الربح أو الفائدة)",
+      "an extra amount added on top of a basic price or rate",
+      [
+        "The bank adds a small ",
+        " to the central bank's rate."
+      ]
+    ],
+    "principal": [
+      "/ˈprɪnsəpl/",
+      "n.",
+      "أصل القرض (المبلغ الأساسي)",
+      "the original amount of money that is borrowed, not including interest",
+      [
+        "Each payment reduces the ",
+        " a little and pays some interest."
+      ]
+    ],
+    "repay": [
+      "/rɪˈpeɪ/",
+      "v.",
+      "يسدّد",
+      "to pay back money that you have borrowed",
+      [
+        "She plans to ",
+        " the loan in ten years."
+      ]
+    ],
+    "review": [
+      "/rɪˈvjuː/",
+      "v.",
+      "يراجع",
+      "to look at something again carefully, often in order to change it",
+      [
+        "The company will ",
+        " its prices at the end of the year."
+      ]
     ]
   },
   "forms": {
@@ -920,7 +960,13 @@ const EXTRA = {
     "raiding": "raid",
     "colonies": "colony",
     "survived": "survive",
-    "instructions": "instruction"
+    "instructions": "instruction",
+    "repays": "repay",
+    "repaid": "repay",
+    "repayments": "repay",
+    "reviews": "review",
+    "reviewed": "review",
+    "margins": "margin"
   },
   "lessons": [
     {
@@ -1647,6 +1693,123 @@ const EXTRA = {
         "What role would you give an AI to help you practise English, and why?",
         "Do you think people will need to learn prompt writing at school in the future? Why or why not?",
         "When should you not use AI for a task, even with a very good prompt?"
+      ]
+    },
+    {
+      "c": 4,
+      "l": 1,
+      "d": "2026-12-21",
+      "a": [
+        "house",
+        "bank"
+      ],
+      "t": "New Home Loan Rules in Kuwait: How Much Will You Really Pay?",
+      "src": "Based on reporting by Al-Rai and Argaam on the Central Bank of Kuwait's decision (20 December 2026), and loan examples from an analysis by Ashraf Al-Qattan, checked with our own calculations.",
+      "p": [
+        "On Sunday, 20 December 2026, new rules from the Central Bank of Kuwait were published in the official gazette. They set the highest interest rate that lenders may charge on a new kind of home loan for Kuwaiti families who are waiting for housing support. Many families want to understand what these rules mean for their monthly budget.",
+        "The rate is built from two parts. The first is the central bank's discount rate, which is 4% today. The second is a margin, the extra amount a lender adds on top. For this new home finance, the margin can be no more than 2 percentage points, so the maximum rate is now 6% a year. For ordinary consumer and housing loans, the margin can be up to 3 points, which means a maximum of 7%. Banks are free to offer lower rates.",
+        "The rate is fixed, but not forever. Every five years, the lender reviews it and moves it to the rate in force at that time. However, a single review cannot change the rate by more than 2 percentage points, up or down.",
+        "How much does such a loan cost? Imagine a family borrows 100,000 dinars for 25 years at 6%. The monthly installment would be about 644 dinars. By the end, the family would pay back around 193,000 dinars in total: the 100,000-dinar principal plus roughly 93,000 dinars of interest.",
+        "The early years are surprising. Interest is charged on the amount still owed, and at the start that amount is very large. After five years, the family would have paid about 38,700 dinars, but only about 10,000 dinars of that would reduce the debt. Around 74% would go to interest.",
+        "Now look at the first review. If the rate falls to 4%, the installment for the remaining 20 years drops to about 545 dinars. If it rises to 8%, the installment climbs to about 752 dinars, or roughly 108 dinars more each month.",
+        "There is also good news for borrowers. If someone repays all or part of the loan early, they do not pay future interest on the amount they have repaid. Islamic banks work differently: in a murabaha contract, the profit is agreed at the start and stays the same, but details for these new 25-year products have not been announced yet.",
+        "Several details are still missing, such as the maximum loan amounts and the share of a salary that can go to repayments. Until they are published, the examples above remain rough estimates that leave out fees and grace periods. Still, they show why borrowers should compare the total cost of a loan, not just the first installment."
+      ],
+      "v": [
+        "margin",
+        "installment",
+        "principal",
+        "repay",
+        "review"
+      ],
+      "q": [
+        "Which two parts make up the maximum interest rate on the new home loans?",
+        "What is the highest rate allowed for the new home finance, and for ordinary housing loans?",
+        "How often is the interest rate reviewed, and what is the largest change allowed at each review?",
+        "Why does most of the money paid in the first five years go to interest?",
+        "What happens to future interest if a borrower repays part of the loan early?"
+      ],
+      "f": [
+        "Why do you think the rules allow a lower margin for this new home finance?",
+        "Would you prefer a rate that is reviewed every five years or a profit that never changes? Why?",
+        "Why is it important to look at the total cost of a loan and not only the monthly installment?",
+        "How could a change of 108 dinars a month affect a family's budget?",
+        "What questions should a family ask a bank before signing a loan that lasts 25 years?"
+      ],
+      "tb": [
+        {
+          "t": "Total cost of a 25-year loan at 6%",
+          "h": [
+            "Loan",
+            "Monthly installment",
+            "Total interest",
+            "Total repaid"
+          ],
+          "r": [
+            [
+              "50,000",
+              "322",
+              "46,645",
+              "96,645"
+            ],
+            [
+              "100,000",
+              "644",
+              "93,290",
+              "193,290"
+            ],
+            [
+              "150,000",
+              "966",
+              "139,936",
+              "289,936"
+            ]
+          ],
+          "n": "Amounts in Kuwaiti dinars. Rough examples with no fees or grace period; they are not official loan limits."
+        },
+        {
+          "t": "A 100,000-dinar loan after the first 5 years",
+          "h": [
+            "Total paid",
+            "Interest (74%)",
+            "Principal (26%)",
+            "Principal still owed"
+          ],
+          "r": [
+            [
+              "38,658",
+              "28,590",
+              "10,068",
+              "89,932"
+            ]
+          ]
+        },
+        {
+          "t": "Monthly installment after the 5-year review",
+          "h": [
+            "New rate",
+            "Monthly installment",
+            "Change per month"
+          ],
+          "r": [
+            [
+              "4%",
+              "545",
+              "−99"
+            ],
+            [
+              "6%",
+              "644",
+              "0"
+            ],
+            [
+              "8%",
+              "752",
+              "+108"
+            ]
+          ],
+          "n": "Conventional banks; the installment is recalculated for the remaining 20 years."
+        }
       ]
     }
   ]
