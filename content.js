@@ -1222,6 +1222,286 @@ const EXTRA = {
         "The bank stayed within its lending ",
         "."
       ]
+    ],
+    "pigment": [
+      "/ˈpɪɡmənt/",
+      "n.",
+      "صبغة؛ مادة ملوّنة",
+      "a powder or substance that gives color to paint, ink or other materials",
+      [
+        "The artist mixed a blue ",
+        " with oil to make her own paint."
+      ]
+    ],
+    "wax": [
+      "/wæks/",
+      "n.",
+      "شمع",
+      "a soft substance that melts easily, used to make candles, crayons and polish",
+      [
+        "The candle was made from natural ",
+        " and burned slowly."
+      ]
+    ],
+    "coin": [
+      "/kɔɪn/",
+      "v.",
+      "يبتكر أو يصوغ (كلمة أو عبارة جديدة)",
+      "to invent a new word or phrase that other people then start to use",
+      [
+        "A young writer was the first to ",
+        " the word that everyone now uses."
+      ]
+    ],
+    "retire": [
+      "/rɪˈtaɪɚ/",
+      "v.",
+      "يسحب (منتجًا) من الاستخدام؛ يتقاعد",
+      "to stop using or making something; also, to stop working because of age",
+      [
+        "The airline decided to ",
+        " its oldest planes next year."
+      ]
+    ],
+    "shareholder": [
+      "/ˈʃɛrˌhoʊldɚ/",
+      "n.",
+      "مساهم",
+      "a person or company that owns shares in a business",
+      [
+        "Every ",
+        " can vote at the yearly meeting."
+      ]
+    ],
+    "acquire": [
+      "/əˈkwaɪɚ/",
+      "v.",
+      "يستحوذ على",
+      "to buy or get control of something, such as a company",
+      [
+        "The large firm plans to ",
+        " a small tech company next year."
+      ]
+    ],
+    "swap": [
+      "/swɑp/",
+      "n.",
+      "مبادلة",
+      "an exchange where you give one thing and get another thing back",
+      [
+        "The two friends made a ",
+        " and traded their books."
+      ]
+    ],
+    "merger": [
+      "/ˈmɝdʒɚ/",
+      "n.",
+      "اندماج",
+      "the joining of two companies into one",
+      [
+        "After the ",
+        ", the two shops used one name."
+      ]
+    ],
+    "approval": [
+      "/əˈpruvəl/",
+      "n.",
+      "موافقة",
+      "official permission or agreement to do something",
+      [
+        "You need your manager's ",
+        " before you take a holiday."
+      ]
+    ],
+    "dumpling": [
+      "/ˈdʌmplɪŋ/",
+      "n.",
+      "عجينة صغيرة محشوة تُسلق أو تُطهى على البخار (دامبلنغ)",
+      "a small piece of dough, often filled with meat or vegetables, that is boiled or steamed",
+      [
+        "My grandmother folded each ",
+        " by hand before dinner."
+      ]
+    ],
+    "symbolize": [
+      "/ˈsɪmbəˌlaɪz/",
+      "v.",
+      "يرمز إلى",
+      "to be a sign that represents an idea or quality",
+      [
+        "In many cultures, a white dove is used to ",
+        " peace."
+      ]
+    ],
+    "reunion": [
+      "/riˈjunjən/",
+      "n.",
+      "لمّ الشمل؛ اجتماع بعد فراق",
+      "a meeting of people who have not been together for some time",
+      [
+        "The whole family flew home for a big ",
+        " in the summer."
+      ]
+    ],
+    "porridge": [
+      "/ˈpɔrɪdʒ/",
+      "n.",
+      "عصيدة",
+      "a soft, thick food made by boiling grains or beans in water or milk",
+      [
+        "On cold mornings, he likes a warm bowl of ",
+        " with honey."
+      ]
+    ],
+    "ceremony": [
+      "/ˈsɛrəˌmoʊni/",
+      "n.",
+      "مراسم؛ طقس احتفالي",
+      "a formal event done in a fixed, traditional way",
+      [
+        "The wedding ",
+        " took place in a beautiful garden."
+      ]
+    ],
+    "aroma": [
+      "/əˈroʊmə/",
+      "n.",
+      "رائحة زكية",
+      "a strong, pleasant smell, often from food or drink",
+      [
+        "The ",
+        " of fresh bread filled the kitchen."
+      ]
+    ],
+    "sediment": [
+      "/ˈsɛdəmənt/",
+      "n.",
+      "رواسب؛ ثُفل",
+      "small solid pieces that sink to the bottom of a liquid",
+      [
+        "Let the tea rest so the ",
+        " can settle at the bottom of the pot."
+      ]
+    ],
+    "ritual": [
+      "/ˈrɪtʃuəl/",
+      "n.",
+      "طقس؛ عادة متّبعة",
+      "a set of actions that people repeat in the same way, often for a special meaning",
+      [
+        "Reading a story before bed is a nightly ",
+        " in our house."
+      ]
+    ],
+    "blessing": [
+      "/ˈblɛsɪŋ/",
+      "n.",
+      "بركة؛ نعمة",
+      "something good that brings happiness or luck",
+      [
+        "Good health is a real ",
+        " that we should not take for granted."
+      ]
+    ],
+    "rocket": [
+      "/ˈrɑkɪt/",
+      "n.",
+      "صاروخ",
+      "a long vehicle with powerful engines that flies into space",
+      [
+        "The ",
+        " flew high into the night sky."
+      ]
+    ],
+    "booster": [
+      "/ˈbustɚ/",
+      "n.",
+      "معزِّز (المرحلة الأولى من الصاروخ)",
+      "the large bottom part of a rocket that pushes it up at the start",
+      [
+        "After a few minutes, the ",
+        " fell away from the rocket."
+      ]
+    ],
+    "launch": [
+      "/lɔntʃ/",
+      "n.",
+      "إطلاق",
+      "the moment when a rocket or spacecraft is sent into the air",
+      [
+        "Thousands of people came to watch the ",
+        " of the new spacecraft."
+      ]
+    ],
+    "tower": [
+      "/ˈtaʊɚ/",
+      "n.",
+      "برج",
+      "a tall, narrow building or structure",
+      [
+        "You can see the whole city from the top of the ",
+        "."
+      ]
+    ],
+    "dictate": [
+      "/ˈdɪkteɪt/",
+      "v.",
+      "يُملي",
+      "to say words aloud so that a person or machine can write them down",
+      [
+        "My phone lets me ",
+        " a message while I am driving."
+      ]
+    ],
+    "shortcut": [
+      "/ˈʃɔrtˌkʌt/",
+      "n.",
+      "اختصار (على لوحة المفاتيح)",
+      "a key or group of keys that does a task quickly on a computer",
+      [
+        "Press the ",
+        " to save your work in one second."
+      ]
+    ],
+    "cursor": [
+      "/ˈkɝsɚ/",
+      "n.",
+      "المؤشر (على الشاشة)",
+      "the small moving line or arrow on a screen that shows where you are typing or pointing",
+      [
+        "Move the ",
+        " to the end of the sentence before you type."
+      ]
+    ],
+    "draft": [
+      "/dræft/",
+      "v.",
+      "يكتب مسودة",
+      "to write the first version of something that you may change later",
+      [
+        "She asked her assistant to ",
+        " a short letter to the school."
+      ]
+    ],
+    "translation": [
+      "/trænsˈleɪʃən/",
+      "n.",
+      "ترجمة",
+      "words that have been changed from one language into another",
+      [
+        "The English ",
+        " of the menu helped the tourists order food."
+      ]
+    ],
+    "beta": [
+      "/ˈbeɪtə/",
+      "n.",
+      "نسخة تجريبية",
+      "an early test version of a product that people can try before it is finished",
+      [
+        "The new game is still in ",
+        ", so it has a few bugs."
+      ]
     ]
   },
   "forms": {
@@ -1300,7 +1580,14 @@ const EXTRA = {
     "mismatches": "mismatch",
     "buckets": "bucket",
     "limits": "limit",
-    "frequencies": "frequency"
+    "frequencies": "frequency",
+    "pigments": "pigment",
+    "coined": "coin",
+    "retired": "retire",
+    "shareholders": "shareholder",
+    "dumplings": "dumpling",
+    "launched": "launch",
+    "rockets": "rocket"
   },
   "lessons": [
     {
@@ -3142,6 +3429,294 @@ const EXTRA = {
           "q": "Total liabilities are 1,090 and the cumulative gap at one month is −250. The limit is −20%. Is the bank within the limit?",
           "a": "−250 ÷ 1,090 = −22.9%\nThis is beyond the −20% limit, so the bank would need to raise or extend funding."
         }
+      ]
+    },
+    {
+      "c": 0,
+      "l": 2,
+      "d": "2026-12-22",
+      "a": [
+        "box",
+        "gear"
+      ],
+      "t": "Crayola: How Barn Paint and Chalk Led to a Box of Crayons",
+      "src": "Based on reporting by Smithsonian Magazine, the Lemelson-MIT Program and Crayola.",
+      "p": [
+        "Every December, millions of children unwrap a box of crayons as a holiday gift, and very often the name on the box is Crayola. Yet the company behind those bright sticks of color did not begin with children in mind at all. Its story starts with barn paint, factory soot and a former teacher with a gift for words.",
+        "In the late 1800s, two partners, Edwin Binney and C. Harold Smith, ran a small business called Binney & Smith. They made industrial colors, such as red paint for farm barns and black pigments. Their deep black powder, known as carbon black, was so good that it won a gold medal at the 1900 Paris Exposition, and it later became an important ingredient in car tires.",
+        "Over time, the partners moved closer to the classroom. They began making slate pencils for pupils, and in 1902 they launched a chalk that produced almost no dust, which went on to win a gold medal at the 1904 World's Fair in St. Louis. Teachers liked it because it kept their rooms and clothes much cleaner.",
+        "By selling chalk and pencils to schools, the company learned about a problem. Good colored crayons existed, but they were made for artists, and they were far too expensive for ordinary schools. Children needed something that was safe, cheap and strong enough to survive small, busy hands.",
+        "The company's mill near Easton, Pennsylvania, already made a rough black marking crayon for industry by mixing carbon black with wax. Binney & Smith used this know-how to create a cleaner, safer version in many colors. In 1903, the first box appeared: eight crayons in red, orange, yellow, green, blue, violet, brown and black, sold for just a nickel, or five cents.",
+        "The product also needed a memorable name. Alice Binney, Edwin's wife and a former schoolteacher, coined the word Crayola. She joined craie, the French word for chalk, with an ending suggesting something oily, so the name roughly means oily chalk.",
+        "The affordable box was an almost instant hit, and the range kept growing. A box of 48 colors arrived in 1949, followed in 1958 by the famous box of 64, which had a sharpener built into the back. Fluorescent colors were added in 1972, and a Big Box of 96 crayons came out in 1993.",
+        "Customers grew surprisingly attached to particular shades. When the company retired eight older colors in 1990 to make room for brighter ones, fans complained so loudly that the old colors returned in a special collection later that year. In 1996, the factory celebrated its 100 billionth crayon.",
+        "More than 600 different shades have been made since that first nickel box, and today billions of crayons are sold every year in dozens of countries. Crayola's story shows that success does not always come from a brand-new invention. Sometimes it comes from listening to customers and using skills you already have to solve a simple, everyday problem."
+      ],
+      "v": [
+        "pigment",
+        "wax",
+        "coin",
+        "affordable",
+        "retire"
+      ],
+      "q": [
+        "Which products did Binney & Smith make before it made crayons?",
+        "What problem did the company's salesmen notice when they visited schools?",
+        "What colors were in the first Crayola box, and how much did it cost?",
+        "Where does the name Crayola come from, and who created it?",
+        "What happened when the company retired eight colors in 1990?"
+      ],
+      "f": [
+        "Did you use Crayola or other crayons as a child? What do you remember about them?",
+        "Why do you think people feel such a strong attachment to certain colors or old products?",
+        "Can you think of another company that succeeded by using skills it already had in a new way?",
+        "How important is a good product name? Think of a name you find especially memorable.",
+        "If you could name a new crayon color, what would you call it and why?"
+      ]
+    },
+    {
+      "c": 1,
+      "l": 0,
+      "d": "2026-12-22",
+      "a": [
+        "bank",
+        "coins"
+      ],
+      "t": "Two Islamic Banks in Dubai Plan to Become One",
+      "src": "Based on reporting by TradeArabia and Gulf News.",
+      "p": [
+        "On Saturday, December 19, 2026, a big bank in Dubai held an important meeting. The bank is Dubai Islamic Bank, or DIB. At the meeting, its shareholders said yes to a big plan. DIB wants to acquire another bank called Emirates Islamic.",
+        "What is a shareholder? A shareholder is a person or a company that owns a small part of a business. Each small part is called a share. Shareholders usually vote on very big changes.",
+        "Today, Emirates Islamic belongs to a larger bank called Emirates NBD. Under the plan, DIB will take all of Emirates Islamic. But DIB will not pay for it with cash.",
+        "Instead, the deal is a share swap. In a swap, you give one thing and you get something else back. Emirates NBD will give all its Emirates Islamic shares to DIB. In return, it will get about 3.5 billion new DIB shares.",
+        "For every one share of Emirates Islamic, Emirates NBD gets 0.642 of a new DIB share. After the deal, Emirates NBD will own about 32.5% of DIB.",
+        "When two companies become one, people often call it a merger. A bigger bank can serve more customers. DIB says that, after the deal, the group will be the second-largest listed Islamic banking group in the world by size. Listed means its shares are sold on a stock market.",
+        "The deal is not finished yet. It still needs approval from the UAE's central bank and from the Capital Market Authority. These groups watch over banks and markets. No finish date has been announced.",
+        "This news shows two ways a bank can grow. It can grow slowly by finding new customers. Or it can grow quickly by joining with another bank."
+      ],
+      "tb": [
+        {
+          "t": "The Deal in Numbers",
+          "h": [
+            "Item",
+            "Number"
+          ],
+          "r": [
+            [
+              "Part of Emirates Islamic DIB will own",
+              "100%"
+            ],
+            [
+              "New DIB shares for each Emirates Islamic share",
+              "0.642"
+            ],
+            [
+              "New DIB shares for Emirates NBD",
+              "about 3.5 billion"
+            ],
+            [
+              "Emirates NBD's part of DIB after the deal",
+              "32.5%"
+            ],
+            [
+              "DIB's share capital before → after",
+              "AED 7.24 billion → AED 10.73 billion"
+            ]
+          ],
+          "n": "The deal still needs approval before it is complete."
+        }
+      ],
+      "v": [
+        "shareholder",
+        "acquire",
+        "swap",
+        "merger",
+        "approval"
+      ],
+      "q": [
+        "What did DIB's shareholders say yes to on December 19?",
+        "What is a shareholder, in your own words?",
+        "How will DIB pay for Emirates Islamic?",
+        "What does a share swap mean?",
+        "Who still needs to give approval before the deal is finished?"
+      ],
+      "f": [
+        "Do you know any banks in Kuwait or the Gulf that joined together? What happened?",
+        "Why do you think a bank might prefer a share swap instead of paying cash?",
+        "Is it better for a bank to grow slowly or quickly? Why?",
+        "Would you like to bank with a very big bank or a small bank? Why?",
+        "How might customers feel when their bank becomes part of another bank?"
+      ]
+    },
+    {
+      "c": 2,
+      "l": 1,
+      "d": "2026-12-22",
+      "a": [
+        "globe",
+        "jar"
+      ],
+      "t": "Dongzhi: Dumplings and Sweet Rice Balls on the Longest Night",
+      "src": "Based on reporting by China Highlights, Office Holidays and Wikipedia.",
+      "p": [
+        "Today, 22 December 2026, millions of families in China and other parts of East Asia are celebrating Dongzhi. The name is often translated as \"the arrival of winter\", and the festival falls on the winter solstice, the shortest day and longest night of the year in the northern half of the world.",
+        "For many people, Dongzhi feels like a small new year. It is a time to go home, sit around a warm table and spend the evening with parents, grandparents and children. In fact, some older people say they become one year older after the Dongzhi meal, not at the start of the new year.",
+        "Food is at the centre of the day, and what people eat depends on where they live. In northern China, where winters are very cold, families eat dumplings. Making them is a group activity: one person rolls the dough, another adds the meat or vegetable filling, and everyone helps to fold and pinch the edges.",
+        "An old saying in the north tells people to eat dumplings on Dongzhi so that their ears will not freeze. Some dumplings are even shaped a little like ears. Hot mutton soup is another popular dish on this cold night.",
+        "In southern China, the favourite food is tangyuan. These are small, round balls made from sticky rice flour and cooked in a sweet soup. Some are plain and white, while others are filled with black sesame, red bean or peanut paste.",
+        "The round shape of tangyuan is important. A circle has no beginning and no end, so the balls symbolize a complete family. The name also sounds similar to the Chinese word for reunion, which makes them a perfect dish for a family evening. In some homes, every person must eat at least one.",
+        "Neighbouring places have their own customs. In Taiwan, families eat tangyuan and steam layered rice cakes shaped like animals such as chickens, ducks and sheep. In Korea, the day is sometimes called \"little new year\", and people eat a red bean porridge with small rice balls inside.",
+        "In northern China, Dongzhi also starts a fun winter countdown. People divide the next 81 days into nine periods of nine days. When the last period ends, spring is expected. Until then, the warm kitchen, the shared dumplings and the bowls of sweet soup help everyone through the coldest weeks."
+      ],
+      "v": [
+        "solstice",
+        "dumpling",
+        "symbolize",
+        "reunion",
+        "porridge"
+      ],
+      "q": [
+        "What does the name Dongzhi mean, and why does the festival fall on 22 December this year?",
+        "Why do some older people say they become one year older at Dongzhi?",
+        "How is the Dongzhi food in northern China different from the food in southern China?",
+        "What does the round shape of tangyuan symbolize?",
+        "What do people in Korea eat on this day?"
+      ],
+      "f": [
+        "Do you have a special dish that your family makes together? Who does each job?",
+        "Why do you think round shapes are often linked with family and togetherness?",
+        "Is there a time of year when your family always gathers? What do you do?",
+        "How do people in your country stay warm and happy during the cold months?",
+        "Would you like to try making dumplings or tangyuan? Which one, and why?"
+      ]
+    },
+    {
+      "c": 3,
+      "l": 2,
+      "d": "2026-12-22",
+      "a": [
+        "beans",
+        "cup"
+      ],
+      "t": "Three Cups and a Blessing: The Ethiopian Coffee Ceremony",
+      "src": "Based on reporting by Barista Magazine and Atlas Obscura.",
+      "p": [
+        "In many Ethiopian homes, coffee is not something people grab in a paper cup and drink on the way to work. Instead, it is the centre of a slow, friendly ceremony that can last around two hours. Families often hold it to welcome guests, and some households prepare it more than once a day.",
+        "The ceremony usually begins before any coffee appears. The host, traditionally a woman of the house, spreads fresh grass and flowers on the floor and lights incense such as frankincense. The sweet smoke fills the room and tells everyone that something special is about to happen.",
+        "Next comes the roasting. The host washes raw green beans and shakes them in a flat iron pan over a small fire. Slowly they turn brown, then dark and shiny as their oils rise to the surface. When they start to crack, the host carries the hot pan around the room so that every guest can enjoy the rich aroma.",
+        "The roasted beans are then crushed by hand with a mortar and pestle. This takes effort, but it means the coffee is as fresh as possible. The powder goes into a jebena, a clay pot with a round body and a long, thin neck, where it is boiled with water.",
+        "The jebena is cleverly designed. Its narrow neck helps the drink cool a little and keeps most of the grounds at the bottom. A small bundle of grass or horsehair in the spout works as a simple filter, so very little sediment reaches the cups.",
+        "Pouring is a skill in itself. The host lifts the pot high and fills a row of small cups without handles in one smooth, steady stream. Most people add a generous spoonful of sugar, and the coffee is often served with a snack such as freshly made popcorn.",
+        "Guests are expected to stay for three rounds, all brewed from the same grounds. The first, called abol, is the strongest and is a time for greetings and news. The second, tona, is lighter, and the conversation becomes more relaxed. The third and mildest round is baraka, a word that means \"blessing.\"",
+        "Leaving before the third cup can seem impolite, because it suggests you are turning down the blessing. For this reason, people rarely rush. The ceremony is less about the drink itself and more about the ritual of sitting together, sharing stories and showing hospitality.",
+        "Arabic speakers may notice familiar ideas here. Just like serving Arabic coffee from a dallah, the Ethiopian ceremony shows that the way you offer a cup can matter as much as what is inside it."
+      ],
+      "v": [
+        "ceremony",
+        "aroma",
+        "sediment",
+        "ritual",
+        "hospitality",
+        "blessing"
+      ],
+      "q": [
+        "Why do you think the Ethiopian coffee ceremony takes so long?",
+        "What does the host do to prepare the room before the coffee is made?",
+        "How does the shape of the jebena help make a better drink?",
+        "What are the names of the three rounds, and how are they different?",
+        "Why might it seem impolite to leave before the third cup?"
+      ],
+      "f": [
+        "Is there a ritual in your family that is more about being together than about the food or drink?",
+        "How is the Ethiopian ceremony similar to, or different from, serving Arabic coffee to guests?",
+        "Would you prefer coffee prepared slowly by hand or quickly by a machine? Why?",
+        "Do you think busy modern life makes traditions of hospitality harder to keep? Explain.",
+        "If a visitor came to your home for the first time, how would you welcome them?"
+      ]
+    },
+    {
+      "c": 4,
+      "l": 0,
+      "d": "2026-12-22",
+      "a": [
+        "satellite",
+        "globe"
+      ],
+      "t": "A Tall Tower Catches a Giant Rocket",
+      "src": "Based on reporting by SpacePolicyOnline, Teslarati and Nacionale.",
+      "p": [
+        "On Monday, December 21, 2026, the company SpaceX launched its giant Starship rocket from Texas in the United States. It was the sixteenth test flight of this huge rocket.",
+        "Starship has two parts. The bottom part is a big booster. It pushes the rocket up into the sky. The top part is called the Ship. It flies on into space.",
+        "The launch was planned for Sunday, December 20. But workers found a fuel leak in the equipment on the ground, so the team stopped and waited one more day. On Monday afternoon, the rocket finally took off.",
+        "About six and a half minutes after the launch, the booster came back to the launch site. Two big metal arms on a tall tower caught it in the air. This was the first catch for this new, bigger kind of booster.",
+        "The Ship went into orbit around the Earth. It carried 24 Starlink satellites. These satellites help people get fast internet, even in places far from cities.",
+        "SpaceX also wants to catch the Ship with the tower. It did this once before, on its last test flight in November. The new catch is planned for Tuesday, December 22, almost one day after the launch. The Ship can only come back if all its systems work well. If not, it will come down in the ocean.",
+        "Why does SpaceX want to catch its rockets? Old rockets fall into the sea and are lost. A rocket that comes back can fly again, and this can make space travel much cheaper.",
+        "If the Ship is caught too, SpaceX says it will be a first: both parts of one big space rocket will come home safely from the same flight. Many people around the world are watching and waiting."
+      ],
+      "v": [
+        "rocket",
+        "booster",
+        "launch",
+        "orbit",
+        "tower"
+      ],
+      "q": [
+        "When did Starship take off?",
+        "What are the two parts of Starship called?",
+        "Why did the team wait one more day?",
+        "What caught the booster when it came back?",
+        "What did the Ship carry into space?"
+      ],
+      "f": [
+        "Would you like to watch a rocket launch? Why or why not?",
+        "Why is it better to use a rocket again and again?",
+        "How do satellites help us in our daily life?",
+        "Would you like to travel to space one day? Where would you go?",
+        "What other things do people use again instead of throwing them away?"
+      ]
+    },
+    {
+      "c": 5,
+      "l": 1,
+      "d": "2026-12-22",
+      "a": [
+        "tablet",
+        "globe"
+      ],
+      "t": "Claude Learns to Type What You Say",
+      "src": "Based on reporting by Anthropic's Claude changelog, 9to5Mac and The Neuron.",
+      "p": [
+        "On December 17, 2026, the AI company Anthropic added a new feature called Quick Write to its Claude desktop app. It lets people dictate text into almost any program on their computer, such as an email app, a document or a chat window. The feature is still in beta, which means it is an early test version that may change.",
+        "Using it is simple. First, you turn on an option called \"Dictate anywhere\" in the app's settings. Then you hold down a shortcut key and start speaking. On a Mac, this is the right Command key, and on Windows and Linux, it is the right Ctrl key. Your words appear wherever your cursor is.",
+        "Quick Write does more than copy your words. A cleanup setting, which is on by default, lets you correct yourself in the middle of a sentence. For example, if you say, \"Let's meet at 3, actually, make it 4,\" the app types only \"Let's meet at 4.\" People who want their exact words can switch this setting off.",
+        "The tool can also help you write. On a Mac, holding two keys together asks Claude to draft a reply for you. You can also select some text and ask Claude to make it shorter.",
+        "Anthropic also added many new languages. Dictation now works in 60 languages instead of 23, and Claude's voice mode now works in 50 languages instead of 15. However, all languages other than English are still being tested.",
+        "On the same day, the company started testing live translation on iPhone and Android phones for paying users. Two people who speak different languages put one phone between them and take turns speaking. Claude shows each translation on the screen and reads it out loud.",
+        "Privacy is an important question with any voice tool. Anthropic says Quick Write does not take screenshots or keep recordings of your voice. However, it does save your requests and your cleaned-up text in written form. The feature is available on both free and paid plans.",
+        "For English learners, a tool like this can be useful practice. If the computer writes your sentence correctly, your pronunciation is probably clear. Still, it is wise to read the text carefully before you send it, because AI can make mistakes."
+      ],
+      "v": [
+        "dictate",
+        "shortcut",
+        "cursor",
+        "draft",
+        "translation",
+        "beta"
+      ],
+      "q": [
+        "Have you ever used voice typing on your phone or computer? How well did it work?",
+        "Is it faster for you to type or to speak? Why?",
+        "What does the cleanup setting in Quick Write do?",
+        "Would you prefer the app to write your exact words or a cleaned-up version? Why?",
+        "How does the live translation feature help two people who speak different languages?"
+      ],
+      "f": [
+        "Do you think voice tools will replace keyboards one day? Why or why not?",
+        "Would you feel comfortable letting an app listen to your voice all day? What would worry you?",
+        "How could dictation help you practise your English pronunciation?",
+        "In what situations could live translation be very helpful, for example when travelling?",
+        "What kinds of mistakes do you think an AI might make when it turns speech into text?"
       ]
     }
   ]
