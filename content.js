@@ -1502,6 +1502,286 @@ const EXTRA = {
         "The new game is still in ",
         ", so it has a few bugs."
       ]
+    ],
+    "candy": [
+      "/ˈkændi/",
+      "n.",
+      "حلوى؛ سكاكر",
+      "a sweet food made with sugar or chocolate",
+      [
+        "The children shared a bag of ",
+        " after school."
+      ]
+    ],
+    "fail": [
+      "/feɪl/",
+      "v.",
+      "يفشل؛ يُخفق",
+      "to not succeed in something you try to do",
+      [
+        "If you ",
+        " the first time, you can try again."
+      ]
+    ],
+    "caramel": [
+      "/ˈkærəmel/",
+      "n.",
+      "كراميل",
+      "a soft brown sweet made by cooking sugar with butter and milk",
+      [
+        "She put warm ",
+        " on top of the ice cream."
+      ]
+    ],
+    "wrapper": [
+      "/ˈræpər/",
+      "n.",
+      "غلاف (ورقة تغليف)",
+      "a piece of paper or plastic that covers something you buy, like a sweet",
+      [
+        "Please put the ",
+        " in the bin."
+      ]
+    ],
+    "orphan": [
+      "/ˈɔːrfən/",
+      "n.",
+      "يتيم",
+      "a child whose mother and father have died",
+      [
+        "The kind family took care of the young ",
+        " for many years."
+      ]
+    ],
+    "hike": [
+      "/haɪk/",
+      "n.",
+      "زيادة (حادّة في الأسعار أو الفائدة)",
+      "a rise in a price, tax or interest rate",
+      [
+        "The shop announced a price ",
+        " on bread and milk."
+      ]
+    ],
+    "committee": [
+      "/kəˈmɪti/",
+      "n.",
+      "لجنة",
+      "a small group of people chosen to make decisions or plans for a larger group",
+      [
+        "The school ",
+        " chose the date for the sports day."
+      ]
+    ],
+    "wholesale": [
+      "/ˈhoʊlseɪl/",
+      "adj.",
+      "بالجملة",
+      "sold in large amounts to shops or companies, not directly to the public",
+      [
+        "Restaurants buy vegetables at ",
+        " prices from the market."
+      ]
+    ],
+    "peak": [
+      "/piːk/",
+      "v.",
+      "يبلغ الذروة؛ يصل إلى أعلى مستوى",
+      "to reach the highest point or level",
+      [
+        "Traffic on this road tends to ",
+        " at eight in the morning."
+      ]
+    ],
+    "renew": [
+      "/rɪˈnuː/",
+      "v.",
+      "يجدّد",
+      "to make an agreement, document or contract continue for a new period",
+      [
+        "You must ",
+        " your passport before it runs out."
+      ]
+    ],
+    "carve": [
+      "/kɑːrv/",
+      "v.",
+      "ينحت؛ يقطع بشكل فني",
+      "to cut a hard material carefully to make a shape or pattern",
+      [
+        "My grandfather liked to ",
+        " small birds out of old pieces of wood."
+      ]
+    ],
+    "vendor": [
+      "/ˈvendər/",
+      "n.",
+      "بائع (خاصة في السوق أو الشارع)",
+      "a person who sells things, often from a small stall in a market or street",
+      [
+        "The fruit ",
+        " gave us an extra orange for free."
+      ]
+    ],
+    "intricate": [
+      "/ˈɪntrɪkət/",
+      "adj.",
+      "دقيق ومعقّد التفاصيل",
+      "having many small parts or details arranged in a complicated way",
+      [
+        "She wore a dress with an ",
+        " pattern of gold thread."
+      ]
+    ],
+    "spectator": [
+      "/ˈspekteɪtər/",
+      "n.",
+      "متفرّج؛ مُشاهد",
+      "a person who watches an event, show or game",
+      [
+        "Every ",
+        " stood up and clapped when the race ended."
+      ]
+    ],
+    "wilt": [
+      "/wɪlt/",
+      "v.",
+      "يذبل",
+      "(of a plant or flower) to become weak and start to bend or droop",
+      [
+        "The roses began to ",
+        " because nobody gave them water."
+      ]
+    ],
+    "champion": [
+      "/ˈtʃæmpiən/",
+      "n.",
+      "بطل؛ بطلة",
+      "a person who wins first place in a competition",
+      [
+        "She trained for years to become a chess ",
+        "."
+      ]
+    ],
+    "competition": [
+      "/ˌkɒmpəˈtɪʃən/",
+      "n.",
+      "مسابقة؛ منافسة",
+      "an event where people try to win by being the best",
+      [
+        "My brother entered a cooking ",
+        " at his school."
+      ]
+    ],
+    "judge": [
+      "/dʒʌdʒ/",
+      "n.",
+      "حَكَم؛ عضو لجنة التحكيم",
+      "a person who decides who wins a competition",
+      [
+        "The ",
+        " smiled after she tasted my cake."
+      ]
+    ],
+    "filter": [
+      "/ˈfɪltər/",
+      "n.",
+      "مِصفاة؛ فلتر",
+      "a thing that lets liquid pass through but stops small pieces",
+      [
+        "Put a new paper ",
+        " in the coffee machine."
+      ]
+    ],
+    "region": [
+      "/ˈriːdʒən/",
+      "n.",
+      "منطقة؛ إقليم",
+      "a large area of a country",
+      [
+        "This ",
+        " is famous for its dates."
+      ]
+    ],
+    "contrail": [
+      "/ˈkɒntreɪl/",
+      "n.",
+      "أثر التكاثف (الخط الأبيض خلف الطائرة)",
+      "a long white line of ice cloud that forms behind a plane flying high in the sky",
+      [
+        "We watched a ",
+        " slowly spread across the blue sky."
+      ]
+    ],
+    "exhaust": [
+      "/ɪɡˈzɔːst/",
+      "n.",
+      "عادم (غازات العادم)",
+      "the hot gas that comes out of an engine after it burns fuel",
+      [
+        "The old bus left a cloud of black ",
+        " behind it."
+      ]
+    ],
+    "humidity": [
+      "/hjuːˈmɪdəti/",
+      "n.",
+      "رطوبة",
+      "the amount of water in the air",
+      [
+        "In summer the ",
+        " near the sea makes the heat feel worse."
+      ]
+    ],
+    "trap": [
+      "/træp/",
+      "v.",
+      "يحبس؛ يحتجز",
+      "to keep something in a place so that it cannot get out",
+      [
+        "Thick curtains help ",
+        " warm air inside the room."
+      ]
+    ],
+    "truncate": [
+      "/trʌŋˈkeɪt/",
+      "v.",
+      "يقتطع؛ يبتر",
+      "to make something shorter by cutting off part of it",
+      [
+        "The website will ",
+        " any comment that is longer than 500 characters."
+      ]
+    ],
+    "retain": [
+      "/rɪˈteɪn/",
+      "v.",
+      "يحتفظ بـ",
+      "to keep or continue to have something",
+      [
+        "Reading a word aloud several times helps students ",
+        " it."
+      ]
+    ],
+    "persistent": [
+      "/pərˈsɪstənt/",
+      "adj.",
+      "دائم؛ مستمر",
+      "continuing to exist for a long time instead of disappearing",
+      [
+        "The app keeps a ",
+        " list of your favorite songs, even after you close it."
+      ]
+    ],
+    "summarize": [
+      "/ˈsʌməraɪz/",
+      "v.",
+      "يلخّص",
+      "to give the main points of something in a short form",
+      [
+        "Can you ",
+        " the meeting in three sentences for the team?"
+      ]
     ]
   },
   "forms": {
@@ -1587,7 +1867,18 @@ const EXTRA = {
     "shareholders": "shareholder",
     "dumplings": "dumpling",
     "launched": "launch",
-    "rockets": "rocket"
+    "rockets": "rocket",
+    "failed": "fail",
+    "carved": "carve",
+    "carving": "carve",
+    "vendors": "vendor",
+    "spectators": "spectator",
+    "wilting": "wilt",
+    "judges": "judge",
+    "contrails": "contrail",
+    "predicted": "predict",
+    "truncated": "truncate",
+    "summarized": "summarize"
   },
   "lessons": [
     {
@@ -3717,6 +4008,302 @@ const EXTRA = {
         "How could dictation help you practise your English pronunciation?",
         "In what situations could live translation be very helpful, for example when travelling?",
         "What kinds of mistakes do you think an AI might make when it turns speech into text?"
+      ]
+    },
+    {
+      "c": 0,
+      "l": 0,
+      "d": "2026-12-23",
+      "a": [
+        "box",
+        "gear"
+      ],
+      "t": "Hershey: How a Candy Maker Built a Chocolate Town",
+      "src": "Based on reporting by History.com and Biography.com.",
+      "p": [
+        "Milton Hershey was born in 1857 on a farm in Pennsylvania, in the United States. His family did not have much money. He left school when he was still a young teenager.",
+        "As a boy, Milton worked for a candy maker in the city of Lancaster. There, he learned how to cook sugar and make sweets. He loved the work and wanted his own shop.",
+        "In 1876, he borrowed money and opened a candy shop in Philadelphia. The shop did not do well, and after a few years it closed. Milton tried again in other cities, but he failed again.",
+        "Then he went back to Lancaster and started making caramel. This time, people loved his sweets. His caramel company grew fast, and by 1894 its sales were more than one million dollars a year.",
+        "In 1893, Milton visited a big fair in Chicago. He saw German machines that made chocolate, and he bought some. He believed chocolate was the future.",
+        "In 1900, he sold his caramel company for one million dollars. That same year, he started selling a milk chocolate bar for just five cents. Many families could buy it. In 1907, he added small chocolates called Kisses. Today, each one comes in a shiny silver wrapper.",
+        "Milton built a big factory on farmland in Pennsylvania. He also built houses, shops and parks for his workers. The town took his name: Hershey.",
+        "In 1909, Milton and his wife, Catherine, opened a school for orphan boys. Today, the Milton Hershey School still helps children. Milton died in 1945, but his chocolate is still everywhere."
+      ],
+      "v": [
+        "candy",
+        "fail",
+        "caramel",
+        "wrapper",
+        "orphan"
+      ],
+      "q": [
+        "What happened to Milton's first candy shop in Philadelphia?",
+        "What sweet did Milton make in Lancaster that made his company successful?",
+        "What did Milton buy at the fair in Chicago in 1893?",
+        "How much did his first milk chocolate bar cost?",
+        "What did Milton build for his workers, and what did he open with his wife in 1909?"
+      ],
+      "f": [
+        "Milton failed many times before he succeeded. Why do you think he did not give up?",
+        "Have you ever tried something again after you failed? What happened?",
+        "Why do you think a cheap chocolate bar was a good idea for a new company?",
+        "Would you like to live in a town built around one company? Why or why not?",
+        "What is your favourite sweet or chocolate, and when do you usually eat it?"
+      ]
+    },
+    {
+      "c": 1,
+      "l": 1,
+      "d": "2026-12-23",
+      "a": [
+        "bank",
+        "chart"
+      ],
+      "t": "The Bank of England Surprises Markets by Holding Rates at 4%",
+      "src": "Based on reporting by ITV News and Reuters, and the Bank of England's December 2026 Monetary Policy Summary.",
+      "p": [
+        "On Thursday, 17 December, the Bank of England surprised many traders. It kept its main interest rate, called Bank Rate, at 4%. Most investors had expected a small hike to 4.25%, so the British pound fell after the news.",
+        "The choice was very close. Nine people sit on the Bank's Monetary Policy Committee, the group that sets the rate. Five voted to hold, while four wanted a rise of a quarter of a percentage point.",
+        "Why did the Bank pause? The main reason is energy. Oil and gas prices jumped earlier this year. Since November, however, Brent oil has dropped by about 23%, and wholesale gas in the UK by about 18%.",
+        "Cheaper energy changed the Bank's forecast. In November, it expected inflation to climb to almost 5% next year. Now it thinks prices will peak at around 4% in mid-2027. In November, prices were 3.6% higher than a year earlier.",
+        "That is still far above the Bank's 2% target, and household energy bills will rise in January. So the Bank made no promise that rates will stay the same. Its minutes say another rise is possible as soon as February.",
+        "The decision matters for families with loans. Some homeowners have a tracker mortgage, whose rate follows Bank Rate, so their payments did not increase. Many others must renew fixed-rate deals soon, while average mortgage rates of close to 6% are slowly falling.",
+        "Britain is not alone. In the same week, the European Central Bank raised its rate to 2.75%, while Norway and Sweden kept their rates unchanged. Each central bank studies its own prices before it acts.",
+        "The next decision in London is due on 4 February 2027. Until then, the Bank will watch energy prices, wages and shop prices. Its careful choice shows that a central bank does not follow a fixed plan; it reacts to new information."
+      ],
+      "v": [
+        "hike",
+        "committee",
+        "wholesale",
+        "peak",
+        "renew"
+      ],
+      "q": [
+        "What did most investors expect the Bank of England to do on 17 December?",
+        "How did the nine members of the Monetary Policy Committee vote?",
+        "How much have oil and wholesale gas prices fallen since the Bank's November meeting?",
+        "How did the Bank change its forecast for inflation in 2027?",
+        "Why did homeowners with a tracker mortgage not see higher payments this month?"
+      ],
+      "f": [
+        "Do you think it is better for a central bank to act quickly or to wait for more information? Why?",
+        "How do changes in energy prices affect the prices of other things you buy?",
+        "If you took a loan, would you prefer a fixed rate or a rate that moves with the central bank? Why?",
+        "Why do you think a 2% inflation target is so common among central banks?",
+        "Have you noticed prices changing in your country this year? Which ones?"
+      ],
+      "tb": [
+        {
+          "t": "Bank of England: Key Numbers (December 2026)",
+          "h": [
+            "Item",
+            "Figure"
+          ],
+          "r": [
+            [
+              "Bank Rate",
+              "4%"
+            ],
+            [
+              "Committee vote (hold vs. rise)",
+              "5–4"
+            ],
+            [
+              "Inflation, November 2026",
+              "3.6%"
+            ],
+            [
+              "Inflation target",
+              "2%"
+            ],
+            [
+              "Expected inflation peak (mid-2027)",
+              "about 4%"
+            ],
+            [
+              "Fall in Brent oil since November",
+              "about 23%"
+            ],
+            [
+              "Fall in UK wholesale gas since November",
+              "about 18%"
+            ]
+          ],
+          "n": "Source: Bank of England Monetary Policy Summary, 17 December 2026."
+        }
+      ]
+    },
+    {
+      "c": 2,
+      "l": 2,
+      "d": "2026-12-23",
+      "a": [
+        "globe",
+        "jar"
+      ],
+      "t": "Night of the Radishes: Oaxaca's One-Evening Art Show",
+      "src": "Based on reporting by Smithsonian Magazine and Mexico News Daily.",
+      "p": [
+        "Every year on December 23, the main square of Oaxaca, a city in southern Mexico, fills with an unusual kind of art. Instead of paint or stone, the artists work with radishes. The event is called Noche de Rábanos, or the Night of the Radishes, and it has become one of the most cheerful dates on the local holiday calendar.",
+        "The custom grew out of the busy Christmas market. Long ago, local farmers and vendors wanted their vegetables to stand out from everyone else's. To catch the eye of shoppers, some of them carved their oversized radishes into small figures, and the idea gradually spread from stall to stall.",
+        "In 1897 the city turned this market habit into an official competition, and the contest has continued ever since. That means the tradition is now well over a century old.",
+        "These are not the tiny radishes you find in a salad. The city grows them specially in a field outside town, and some reach half a metre or even more in length. They are grown for show rather than for the kitchen, and the city oversees how they are planted and shared out. A few days before the contest, each competitor collects a share of the harvest.",
+        "Carving them is demanding work. Artists take advantage of the bright red skin and the white flesh inside to add colour and detail, cutting away the skin in some places and leaving it in others. Competitors of every age and skill level take part, from children to experienced craftspeople. A single intricate scene can need hundreds of radishes.",
+        "The finished displays show village markets, musicians, dancers, animals, Christmas scenes and moments from everyday Oaxacan life. There are traditional and free-style categories, groups for different ages, and separate sections for figures made from dried flowers and corn husks. The winning entry in each main category earns a prize of roughly 1,500 US dollars.",
+        "Large crowds of spectators queue patiently to walk past the stands. Families arrive early, children point at the strangest creations, and some visitors travel long distances just to see them.",
+        "There is one catch: radishes do not last. Soon after they are cut, they start wilting and losing their shape, so the whole exhibition survives for only a few hours.",
+        "Perhaps that is part of the charm. Like a winter fireworks show, the Night of the Radishes is beautiful precisely because it disappears so quickly."
+      ],
+      "v": [
+        "carve",
+        "vendor",
+        "intricate",
+        "spectator",
+        "wilt"
+      ],
+      "q": [
+        "Why did market sellers first start carving radishes?",
+        "When did the radish carving become an official competition?",
+        "Where are the contest radishes grown, and how big can they get?",
+        "How do artists use the colours of the radish in their work?",
+        "Why can the display be seen for only a few hours?"
+      ],
+      "f": [
+        "Is there a market or festival in your country where sellers decorate their goods to attract customers?",
+        "Would you enjoy spending hours on art that disappears the same night? Why or why not?",
+        "What food from your culture could be turned into an art form?",
+        "Why do you think people travel long distances to see local festivals like this one?",
+        "Which winter or end-of-year family tradition do you enjoy most, and why?"
+      ]
+    },
+    {
+      "c": 3,
+      "l": 0,
+      "d": "2026-12-23",
+      "a": [
+        "cup",
+        "beans"
+      ],
+      "t": "A Colombian Coffee Farmer Becomes World AeroPress Champion",
+      "src": "Based on reporting by Daily Coffee News, Agronegocios and Secret Mexico City.",
+      "p": [
+        "A coffee farmer from Colombia is now a world champion. Her name is Derlin Roa. She won the 2026 World AeroPress Championship in Mexico City. The final was on December 6, and coffee news websites shared more details this week.",
+        "The AeroPress is a small plastic coffee maker. You put ground coffee and hot water inside it. Then you press the water through a paper filter. It is cheap, light and easy to carry.",
+        "This competition is very big. The season started with nearly 8,000 people from more than 60 countries. They took part in over 230 smaller events before the world final.",
+        "In the final round, everyone used the same coffee beans. The beans were a special Gesha coffee from a farmer in Mexico. The judges tasted every cup and chose the best one.",
+        "Akira Kato from the United States came second. Douglas Carranza Hernández from El Salvador came third.",
+        "Derlin Roa comes from Huila, a coffee region in the south of Colombia. Her father is a coffee farmer. She started working with coffee in 2014. She won the Colombian AeroPress title in 2019 and again in 2026.",
+        "Today she and her husband, Diego Campos, have a coffee farm called Diamante Coffee Farm. It is near the town of Garzón, in Huila. They also run a café. Her husband is a champion too. He won the World Barista Championship in 2021.",
+        "Her win shows that a coffee farmer can also make a wonderful cup. She knows coffee from the plant on the farm to the drink in your hand."
+      ],
+      "v": [
+        "champion",
+        "competition",
+        "judge",
+        "filter",
+        "region"
+      ],
+      "q": [
+        "Where did the 2026 World AeroPress Championship final take place?",
+        "What is an AeroPress, and how do you make coffee with it?",
+        "How many people started the AeroPress season, and from how many countries?",
+        "Who came second and third in the final?",
+        "What do Derlin Roa and her husband do in Colombia?"
+      ],
+      "f": [
+        "Have you ever made coffee at home? What did you use?",
+        "Would you like to be a judge in a coffee competition? Why or why not?",
+        "Why do you think a coffee farmer can be a very good barista?",
+        "Which coffee competitions or festivals would you like to visit?",
+        "Is there a famous coffee shop or café in your city? What makes it special?"
+      ]
+    },
+    {
+      "c": 4,
+      "l": 1,
+      "d": "2026-12-23",
+      "a": [
+        "globe",
+        "chart"
+      ],
+      "t": "A New Tool Predicts the White Trails Behind Planes",
+      "src": "Based on reporting by the University of Exeter and Scientific Frontline.",
+      "p": [
+        "On a cold, clear day you may see long white lines behind planes. These lines are called contrails. On 22 December 2026, the University of Exeter in the UK said its scientists have built a new tool that can predict when these trails will form.",
+        "A contrail is a thin cloud made of ice. The hot exhaust from a jet engine contains water vapour. When it meets the freezing air high above the ground, often colder than minus 40 degrees Celsius, the water quickly turns into tiny ice crystals.",
+        "Most contrails disappear within minutes. But in very wet air they can stay for hours and spread into wide, thin clouds. These clouds trap heat that is leaving the Earth. Contrails are thought to cause about 57 percent of the warming effect of flying.",
+        "The new model needs only two kinds of information: the humidity of the air and the air pressure, which shows how high up the air is. It does not even need to know how high the planes are flying.",
+        "The team trained it with weather records and more than 50,000 contrails seen in satellite images over the United States in 2019 and 2020. The model correctly found the levels where most contrails form, near the usual altitude of passenger jets. When it predicted a contrail, it was right about 83 percent of the time.",
+        "One day, airlines could move some flights a little higher or lower to avoid the wettest air. But changing a route can add 0.5 to 2 percent to a flight's time and fuel, so forecasts must be accurate.",
+        "The researchers admit the tool has limits. It learned only from American data, so it must be trained again for other regions. It also predicts whether a contrail will form, not how long it will last. The lead researcher, Dr Daniel Williams, said airlines will not use it yet, but called the study a step towards that goal.",
+        "The study appeared in the journal Atmospheric Chemistry and Physics. Air travel is expected to grow by about 5 percent a year, so the team hopes better forecasts will help planes leave fewer warming clouds behind."
+      ],
+      "v": [
+        "contrail",
+        "exhaust",
+        "humidity",
+        "trap",
+        "predict",
+        "altitude"
+      ],
+      "q": [
+        "What is a contrail, and how does it form?",
+        "Why are some contrails more harmful to the climate than others?",
+        "What two kinds of information does the new model use?",
+        "What data did the team use to train the model?",
+        "Why won't airlines use the model yet?"
+      ],
+      "f": [
+        "Have you ever noticed contrails in the sky? What did you think they were?",
+        "Would you accept a slightly longer flight if it helped the climate? Why or why not?",
+        "Why do you think scientists need a special model instead of a normal weather forecast?",
+        "Air travel is growing quickly. What are some other ways to make flying cleaner?",
+        "How do you think the weather in the Gulf might affect when contrails form?"
+      ]
+    },
+    {
+      "c": 5,
+      "l": 2,
+      "d": "2026-12-23",
+      "a": [
+        "robot",
+        "book"
+      ],
+      "t": "Why Does a Chatbot Forget? Context Windows and Memory Explained",
+      "src": "Based on reporting by IBM, TechTarget and Anthropic.",
+      "p": [
+        "Have you ever had a long chat with an AI assistant and noticed that it forgot something you said at the start? This is not rudeness. It comes from two ideas that people often confuse: the context window and memory.",
+        "A chatbot does not read words the way we do. It breaks text into small pieces called tokens. A token can be a whole word, part of a word or a single character. IBM estimates that one English word equals roughly one and a half tokens, although this varies by model and language.",
+        "The context window is the number of tokens a model can consider at one time. IBM describes it as the model's working memory: anything inside the window is visible, and anything outside it does not exist for the model. Your questions, its replies, uploaded files and hidden instructions all share this space.",
+        "Early models handled only a few thousand tokens, while many today accept hundreds of thousands, and some go beyond a million. Even so, a very long chat can fill the window. When that happens, older parts may be truncated or summarized, so early details quietly disappear.",
+        "Size is not everything. Researchers have found that models pay most attention to the beginning and end of a long text and may overlook facts buried in the middle. TechTarget adds that when information falls outside the window, answers can become incomplete or inaccurate.",
+        "Memory is a separate feature. Some assistants can now retain useful facts between conversations, such as your job or a project you are working on. Anthropic says Claude keeps these as short topic files that users can read, edit or delete, and that memory can be paused or reset.",
+        "This persistent memory is convenient, but think about what you share. Anthropic says sensitive topics such as health are excluded by default. Still, it is wise never to type passwords, ID numbers or private details about other people.",
+        "A few habits help. Start a new chat when you change topics, put key instructions at the beginning, and repeat important details in long conversations. For a big document, ask the AI to work on one section at a time.",
+        "In short, the context window is a chatbot's short-term focus, while memory is its notebook. Knowing the difference explains why AI sometimes forgets and how to keep it on track."
+      ],
+      "v": [
+        "token",
+        "context",
+        "truncate",
+        "retain",
+        "persistent",
+        "summarize"
+      ],
+      "q": [
+        "What is a token, and roughly how many tokens does one English word use?",
+        "How does IBM describe the context window, and what shares the space inside it?",
+        "What can happen to the early parts of a very long conversation?",
+        "Why might a model miss a fact that appears in the middle of a long text?",
+        "How is memory different from the context window, and what can users do with their saved memories?"
+      ],
+      "f": [
+        "Have you ever noticed an AI tool forgetting something you told it? What happened?",
+        "Would you turn on a memory feature in a chatbot? Why or why not?",
+        "What kinds of personal information do you think people should never share with an AI assistant?",
+        "How is a chatbot's context window similar to or different from your own short-term memory?",
+        "Which of the habits in the article could you use when you study or work with AI?"
       ]
     }
   ]
