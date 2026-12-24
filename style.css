@@ -183,3 +183,4 @@ body.is-home .wa svg{width:26px;height:26px}
 @media (prefers-reduced-motion:reduce){.toast{transition:none}}
 
 .lpic{margin:18px 0 22px}.lpic img{display:block;width:100%;height:auto;border-radius:14px}.lpic figcaption{margin-top:8px;font-size:13px;color:#5b6577;text-align:center}
+.pic.pic-full{aspect-ratio:auto;max-width:none}.pic-full img{display:block;width:100%;height:auto;border-radius:4px}

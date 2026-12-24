@@ -4992,7 +4992,8 @@ const EXTRA = {
           1,
           "Jaber Al-Ahmad International Stadium before kick-off"
         ]
-      ]
+      ],
+      "imgFull": "/img/super-cup-trophy-full.jpg"
     }
   ]
 };
