@@ -1634,13 +1634,13 @@ const EXTRA = {
       ]
     ],
     "spectator": [
-      "/ˈspekteɪtər/",
+      "/spekˈteɪtə(r)/",
       "n.",
-      "متفرّج؛ مُشاهد",
-      "a person who watches an event, show or game",
+      "متفرّج",
+      "a person who watches a sports event or show",
       [
-        "Every ",
-        " stood up and clapped when the race ended."
+        "Thousands of ",
+        " filled the stadium."
       ]
     ],
     "wilt": [
@@ -2062,6 +2062,56 @@ const EXTRA = {
         "There is no phone ",
         " inside the old tunnel."
       ]
+    ],
+    "trophy": [
+      "/ˈtrəʊfi/",
+      "n.",
+      "كأس، جائزة",
+      "a cup or other prize given to the winner of a competition",
+      [
+        "The captain lifted the ",
+        " above his head."
+      ]
+    ],
+    "penalty": [
+      "/ˈpenəlti/",
+      "n.",
+      "ركلة جزاء",
+      "a free kick at goal given when a player is fouled inside the box",
+      [
+        "He scored the ",
+        " with a low shot."
+      ]
+    ],
+    "crossbar": [
+      "/ˈkrɒsbɑː(r)/",
+      "n.",
+      "العارضة",
+      "the bar that joins the two posts at the top of a goal",
+      [
+        "The ball hit the ",
+        " and bounced out."
+      ]
+    ],
+    "substitute": [
+      "/ˈsʌbstɪtjuːt/",
+      "n.",
+      "لاعب بديل",
+      "a player who comes onto the field to replace another player",
+      [
+        "The coach sent on a ",
+        " in the second half."
+      ]
+    ],
+    "assist": [
+      "/əˈsɪst/",
+      "n.",
+      "تمريرة حاسمة",
+      "a pass that helps a teammate to score a goal",
+      [
+        "He made an ",
+        " for the first goal."
+      ]
     ]
   },
   "forms": {
@@ -2165,7 +2215,11 @@ const EXTRA = {
     "publishers": "publisher",
     "gifts": "gift",
     "transmitting": "transmit",
-    "features": "feature"
+    "features": "feature",
+    "penalties": "penalty",
+    "trophies": "trophy",
+    "substitutes": "substitute",
+    "assists": "assist"
   },
   "lessons": [
     {
@@ -4886,6 +4940,50 @@ const EXTRA = {
         "What job would you like a car assistant to do for you?",
         "Do you prefer to talk to a real person or to an AI helper? Why?",
         "What other machines at home would you like to talk to?"
+      ]
+    },
+    {
+      "c": 4,
+      "l": 1,
+      "d": "2026-12-24",
+      "a": [
+        "newspaper",
+        "globe"
+      ],
+      "img": "/img/super-cup-2026.jpg",
+      "t": "Al-Nassr Win the Saudi Super Cup Final in Kuwait",
+      "src": "Based on match reporting by Al-Anba newspaper (Kuwait), 24 December 2026: alanba.com.kw/1390681. Photo by Sulaiman.",
+      "p": [
+        "Football fans in Kuwait enjoyed a special night when the final of the Saudi Super Cup was played at Jaber Al-Ahmad International Stadium. Al-Nassr beat Al-Ahli 3-1 and lifted the trophy in front of a full stadium.",
+        "The stands were packed long before kick-off. Thousands of spectators waved yellow and green flags, and the noise grew louder as the players walked out. The match was refereed by João Pinheiro from Portugal.",
+        "Al-Nassr made a fast start. In the ninth minute, João Félix passed the ball to Rakan Al-Ghamdi, who scored the first goal. It was a clever assist, and the Al-Nassr fans jumped to their feet.",
+        "The first half was not easy for Al-Nassr. Angelo Gabriel was injured after 22 minutes and was replaced by a substitute, Abdullah Al-Hamdan. Sadio Mané missed a good chance against the Al-Ahli goalkeeper, Édouard Mendy, and just before half-time Cristiano Ronaldo hit the crossbar.",
+        "Al-Ahli came back in the second half. In the 59th minute, Ivan Toney scored a penalty, and the score was 1-1. For a few minutes, it looked like the game could go either way.",
+        "Then Al-Nassr were given a penalty of their own. Ronaldo stepped up in the 71st minute and scored to make it 2-1. A few minutes later, he left the pitch, reportedly because he was tired.",
+        "Al-Nassr kept pushing, and in the 88th minute Mané scored the third goal to end Al-Ahli's hopes. Mané was named player of the match.",
+        "At the end of the night, Ronaldo lifted the trophy as the fans celebrated. According to the newspaper report, it was the third Super Cup title in Al-Nassr's history, and many visitors said the stadium had looked like a football masterpiece."
+      ],
+      "v": [
+        "trophy",
+        "spectator",
+        "assist",
+        "substitute",
+        "crossbar",
+        "penalty"
+      ],
+      "q": [
+        "Where was the Saudi Super Cup final played?",
+        "Who scored Al-Nassr's first goal, and who made the assist?",
+        "What happened to Angelo Gabriel in the first half?",
+        "How did Al-Ahli score their goal?",
+        "Who was named player of the match?"
+      ],
+      "f": [
+        "Have you ever watched a big match in a stadium? How did it feel?",
+        "Why do you think some finals are played in another country?",
+        "Do you prefer watching football at home or in the stadium? Why?",
+        "What makes a player a good captain?",
+        "Which sport do you enjoy most, and why?"
       ]
     }
   ]
