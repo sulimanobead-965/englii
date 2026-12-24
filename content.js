@@ -4956,6 +4956,7 @@ const EXTRA = {
       "p": [
         "Football fans in Kuwait enjoyed a special night when the final of the Saudi Super Cup was played at Jaber Al-Ahmad International Stadium. Al-Nassr beat Al-Ahli 3-1 and lifted the trophy in front of a full stadium.",
         "The stands were packed long before kick-off. Thousands of spectators waved yellow and green flags, and the noise grew louder as the players walked out. The match was refereed by João Pinheiro from Portugal.",
+        "Many important guests attended the final. They included Kuwait's Crown Prince, Sheikh Sabah Al-Khalid, and Prime Minister Sheikh Ahmad Al-Abdullah, together with Saudi Arabia's Minister of Sport, Prince Abdulaziz bin Turki, and the President of FIFA, Gianni Infantino.",
         "Al-Nassr made a fast start. In the ninth minute, João Félix passed the ball to Rakan Al-Ghamdi, who scored the first goal. It was a clever assist, and the Al-Nassr fans jumped to their feet.",
         "The first half was not easy for Al-Nassr. Angelo Gabriel was injured after 22 minutes and was replaced by a substitute, Abdullah Al-Hamdan. Sadio Mané missed a good chance against the Al-Ahli goalkeeper, Édouard Mendy, and just before half-time Cristiano Ronaldo hit the crossbar.",
         "Al-Ahli came back in the second half. In the 59th minute, Ivan Toney scored a penalty, and the score was 1-1. For a few minutes, it looked like the game could go either way.",
