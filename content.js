@@ -1782,6 +1782,286 @@ const EXTRA = {
         "Can you ",
         " the meeting in three sentences for the team?"
       ]
+    ],
+    "inventory": [
+      "/ˈɪnvənˌtɔːri/",
+      "n.",
+      "المخزون",
+      "all the goods that a shop or company has in stock",
+      [
+        "The shop counts its whole ",
+        " at the end of every year."
+      ]
+    ],
+    "debt": [
+      "/dɛt/",
+      "n.",
+      "دَين",
+      "money that you owe to another person or company",
+      [
+        "He worked two jobs to pay off his ",
+        " quickly."
+      ]
+    ],
+    "invent": [
+      "/ɪnˈvɛnt/",
+      "v.",
+      "يخترع",
+      "to make or think of something new that did not exist before",
+      [
+        "Who was the first person to ",
+        " the telephone?"
+      ]
+    ],
+    "ornament": [
+      "/ˈɔːrnəmənt/",
+      "n.",
+      "زينة؛ حِلية",
+      "a small object used to decorate a room, tree or other place",
+      [
+        "She hung a silver ",
+        " above the window."
+      ]
+    ],
+    "slogan": [
+      "/ˈsloʊɡən/",
+      "n.",
+      "شعار (إعلاني)",
+      "a short, easy-to-remember phrase used in advertising",
+      [
+        "The new juice brand needs a catchy ",
+        " for its ads."
+      ]
+    ],
+    "salary": [
+      "/ˈsæləri/",
+      "n.",
+      "راتب",
+      "a fixed amount of money that a worker is paid every month",
+      [
+        "She saves part of her ",
+        " every month."
+      ]
+    ],
+    "verify": [
+      "/ˈvɛrəfaɪ/",
+      "v.",
+      "يتحقق من",
+      "to check that something is true or correct",
+      [
+        "Please ",
+        " your email address before you log in."
+      ]
+    ],
+    "threshold": [
+      "/ˈθrɛʃhoʊld/",
+      "n.",
+      "عتبة؛ حدّ معيّن",
+      "the level or amount at which something starts to happen or apply",
+      [
+        "Orders above the ",
+        " of KD 10 get free delivery."
+      ]
+    ],
+    "withdrawal": [
+      "/wɪðˈdrɔːəl/",
+      "n.",
+      "سحب (نقود)",
+      "the act of taking money out of a bank account",
+      [
+        "He made a small ",
+        " from the cash machine."
+      ]
+    ],
+    "authentication": [
+      "/ɔːˌθɛntɪˈkeɪʃən/",
+      "n.",
+      "مصادقة؛ التحقق من الهوية",
+      "the process of proving who you are, for example with a password or a code",
+      [
+        "The app uses face ",
+        " to keep your account safe."
+      ]
+    ],
+    "consent": [
+      "/kənˈsɛnt/",
+      "n.",
+      "موافقة",
+      "permission for something to happen",
+      [
+        "The doctor asked for the patient's ",
+        " before the test."
+      ]
+    ],
+    "flood": [
+      "/flʌd/",
+      "n.",
+      "فيضان",
+      "a large amount of water that covers land; also a very large amount of something that comes at once",
+      [
+        "After the heavy rain, there was a ",
+        " in the street."
+      ]
+    ],
+    "gift": [
+      "/ɡɪft/",
+      "n.",
+      "هدية",
+      "something you give to someone, often on a special day",
+      [
+        "She gave her mother a beautiful ",
+        " for her birthday."
+      ]
+    ],
+    "catalogue": [
+      "/ˈkætəlɔːɡ/",
+      "n.",
+      "كتالوج؛ دليل منتجات",
+      "a list or small book that shows things you can buy or choose",
+      [
+        "We looked at the furniture ",
+        " and chose a new table."
+      ]
+    ],
+    "publisher": [
+      "/ˈpʌblɪʃər/",
+      "n.",
+      "ناشر؛ دار نشر",
+      "a person or company that makes books, magazines or newspapers and sells them",
+      [
+        "The ",
+        " will print the new novel next month."
+      ]
+    ],
+    "powder": [
+      "/ˈpaʊdər/",
+      "n.",
+      "مسحوق؛ بودرة",
+      "a dry substance made of very small pieces, like dust or flour",
+      [
+        "She mixed the cocoa ",
+        " with warm milk."
+      ]
+    ],
+    "settle": [
+      "/ˈsɛtl̩/",
+      "v.",
+      "يستقر؛ يترسّب",
+      "to move down and stay at the bottom of a liquid or on a surface",
+      [
+        "Wait a few minutes and let the sand ",
+        " before you drink the water."
+      ]
+    ],
+    "stale": [
+      "/steɪl/",
+      "adj.",
+      "بائت؛ فقد طزاجته",
+      "no longer fresh, so it tastes or smells less good",
+      [
+        "The bread was hard and ",
+        " because it was three days old."
+      ]
+    ],
+    "milestone": [
+      "/ˈmaɪlˌstoʊn/",
+      "n.",
+      "مَعْلَم بارز / إنجاز مهم",
+      "an important event or stage in the progress of something",
+      [
+        "Finishing her first marathon was a big ",
+        " in my sister's life."
+      ]
+    ],
+    "glitch": [
+      "/ɡlɪtʃ/",
+      "n.",
+      "خلل فني بسيط",
+      "a small, sudden problem that stops a machine or system from working properly",
+      [
+        "A ",
+        " in the app stopped customers from paying for a few hours."
+      ]
+    ],
+    "interruption": [
+      "/ˌɪntəˈrʌpʃən/",
+      "n.",
+      "انقطاع / مقاطعة",
+      "a time when something stops for a while before it continues",
+      [
+        "The football match continued after a short ",
+        " because of heavy rain."
+      ]
+    ],
+    "resume": [
+      "/rɪˈzuːm/",
+      "v.",
+      "يستأنف",
+      "to start doing something again after stopping for a time",
+      [
+        "Classes will ",
+        " on Sunday after the holiday."
+      ]
+    ],
+    "transmit": [
+      "/trænsˈmɪt/",
+      "v.",
+      "يبثّ / يُرسِل",
+      "to send a signal, message or information from one place to another",
+      [
+        "The radio station can ",
+        " its programs to cities far away."
+      ]
+    ],
+    "assistant": [
+      "/əˈsɪstənt/",
+      "n.",
+      "مساعد",
+      "a person or program that helps someone do jobs",
+      [
+        "My phone's voice ",
+        " reminds me about my meetings."
+      ]
+    ],
+    "update": [
+      "/ˈʌpdeɪt/",
+      "n.",
+      "تحديث",
+      "a new version of software that adds or fixes things",
+      [
+        "Please install the ",
+        " so the app works better."
+      ]
+    ],
+    "feature": [
+      "/ˈfiːtʃər/",
+      "n.",
+      "ميزة؛ خاصية",
+      "a useful part or thing that something can do",
+      [
+        "The best ",
+        " of this camera is its night mode."
+      ]
+    ],
+    "battery": [
+      "/ˈbætəri/",
+      "n.",
+      "بطارية",
+      "a thing that stores power for a phone, car or toy",
+      [
+        "My phone ",
+        " is almost empty, so I need to charge it."
+      ]
+    ],
+    "signal": [
+      "/ˈsɪɡnəl/",
+      "n.",
+      "إشارة (اتصال)",
+      "the radio waves that let a phone connect to the network",
+      [
+        "There is no phone ",
+        " inside the old tunnel."
+      ]
     ]
   },
   "forms": {
@@ -1878,7 +2158,14 @@ const EXTRA = {
     "contrails": "contrail",
     "predicted": "predict",
     "truncated": "truncate",
-    "summarized": "summarize"
+    "summarized": "summarize",
+    "invented": "invent",
+    "ornaments": "ornament",
+    "thresholds": "threshold",
+    "publishers": "publisher",
+    "gifts": "gift",
+    "transmitting": "transmit",
+    "features": "feature"
   },
   "lessons": [
     {
@@ -4304,6 +4591,301 @@ const EXTRA = {
         "What kinds of personal information do you think people should never share with an AI assistant?",
         "How is a chatbot's context window similar to or different from your own short-term memory?",
         "Which of the habits in the article could you use when you study or work with AI?"
+      ]
+    },
+    {
+      "c": 0,
+      "l": 1,
+      "d": "2026-12-24",
+      "a": [
+        "box"
+      ],
+      "t": "Hallmark: Two Shoeboxes, a Fire and the First Gift Wrap",
+      "src": "Based on Hallmark's official company history and reporting by KCUR (Kansas City Public Radio), Mental Floss, History Nebraska, WARC and The Henry Ford museum.",
+      "p": [
+        "In 1910, an 18-year-old named Joyce Clyde Hall stepped off a train in Kansas City, in the American state of Missouri. He carried two shoeboxes full of picture postcards. He was so short of money that he could not pay for a horse-drawn cab to the YMCA, where he planned to stay.",
+        "Hall came from the small town of Norfolk, Nebraska, where he and his brothers had started a postcard company. In Kansas City, he sold postcards wholesale to shops, and his older brother Rollie soon joined him. They called their young company Hall Brothers.",
+        "Then disaster struck. On January 11, 1915, a fire destroyed their office and their whole inventory. The brothers saved only their safe, and they were left with a debt of $17,000. Instead of giving up, they took out a loan and bought an engraving company so that they could make their own designs.",
+        "The brothers also began selling greeting cards that came with envelopes, such as Christmas cards and valentines. Soon they were printing their own cards, and this change gave the company a new direction for the future.",
+        "One of their most famous ideas came by accident. During the busy Christmas season of 1917, their shop ran out of red, green and white tissue paper for wrapping presents. Back then, many people wrapped gifts in plain brown paper, newspaper or cloth. Rollie found some colorful French paper that was meant to line envelopes, put it next to the cash register, and it sold quickly.",
+        "The brothers saw an opportunity. About two years later, they began designing and printing their own patterned gift wrap. Today, Hallmark says that this is how modern wrapping paper was invented.",
+        "In 1928, the Hallmark name began to appear on the back of every card, and the company became the first card maker to advertise across the whole country. In 1944, it introduced its famous slogan about caring enough to send the very best. In 1951, it sponsored a Christmas Eve TV show that started the long-running Hallmark Hall of Fame series, and in 1954 the company changed its name to Hallmark.",
+        "The holidays kept inspiring new products. In 1973, Hallmark sold its first Keepsake Ornaments: six glass balls and 12 small figures made of yarn. More than a century after it began, the company is still based in Kansas City, and its story still starts with a young man and two shoeboxes."
+      ],
+      "v": [
+        "inventory",
+        "debt",
+        "invent",
+        "ornament",
+        "slogan"
+      ],
+      "q": [
+        "How old was Joyce Clyde Hall when he arrived in Kansas City, and what did he bring with him?",
+        "What happened to the brothers' business on January 11, 1915?",
+        "What new kind of product did the brothers start selling besides postcards?",
+        "How did a shortage of tissue paper in 1917 lead to modern gift wrap?",
+        "What were Hallmark's first Keepsake Ornaments in 1973 made of?"
+      ],
+      "f": [
+        "Would you keep going after losing everything in a fire, like the Hall brothers did? Why or why not?",
+        "Do you prefer to send paper cards or digital messages for special occasions? Why?",
+        "How do people in your family usually wrap gifts?",
+        "Can you think of another great idea that came by accident?",
+        "What makes a company slogan easy to remember? Share one you like."
+      ]
+    },
+    {
+      "c": 1,
+      "l": 2,
+      "d": "2026-12-24",
+      "a": [
+        "bank",
+        "coins"
+      ],
+      "t": "Your Salary, Your Card: Kuwait's New Rules for Workers' Bank Accounts",
+      "src": "Based on reporting by the Arab Times, Times Kuwait, Gulf News, People Matters and Wefaq Law.",
+      "p": [
+        "Every month, a large number of workers in Kuwait's private sector receive their salary in a bank account. On 21 December 2026, local newspapers reported new instructions from the Central Bank of Kuwait. Their aim is to make sure that the money in each salary account is controlled by the worker and by nobody else.",
+        "The main rule is simple. An employer may not hold a worker's bank card, know the worker's banking passwords, or control the worker's salary. Banks, too, may not give cards, PINs or one-time passwords to employers or to any other third party.",
+        "The rules also change how accounts are opened. In the past, a company representative, often called a mandoub, could handle the paperwork for many workers at once. This is no longer allowed. Banks must verify each worker's identity directly, and the phone number registered on the account must belong to the worker.",
+        "New cards will be handed over in an inactive state, and only the account holder can switch them on. If a bank checks identities at a workplace, at least two bank employees must deal with the worker in person. Workers will also be able to block a card by themselves, without asking their employer.",
+        "A second set of measures starts on 31 December 2026, and it uses two thresholds. It covers employees who earn KD 300 a month or less, and it applies to any withdrawal, transfer or payment of KD 25 or more. Such transactions will need two-factor authentication: the worker must confirm them with a second step, such as a code sent to their own phone. Salary deposits do not need this extra check.",
+        "Banks will also watch for warning signs. One sign is when 80% or more of a salary leaves the account within 72 hours in at least two of the last three pay cycles. Another is when 50% or more is sent to the employer or a related party within 72 hours. If such signs appear, the bank must review the worker's transactions from the previous six months.",
+        "These steps are part of the Kuwait Wage Protection and Payment System, or KWPS, which the central bank launched on 28 September 2026 and which some reports say will be fully in use during 2027. It is a central electronic platform that carries private-sector salaries through local banks. It follows ISO 20022, a global standard for payment messages, and it is the third system in the second phase of Kuwait's national payments project.",
+        "For banks, the new rules mean more checks and more paperwork, including monthly reports to the central bank. For workers such as drivers, technicians, barbers and restaurant staff, the message is much clearer: the salary is yours, the card is yours, and your consent is needed before your money moves."
+      ],
+      "v": [
+        "salary",
+        "verify",
+        "threshold",
+        "withdrawal",
+        "authentication",
+        "consent"
+      ],
+      "q": [
+        "What is the main aim of the new instructions from the Central Bank of Kuwait?",
+        "Why is a company representative (mandoub) no longer allowed to open accounts for workers?",
+        "What happens to a new bank card before the worker can use it?",
+        "Which workers and which transactions are covered by the two-factor authentication rule that starts on 31 December 2026?",
+        "Name one warning sign that banks will watch for in salary accounts."
+      ],
+      "f": [
+        "How do you usually receive your salary or pocket money, and who controls it?",
+        "Do you use two-factor authentication for your bank or email? Do you find it helpful or annoying?",
+        "Why do you think it is important that the phone number on a bank account belongs to the account holder?",
+        "Would you ever share your bank card or PIN with another person? Why or why not?",
+        "What other simple steps can people take to keep their money and bank accounts safe?"
+      ],
+      "tb": [
+        {
+          "t": "Key numbers in Kuwait's new salary account rules",
+          "h": [
+            "Rule",
+            "Number"
+          ],
+          "r": [
+            [
+              "Monthly salary covered by the two-factor rule",
+              "KD 300 or less"
+            ],
+            [
+              "Transactions that need two-factor authentication",
+              "KD 25 or more"
+            ],
+            [
+              "Start date of the two-factor rule",
+              "31 December 2026"
+            ],
+            [
+              "Warning sign: share of salary leaving the account",
+              "80% or more within 72 hours"
+            ],
+            [
+              "Warning sign: share sent to the employer",
+              "50% or more within 72 hours"
+            ],
+            [
+              "Period a bank reviews when it sees warning signs",
+              "Previous 6 months"
+            ],
+            [
+              "KWPS launch date",
+              "28 September 2026"
+            ]
+          ],
+          "n": "Figures as reported by Times Kuwait, Wefaq Law and Gulf News."
+        }
+      ]
+    },
+    {
+      "c": 2,
+      "l": 0,
+      "d": "2026-12-24",
+      "a": [
+        "book",
+        "globe"
+      ],
+      "t": "Iceland's Christmas Book Flood",
+      "src": "Based on reporting by NPR, Visit Iceland and Penguin Books.",
+      "p": [
+        "Today is 24 December. In Iceland, families have their big Christmas celebration on this evening. Many families there have a special and quiet custom. They give each other books.",
+        "People in Iceland call this custom Jólabókaflóð. In English, the name means \"the Christmas book flood\". A flood is a lot of water. Here, it means a lot of new books at the same time.",
+        "The flood starts in the autumn. Publishers bring out many new books before the holidays. In the past, most books in Iceland were sold in these few months.",
+        "Every year, a free catalogue of new books goes to homes across the country. It is called Bókatíðindi. Families look through it and choose gifts for each other. Many of the books are hardbacks.",
+        "On the evening of 24 December, families eat a big dinner together. After dinner, they open their presents. Very often, at least one present is a book.",
+        "Then the best part begins. People sit down with their new books and read late into the night. Some read by the light of a candle. Many keep a box of chocolates next to them. A popular drink is malt and appelsín, a mix of a malt drink and orange soda.",
+        "Icelanders love books all year. In 2023, three out of four people aged 16 and over said they had read or listened to a book in the past twelve months.",
+        "Today, people in other countries enjoy this idea too. A good book, a warm room and some chocolate can make a very happy winter evening."
+      ],
+      "v": [
+        "flood",
+        "gift",
+        "catalogue",
+        "publisher",
+        "candle"
+      ],
+      "q": [
+        "What does the name Jólabókaflóð mean in English?",
+        "When do publishers in Iceland bring out many new books?",
+        "What is Bókatíðindi, and how do families use it?",
+        "What do families do after dinner on 24 December?",
+        "What do people eat and drink while they read?"
+      ],
+      "f": [
+        "Do you like to get books as gifts? Why or why not?",
+        "What was the last book you read?",
+        "Where and when do you like to read best?",
+        "What special things does your family do on holidays?",
+        "Would you like to try a book evening with your family? What would you read?"
+      ]
+    },
+    {
+      "c": 3,
+      "l": 1,
+      "d": "2026-12-24",
+      "a": [
+        "cup",
+        "beans"
+      ],
+      "t": "Turkish Coffee: Fine Powder, Slow Heat and Thick Foam",
+      "src": "Based on information from UNESCO, Food Network and Homes & Gardens.",
+      "p": [
+        "Turkish coffee is not made with a machine or a paper filter. Instead, it is cooked slowly in a small pot, and the result is a thick, strong drink with a soft layer of foam on top.",
+        "The secret begins with the beans. They are roasted and ground into a very fine powder, almost like flour. Experts warn that pre-ground coffee can go stale, so fresh grinding is best.",
+        "The coffee is made in a special pot called a cezve, sometimes also called an ibrik. It is usually made of copper and has a long handle. A small, narrow saucepan can also work.",
+        "First, you pour cold water into the cezve and add the coffee. Sugar, if you want it, goes in at the start, not later. Some people also add a little cardamom for flavor.",
+        "Sweetness is a personal choice, and there are special words for it. Az şekerli means a little sugar, orta şekerli means medium, and şekerli means sweet. Others prefer it with no sugar at all, so it is a good idea to ask guests how they like it before you start.",
+        "Next, the pot is heated slowly on medium heat. After a few minutes, the coffee rises and a thick foam appears. The cook must watch carefully and take the pot off the heat before it boils over.",
+        "The coffee is poured into small cups and left for a short time, so the grounds can settle at the bottom. It is served with a glass of water and often a sweet, such as Turkish delight. People do not drink the grounds.",
+        "In 2013, UNESCO added Turkish coffee culture and tradition to its list of the world's intangible cultural heritage. It calls the drink a symbol of hospitality and friendship. Families share it at engagements and holidays, and children learn the skill by watching at home."
+      ],
+      "v": [
+        "powder",
+        "foam",
+        "settle",
+        "hospitality",
+        "heritage",
+        "stale"
+      ],
+      "q": [
+        "How is Turkish coffee different from coffee made with a machine or a paper filter?",
+        "How fine should the coffee beans be ground for Turkish coffee?",
+        "What is a cezve, and what can you use if you do not have one?",
+        "When should sugar be added, and what does orta şekerli mean?",
+        "What did UNESCO decide in 2013, and what does the drink symbolize?"
+      ],
+      "f": [
+        "Have you ever tried Turkish coffee? If so, how did you like it?",
+        "Do you prefer your coffee without sugar, a little sweet or very sweet? Why?",
+        "Which drink do people in your family usually offer to guests?",
+        "Would you like to learn to make Turkish coffee at home? Why or why not?",
+        "What skill did you learn in your family just by watching older relatives?"
+      ]
+    },
+    {
+      "c": 4,
+      "l": 2,
+      "d": "2026-12-24",
+      "a": [
+        "satellite",
+        "globe"
+      ],
+      "t": "Voyager 1 Sends Science Data Home Again",
+      "src": "Based on reporting by NASA, Quartz and Popular Science.",
+      "p": [
+        "NASA's Voyager 1, the most distant spacecraft ever built, is sending science data to Earth again. On December 22, NASA announced that the first new science data had arrived on December 19, ending a silence of more than a month.",
+        "The trouble began on November 14, when the probe suddenly stopped sending both science and engineering data. It kept transmitting a simple carrier signal, which told engineers that the spacecraft was still alive, but that signal carried no useful information.",
+        "Just four days later, on November 18, Voyager 1 reached an amazing milestone: it became the first spacecraft to be one light-day away from Earth. It is now about 25.9 billion kilometers from home, so a command takes a full day to reach it, and the reply needs another full day to come back.",
+        "Engineers traced the glitch to the flight data subsystem, one of the probe's three onboard computers. This computer packages information before it is sent to Earth. A list of settings inside it, called state vectors, had become incorrect, although the team still does not know exactly why.",
+        "Surprisingly, part of the solution came from the past. A very similar interruption happened in 1981, and records written by the mission team at that time helped today's engineers find the right fix. The mission manager said the old notes from 1981 were extremely useful.",
+        "The recovery happened in careful steps. On December 8, after the computer was reset and its settings were corrected, the probe began sending engineering data about its health again. The team waited until it was confident the spacecraft was safe, and on December 17 it ordered Voyager 1 to resume sending data from its science instruments.",
+        "Along with the science data, the probe sent full copies of the memory of two of its computers. Engineers are studying these readouts to discover what caused the problem in the first place. A copy of the third computer's memory is expected to follow soon.",
+        "Some work is not finished yet. The clocks of two computers are probably out of step, so the team has sent a timing test to find out whether one clock must be reset. Engineers also plan to correct the timing of the stored commands that control where the spacecraft points. Both fixes are planned for the first weeks of 2027, and fine-tuning the antenna could take several months. Even so, the spacecraft can already point well enough to stay in contact with Earth.",
+        "Voyager 1 was launched in 1977 and entered interstellar space in 2012. This was not its first problem: it also stopped sending data in 1981 and in 2023. NASA hopes to keep communicating with the old explorer into the 2030s, although its power supply is slowly running out."
+      ],
+      "v": [
+        "milestone",
+        "glitch",
+        "interruption",
+        "resume",
+        "transmit",
+        "instrument"
+      ],
+      "q": [
+        "When did Voyager 1 stop sending science and engineering data, and when did new science data reach Earth?",
+        "What milestone did Voyager 1 reach on November 18?",
+        "Which part of the spacecraft caused the problem, and what had gone wrong inside it?",
+        "How did records from 1981 help the engineers?",
+        "What work is still planned for the first weeks of 2027?"
+      ],
+      "f": [
+        "Why do you think scientists still care so much about a spacecraft launched in 1977?",
+        "Have you ever fixed a problem by looking at old notes or instructions? What happened?",
+        "How would you feel if you had to wait two days for every answer to a message?",
+        "Would you like to work as an engineer on a space mission? Why or why not?",
+        "What machine or object in your life has lasted much longer than you expected?"
+      ]
+    },
+    {
+      "c": 5,
+      "l": 0,
+      "d": "2026-12-24",
+      "a": [
+        "car",
+        "robot"
+      ],
+      "t": "Now You Can Talk to Your Car",
+      "src": "Based on reporting by Electrek, InsideEVs and TechCrunch.",
+      "p": [
+        "Many people talk to their phones. Now some people can also talk to their cars. On December 22, 2026, news sites reported that the American car company General Motors, or GM, had started to send a new AI helper to some of its cars.",
+        "The helper is called the OnStar AI Assistant. The first car to get it is the 2027 Cadillac Lyriq. The Lyriq is an electric car.",
+        "The car does not need to go to a shop. The new software comes over the internet, like an update on your phone. This is called an over-the-air update.",
+        "How do drivers use it? They say \"Hey OnStar\", press a button on the steering wheel or touch a small picture on the screen. Then they can speak in normal, everyday words.",
+        "The assistant can do many small jobs. It can answer questions about the car. It can explain a warning light. It can check the tire pressure. It can also tell you how far the car can go on its battery and help you plan where to charge it.",
+        "The helper knows a lot about GM cars, so it can explain the car's features to the driver. GM built it with Google, and it uses Google's Gemini AI. It can also do some jobs when there is no phone signal.",
+        "Drivers do not pay extra for the assistant. It comes with OnStar Basics, a plan that is part of new GM cars. Drivers can still ask to talk to a real person.",
+        "Next year, GM plans to add the assistant to two big pickup trucks, the Chevrolet Silverado and the GMC Sierra. Soon, talking to your car may feel very normal."
+      ],
+      "v": [
+        "assistant",
+        "update",
+        "feature",
+        "battery",
+        "signal"
+      ],
+      "q": [
+        "Which company started to send the new AI helper to its cars?",
+        "What is the name of the first car that gets the assistant?",
+        "How does the new software get to the car?",
+        "Name three jobs the assistant can do.",
+        "Do drivers need to pay extra for the assistant?"
+      ],
+      "f": [
+        "Do you talk to an AI helper on your phone? What do you ask it?",
+        "Would you like to talk to your car? Why or why not?",
+        "What job would you like a car assistant to do for you?",
+        "Do you prefer to talk to a real person or to an AI helper? Why?",
+        "What other machines at home would you like to talk to?"
       ]
     }
   ]
