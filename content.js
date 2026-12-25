@@ -2112,6 +2112,296 @@ const EXTRA = {
         "He made an ",
         " for the first goal."
       ]
+    ],
+    "apprenticeship": [
+      "/əˈprentɪʃɪp/",
+      "n.",
+      "تدريب مهني",
+      "a period of time when a young person learns a skill by working for an expert",
+      [
+        "After a three-year ",
+        " with a baker, Sami opened his own bakery."
+      ]
+    ],
+    "seamstress": [
+      "/ˈsemstrəs/",
+      "n.",
+      "خيّاطة",
+      "a woman whose job is sewing clothes or other things made of cloth",
+      [
+        "The ",
+        " made my sister a beautiful dress for the wedding."
+      ]
+    ],
+    "nephew": [
+      "/ˈnefjuː/",
+      "n.",
+      "ابن الأخ أو ابن الأخت",
+      "the son of your brother or sister",
+      [
+        "My uncle took his young ",
+        " to the zoo for his birthday."
+      ]
+    ],
+    "plush": [
+      "/plʌʃ/",
+      "n.",
+      "قماش القطيفة (البلَش)",
+      "a soft cloth with a thick, deep surface, often used for toys",
+      [
+        "The little rabbit was made of pink ",
+        " and felt very soft."
+      ]
+    ],
+    "trademark": [
+      "/ˈtreɪdmɑːk/",
+      "n.",
+      "علامة تجارية",
+      "a name, symbol or design that a company uses to show its products and that others may not copy",
+      [
+        "The apple shape is a famous ",
+        " that people recognize everywhere."
+      ]
+    ],
+    "retail": [
+      "/ˈriːteɪl/",
+      "n.",
+      "البيع بالتجزئة",
+      "the selling of goods to ordinary people for their own use",
+      [
+        "She works in ",
+        " and sells shoes in a big mall."
+      ]
+    ],
+    "shopper": [
+      "/ˈʃɒpə(r)/",
+      "n.",
+      "متسوّق",
+      "a person who is buying things in shops or online",
+      [
+        "Every ",
+        " at the mall got a small gift at the door."
+      ]
+    ],
+    "category": [
+      "/ˈkætəɡəri/",
+      "n.",
+      "فئة؛ صنف",
+      "a group of things that are the same type",
+      [
+        "Toys are the most popular ",
+        " in this shop."
+      ]
+    ],
+    "electronics": [
+      "/ɪˌlekˈtrɒnɪks/",
+      "n.",
+      "الأجهزة الإلكترونية",
+      "devices such as phones, computers and televisions",
+      [
+        "My brother bought a new laptop in the ",
+        " section."
+      ]
+    ],
+    "preliminary": [
+      "/prɪˈlɪmɪnəri/",
+      "adj.",
+      "أوّلي؛ مبدئي",
+      "early and not yet final; it may change later",
+      [
+        "These are only ",
+        " results, so wait for the final report."
+      ]
+    ],
+    "overhear": [
+      "/ˌəʊvəˈhɪə/",
+      "v.",
+      "يسمع (شيئاً) مصادفةً",
+      "to hear what other people are saying without them knowing or without trying to",
+      [
+        "In a small café, it is easy to ",
+        " other people's conversations."
+      ]
+    ],
+    "queue": [
+      "/kjuː/",
+      "n.",
+      "طابور",
+      "a line of people waiting for something",
+      [
+        "There was a long ",
+        " outside the new bakery this morning."
+      ]
+    ],
+    "sponge": [
+      "/spʌndʒ/",
+      "n.",
+      "كعكة إسفنجية (وتعني أيضاً الإسفنج)",
+      "a soft, light cake made with eggs, sugar and flour; also a soft material that holds water",
+      [
+        "My grandmother baked a lemon ",
+        " for my birthday."
+      ]
+    ],
+    "prosperity": [
+      "/prɒˈsperəti/",
+      "n.",
+      "الرخاء؛ الازدهار",
+      "a state of having enough money and living a successful, comfortable life",
+      [
+        "The new port brought jobs and ",
+        " to the small town."
+      ]
+    ],
+    "romantic": [
+      "/rəʊˈmæntɪk/",
+      "adj.",
+      "رومانسي",
+      "connected with love, or making people think of love",
+      [
+        "They had a ",
+        " dinner by the sea."
+      ]
+    ],
+    "debut": [
+      "/ˈdeɪbjuː/",
+      "n.",
+      "الظهور الأول",
+      "the first time a person or company appears or performs in public or in a new place",
+      [
+        "The young singer made her ",
+        " on a small stage in her home town."
+      ]
+    ],
+    "outlet": [
+      "/ˈaʊtlet/",
+      "n.",
+      "فرع (منفذ بيع)",
+      "a shop or place where a company sells its products",
+      [
+        "The coffee chain opened a new ",
+        " inside the shopping mall."
+      ]
+    ],
+    "flagship": [
+      "/ˈflæɡʃɪp/",
+      "n.",
+      "المتجر الرئيسي",
+      "the biggest or most important shop of a company, used to show off its brand",
+      [
+        "The fashion brand opened a huge ",
+        " on the city's main street."
+      ]
+    ],
+    "franchise": [
+      "/ˈfræntʃaɪz/",
+      "n.",
+      "امتياز تجاري",
+      "an arrangement that lets someone run a business using a company's name and products in return for a fee",
+      [
+        "He paid a large fee to open a burger ",
+        " in his neighbourhood."
+      ]
+    ],
+    "expansion": [
+      "/ɪkˈspænʃn/",
+      "n.",
+      "توسّع",
+      "the process of becoming bigger or reaching more places",
+      [
+        "The company's quick ",
+        " into new cities surprised its rivals."
+      ]
+    ],
+    "genome": [
+      "/ˈdʒiːnəʊm/",
+      "n.",
+      "الجينوم (المادة الوراثية الكاملة)",
+      "the complete set of genetic instructions in a living thing",
+      [
+        "Scientists read the ",
+        " of the rice plant to help farmers grow better crops."
+      ]
+    ],
+    "cell": [
+      "/sel/",
+      "n.",
+      "خلية",
+      "the smallest living part of a plant or animal",
+      [
+        "You need a microscope to see a single ",
+        " from your skin."
+      ]
+    ],
+    "parasite": [
+      "/ˈpærəsaɪt/",
+      "n.",
+      "طفيلي (كائن يعيش على كائن آخر)",
+      "a plant or animal that lives on or in another living thing and takes what it needs from it",
+      [
+        "The vet found a tiny ",
+        " living in the dog's fur."
+      ]
+    ],
+    "sequence": [
+      "/ˈsiːkwəns/",
+      "v.",
+      "يحدّد التسلسل (الجيني)",
+      "to find the exact order of the parts in DNA",
+      [
+        "The laboratory can now ",
+        " a small virus in just one day."
+      ]
+    ],
+    "sensitive": [
+      "/ˈsensətɪv/",
+      "adj.",
+      "حسّاس",
+      "private or secret, and likely to cause problems if other people see it",
+      [
+        "Never send ",
+        " documents by email without a password."
+      ]
+    ],
+    "confidential": [
+      "/ˌkɒnfɪˈdenʃl/",
+      "adj.",
+      "سرّي",
+      "meant to be kept secret and not shared with others",
+      [
+        "The doctor keeps every patient's file ",
+        "."
+      ]
+    ],
+    "reviewer": [
+      "/rɪˈvjuːə(r)/",
+      "n.",
+      "مُراجِع",
+      "a person whose job is to check or examine something carefully",
+      [
+        "A ",
+        " read the article before it was published."
+      ]
+    ],
+    "permanent": [
+      "/ˈpɜːmənənt/",
+      "adj.",
+      "دائم",
+      "lasting for a very long time or forever",
+      [
+        "After two years of short contracts, she finally got a ",
+        " job."
+      ]
+    ],
+    "habit": [
+      "/ˈhæbɪt/",
+      "n.",
+      "عادة",
+      "something you do often and regularly, often without thinking",
+      [
+        "Reading for ten minutes before bed is a good ",
+        "."
+      ]
     ]
   },
   "forms": {
@@ -2219,7 +2509,16 @@ const EXTRA = {
     "penalties": "penalty",
     "trophies": "trophy",
     "substitutes": "substitute",
-    "assists": "assist"
+    "assists": "assist",
+    "seamstresses": "seamstress",
+    "nephews": "nephew",
+    "shoppers": "shopper",
+    "categories": "category",
+    "overheard": "overhear",
+    "outlets": "outlet",
+    "sequenced": "sequence",
+    "assembled": "assemble",
+    "reviewers": "reviewer"
   },
   "lessons": [
     {
@@ -4994,6 +5293,289 @@ const EXTRA = {
         ]
       ],
       "imgFull": "/img/super-cup-trophy-full.jpg"
+    },
+    {
+      "c": 0,
+      "l": 2,
+      "d": "2026-12-25",
+      "a": [
+        "box",
+        "house"
+      ],
+      "t": "Steiff: How a Felt Elephant Led to the Teddy Bear",
+      "src": "Based on reporting by Steiff and the German Patent and Trade Mark Office.",
+      "p": [
+        "On Christmas morning, millions of children around the world open a present and find a soft teddy bear inside. Few of them know that one of the first teddy bears came from a small town in Germany, from a company started by a woman who could not walk.",
+        "Margarete Steiff was born in 1847 in Giengen, in the south of Germany. When she was about a year and a half old, she caught polio, an illness that left her legs paralysed and made it painful for her to move her right hand. She used a wheelchair for the rest of her life. The town's high school only accepted boys, so she went to a sewing school instead and finished a tailoring apprenticeship at the age of 17.",
+        "Her father set up a small sewing room for her in the family home, and with her own earnings she bought a sewing machine. In 1877 she opened a business making clothes from felt, a thick and warm material. It grew quickly, and soon she was able to employ several seamstresses.",
+        "At the end of 1879, she found a pattern for a little felt elephant in a fashion magazine. She sewed it as a pincushion, a soft holder for pins and needles, but children loved to play with it. The company treats 1880 as its official founding year, and the small elephant became its first bestseller.",
+        "Little by little, toys took over the business. In 1893 the toy firm was officially registered, and its products appeared for the first time at the toy fair in Leipzig, a large trade show where shop owners came to buy. At that time, Steiff had just four seamstresses and ten people who worked from home.",
+        "In 1897 Margarete's nephew Richard joined the company. He loved drawing animals, and in 1902 he designed Bear 55 PB, a bear made of soft plush with arms and legs that could move. When it was shown at the Leipzig fair in 1903, an American dealer ordered 3,000 of them. This kind of toy soon became known around the world as the teddy bear.",
+        "Success brought copies, so the company needed a clear sign of quality. In 1904 another nephew, Franz Steiff, came up with the \"Button in Ear\": a small button fixed to the ear of each toy. It was registered as a trademark the following year, and it is still the brand's famous mark today.",
+        "Growth was remarkably fast. In 1907 Steiff produced about 1.7 million toys, including nearly 974,000 teddy bears, with around 400 employees and 1,800 home workers. Margarete Steiff died in 1909 at the age of 61, and her nephews carried on the family business.",
+        "Today a museum in Giengen tells the company's story, and old Steiff bears are treasured by collectors. Margarete's life shows that a strong will and a simple idea, sewn with care, can grow into a gift that families share for generations."
+      ],
+      "v": [
+        "apprenticeship",
+        "seamstress",
+        "nephew",
+        "plush",
+        "trademark"
+      ],
+      "q": [
+        "What illness did Margarete Steiff have as a baby, and how did it affect her life?",
+        "What kind of business did she open in 1877, and what material did she use?",
+        "Where did the idea for the felt elephant come from, and what was it first used for?",
+        "What was special about Bear 55 PB, and what happened when it was shown at the Leipzig fair?",
+        "Why did the company create the \"Button in Ear\", and who designed it?"
+      ],
+      "f": [
+        "Margarete Steiff turned a small sewing room into a large company. What qualities do you think helped her succeed?",
+        "Many famous products, like the felt elephant, started by accident. Can you think of another product that began this way?",
+        "Why do you think family members such as nephews often play a big role in family companies? What are the good and bad sides of this?",
+        "Do you have a toy or gift from your childhood that you still keep? Why is it special to you?",
+        "How important is a trademark or logo when you decide to buy something? Would you pay more for a famous brand?"
+      ]
+    },
+    {
+      "c": 1,
+      "l": 0,
+      "d": "2026-12-25",
+      "a": [
+        "coins",
+        "chart"
+      ],
+      "t": "Holiday Shoppers in the US Spend More, Especially Online",
+      "src": "Based on reporting by Mastercard and Reuters (Visa Retail Spend Monitor).",
+      "p": [
+        "Every year, many people buy gifts and food in November and December. This is the holiday shopping season. Two big card companies, Mastercard and Visa, study how much people spend. On 22 December 2026, both companies shared new numbers about shoppers in the United States.",
+        "Mastercard looked at retail sales from 1 November to 20 December. Retail means selling things to normal people in shops and on websites. Its data does not include cars or petrol. Sales were 5.7% higher than at the same time last year. Mastercard said this was the best result since 2022. The numbers are preliminary, so they may change a little later.",
+        "Visa also shared a report. It studies all kinds of payments, not only Visa cards. Visa looked at seven weeks from 1 November. It found that US holiday spending grew by 5%. Last year, the growth was only 2.5%.",
+        "Online shopping grew the fastest. Mastercard said online sales rose 13.7%. Visa said they rose 9.8%. Many people like to shop on their phones because it is quick and easy.",
+        "Sales in real shops and malls grew more slowly, by about 3%. But Visa said shops still had more than 70% of all holiday spending. Many people still enjoy visiting a shop and looking at things before they buy.",
+        "Some categories did very well. In the Mastercard data, electronics and software grew 18.4%. Restaurants grew 6% and clothes grew 3%. Visa said people also spent more on furniture and on things for the home and garden.",
+        "There is one important point. Prices are going up, too. The Visa report notes that inflation is about 3.7%. Mastercard's numbers are not adjusted for inflation. So part of the growth comes from higher prices, not only from people buying more things.",
+        "Other countries also saw growth in the Visa report. Spending rose 4.1% in the UK and 3.5% in Canada. For banks and card companies, the holiday season is one of the busiest times of the year."
+      ],
+      "v": [
+        "retail",
+        "shopper",
+        "category",
+        "electronics",
+        "preliminary",
+        "inflation"
+      ],
+      "tb": [
+        {
+          "t": "US Holiday Sales Growth, 2026 vs 2025",
+          "h": [
+            "Measure",
+            "Mastercard",
+            "Visa"
+          ],
+          "r": [
+            [
+              "Total",
+              "5.7%",
+              "5%"
+            ],
+            [
+              "Online",
+              "13.7%",
+              "9.8%"
+            ],
+            [
+              "In shops",
+              "2.9%",
+              "3.2%"
+            ]
+          ],
+          "n": "Mastercard: 1 Nov–20 Dec, preliminary, excludes cars and petrol. Visa: seven weeks from 1 Nov. Not adjusted for inflation."
+        }
+      ],
+      "q": [
+        "Which two companies shared holiday spending numbers on 22 December 2026?",
+        "How much did US retail sales grow in the Mastercard data?",
+        "Which type of shopping grew the fastest?",
+        "Which category grew the most in the Mastercard data?",
+        "Why is part of the growth not from people buying more things?"
+      ],
+      "f": [
+        "Do you prefer to shop online or in a real shop? Why?",
+        "What do people in your country buy most during holidays like Eid?",
+        "Do you usually pay with a card, a phone or cash?",
+        "Have you noticed prices going up where you live? What things cost more?",
+        "Do you make a plan or a budget before a big shopping season?"
+      ]
+    },
+    {
+      "c": 2,
+      "l": 1,
+      "d": "2026-12-25",
+      "a": [
+        "box",
+        "globe"
+      ],
+      "t": "Fried Chicken and Strawberry Cake: Christmas in Japan",
+      "src": "Based on reporting by Smithsonian Magazine and Fortune, with details from the Japan National Tourism Organization.",
+      "p": [
+        "Today is 25 December. In many countries, families are sitting down to a big meal at home. In Japan, millions of people are also enjoying a special meal, but it looks very different: a bucket of fried chicken and a round white cake with red strawberries on top.",
+        "Christmas is not a traditional festival in Japan, and for most people 25 December is a normal working day. Still, the season is full of bright street lights, music in the shops and special food. For many Japanese people, it is a fun, modern celebration rather than a family one.",
+        "The chicken custom began in 1974. According to a popular story, a KFC worker in Tokyo overheard a foreign customer say that he could not find turkey in Japan, so fried chicken would have to do. The company soon started advertising with a simple message: \"Kentucky for Christmas!\" Its first Christmas meal was chicken with a bottle of wine.",
+        "The idea worked better than anyone expected. Today many families order their Christmas chicken weeks or even months in advance, because without a booking they may have to wait in a long queue, sometimes for up to two hours. In 2018, KFC Japan sold about 68 million US dollars of food in just five days before Christmas, around a tenth of its sales for the whole year.",
+        "The second star of the table is the Christmas cake. It is a light sponge cake covered in whipped cream, with fresh strawberries between the layers and on top. The sweets company Fujiya helped to make it popular, and in 1922 it used a cheerful message: \"Let's eat cake at Christmas!\"",
+        "The cake's colours have a meaning, too. In Japan, red is thought to keep bad luck away, and white is linked to rice, so the two colours together feel lucky. In the 1950s and 1960s, as people earned more money, cakes and sweets became a sign of prosperity, and strawberries grown in greenhouses became easier to buy in winter. Later, home fridges made it easy to keep a cream cake fresh.",
+        "Christmas is also a romantic time in Japan. Many young couples book a dinner at a nice restaurant and then walk together under the colourful lights in the city. Some children get a present, but most gifts are given a week later.",
+        "That is because Japan's most important family holiday comes just one week later. At the New Year, called oshogatsu, families gather at home, give gifts or money and celebrate until about 4 January. So in Japan, Christmas is for chicken, cake and friends, while the New Year belongs to the family."
+      ],
+      "v": [
+        "overhear",
+        "queue",
+        "sponge",
+        "prosperity",
+        "romantic"
+      ],
+      "q": [
+        "What two foods do many people in Japan eat at Christmas?",
+        "Is 25 December a holiday from work for most people in Japan?",
+        "How did the idea of eating fried chicken at Christmas begin in 1974?",
+        "Why do many families order their Christmas chicken weeks or months early?",
+        "Which holiday is the most important family holiday in Japan, and what do families do then?"
+      ],
+      "f": [
+        "Do you think an advertisement can create a real tradition? Why or why not?",
+        "What special food does your family eat on an important holiday?",
+        "Would you wait in a long queue for hours to get a special meal? Explain.",
+        "Why do you think the colours of a food can have a meaning for people?",
+        "Which do you prefer: a holiday with friends or a holiday with family? Why?"
+      ]
+    },
+    {
+      "c": 3,
+      "l": 2,
+      "d": "2026-12-25",
+      "a": [
+        "cup",
+        "globe"
+      ],
+      "t": "Korea's Mega Coffee Opens Its First Café in New York",
+      "src": "Based on reporting by Daily Coffee News and World Coffee Portal.",
+      "p": [
+        "A popular South Korean coffee chain has made its debut in the United States. Mega MGC Coffee, often called simply Mega Coffee, quietly opened its first American café on 10 December in Manhattan, New York. The news was reported in recent days by the trade websites Daily Coffee News and World Coffee Portal.",
+        "The new shop is at 14 West 23rd Street in the Flatiron District, a busy area full of offices, stores and visitors. For now it is having a \"soft opening\", which means the café is already serving customers while the company tests and improves its service. A formal opening is expected in early 2027.",
+        "At home, Mega Coffee is famous for one simple idea: big drinks at low prices. In New York, its standard cup holds 24 ounces, or roughly 700 millilitres. A hot or iced Americano costs $3.95, and a latte costs $4.95. According to World Coffee Portal, its 24-ounce iced Americano is cheaper than a much smaller 14-ounce drink at Starbucks or Dunkin'.",
+        "The menu also offers flavours that many Americans may not know yet. One drink mixes coffee with misugaru, a Korean powder made from roasted grains. Customers can also order croissants filled with injeolmi cream, a taste inspired by a soft Korean rice cake covered in roasted soybean powder.",
+        "The company's growth has been remarkable. Its first shop opened in Seoul in 2015. It passed 1,000 stores in South Korea in 2020 and 3,000 in 2024, and its 4,500th store opened on 1 October 2026. Today it is the country's largest coffee chain by number of outlets.",
+        "Mega Coffee has also begun to grow abroad. It opened its first international shop in Mongolia in May 2024 and now has 14 locations there. In October 2026 it arrived in Cambodia with a flagship café in Phnom Penh. In Asia it has usually worked through a local partner under a master franchise agreement, but the New York café is run directly by the company itself.",
+        "The American market is crowded and highly competitive. Another Korean brand, A Twosome Place, opened its first US shop in Alexandria, Virginia, in October. Two Chinese chains, Luckin Coffee and Cotti Coffee, came to New York in 2025. Each newcomer hopes that fresh flavours and lower prices will win customers from older, familiar brands.",
+        "Success is not guaranteed. World Coffee Portal points out that super-sized drinks are already common in the United States, so a big cup alone may not be enough to stand out. Mega Coffee may also open franchise shops in the country later, and reports say the company is now exploring that option.",
+        "For now, one café near the famous Flatiron Building is a small test of a very large plan. If New Yorkers like the price, the size and the Korean flavours, the expansion could continue across America. If not, the chain will have learned an expensive but useful lesson."
+      ],
+      "v": [
+        "debut",
+        "outlet",
+        "flagship",
+        "franchise",
+        "expansion"
+      ],
+      "q": [
+        "When and where did Mega Coffee open its first American café?",
+        "What is a \"soft opening\", and when is the formal opening expected?",
+        "How much do an Americano and a latte cost, and how big is the standard cup?",
+        "Which Korean flavours appear on the New York menu?",
+        "How is the New York café run differently from the company's shops in Mongolia and Cambodia?"
+      ],
+      "f": [
+        "Would you choose a very large, cheap coffee or a smaller, more expensive one? Why?",
+        "Which international café chains are popular in your country, and what makes them successful?",
+        "Would you like to try coffee mixed with roasted grain powder? What unusual drinks have you tried?",
+        "Why do you think so many Asian coffee chains want to open shops in New York?",
+        "If you opened a café in another country, what would you change to suit local customers?"
+      ]
+    },
+    {
+      "c": 4,
+      "l": 0,
+      "d": "2026-12-25",
+      "a": [
+        "newspaper",
+        "globe"
+      ],
+      "t": "Christmas Mistletoe Wins a World Record",
+      "src": "Based on reporting by AFP and Queen Mary University of London.",
+      "p": [
+        "Mistletoe is a small green plant with white berries. In Britain and other parts of Europe, many people hang it in their homes at Christmas.",
+        "This week, mistletoe also won a world record. On 23 December, scientists in Britain shared the news: Guinness World Records says European mistletoe has the largest genome that scientists have ever fully assembled.",
+        "A genome is the full set of instructions inside a living thing. It is written in DNA, with four chemical letters. The mistletoe genome has about 94 billion letters. That is about 30 times bigger than the human genome.",
+        "The DNA in one tiny mistletoe cell is very long. If you stretched it out, it would be about 60 metres long. The DNA from one human cell is only about two metres long.",
+        "The old record belonged to a fish, the South American lungfish. Its genome has a few billion fewer letters than the mistletoe genome.",
+        "Scientists in England and Scotland did the work. They sequenced a mistletoe plant from near Kew Gardens in London. The work is part of a big project called the Darwin Tree of Life, which began in 2019. The team first shared its results in 2025.",
+        "Mistletoe is a parasite. It grows on trees and takes water from them. Only a very small part of its DNA, about two centimetres, carries instructions for making proteins. Scientists now want to know what the rest of the DNA does.",
+        "The answer may help them understand how plants change over time. It may also show which plants could have problems when the world changes."
+      ],
+      "v": [
+        "genome",
+        "cell",
+        "parasite",
+        "sequence",
+        "assemble"
+      ],
+      "q": [
+        "When was the news about the new record shared?",
+        "How many letters does the mistletoe genome have?",
+        "How long would the DNA from one mistletoe cell be if you stretched it out?",
+        "Which animal held the old record?",
+        "Why is mistletoe called a parasite?"
+      ],
+      "f": [
+        "Do people in your country use plants to decorate their homes for special days? Which plants?",
+        "Why do you think scientists want to read the genomes of many plants and animals?",
+        "Which fact in this story surprised you the most? Why?",
+        "Would you like to work as a scientist in a big project like this one? Why or why not?",
+        "Do you know any other plants or animals that live on other living things?"
+      ]
+    },
+    {
+      "c": 5,
+      "l": 1,
+      "d": "2026-12-25",
+      "a": [
+        "robot",
+        "tablet"
+      ],
+      "t": "How to Protect Your Privacy When You Use AI Chatbots",
+      "src": "Based on the ChatGPT Data Controls help page from OpenAI and the Gemini Apps Privacy Hub from Google.",
+      "p": [
+        "Many people now talk to AI chatbots every day. They ask for help with homework, emails, recipes and travel plans. But every message you type is sent to a company's computers, not kept only on your phone. So it is smart to think about privacy before you press \"send\".",
+        "First, understand what happens to your words. Companies may save your chats, and some use them to train and improve future models. Google says that a small number of Gemini chats are read by human reviewers, and those reviewed chats can be kept for up to three years, even after you delete them.",
+        "Second, keep sensitive information out of your prompts. Do not share passwords, bank card numbers, ID numbers or private health details. Google itself warns users to leave out any confidential details they would not like a reviewer to read. If you need help with a real document, replace names and numbers with made-up ones first.",
+        "Third, check the settings. In ChatGPT, you can open Settings, then Data controls, and switch off \"Improve the model for everyone\". After that, your new chats are not used for training. OpenAI points out one catch: if you click thumbs up or thumbs down on an answer, that whole conversation may still be used.",
+        "Fourth, try a temporary chat for private questions. ChatGPT's Temporary Chat does not appear in your history, does not create memories and is not used for training. However, OpenAI may keep a copy for up to 30 days for safety checks, so \"temporary\" does not mean the chat disappears at once.",
+        "Fifth, clean up old chats. In Gemini, chats saved in your activity are deleted automatically after 18 months by default, and you can change this to 3 or 36 months. Turning activity off helps, but Google still keeps new chats for about two months. Deleting is useful, but it is not always permanent.",
+        "At work and at school, be extra careful. Your company or university may have its own rules about which AI tools you can use and which files you can upload. A customer list or an unpublished report should never go into a free public chatbot without permission.",
+        "In the end, good privacy is mostly a habit. Before you share something, ask yourself one quick question: \"Would I be comfortable if a stranger read this?\" If the answer is no, change the details or leave them out. AI tools are very useful, and a little care lets you enjoy them safely."
+      ],
+      "v": [
+        "sensitive",
+        "confidential",
+        "reviewer",
+        "permanent",
+        "habit"
+      ],
+      "q": [
+        "Where does a message go when you send it to an AI chatbot?",
+        "According to Google, how long can chats read by human reviewers be kept?",
+        "Name three kinds of information you should not share with a chatbot.",
+        "Which ChatGPT setting stops your new chats from being used for training, and what is the one catch?",
+        "Why does \"temporary\" not mean that a Temporary Chat disappears at once?"
+      ],
+      "f": [
+        "What do you usually ask AI chatbots to help you with?",
+        "Have you ever checked the privacy settings of an app you use? Why or why not?",
+        "Should schools and companies set clear rules about using AI tools? Explain your answer.",
+        "Would you be comfortable knowing that a person might read some of your chats? Why?",
+        "What other everyday habits help you protect your privacy online?"
+      ]
     }
   ]
 };
