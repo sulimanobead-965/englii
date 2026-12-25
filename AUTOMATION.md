@@ -79,3 +79,7 @@ If none fits well, a new motif may be added to `MOTIFS` in `art.js` (simple flat
 - `python3 scripts/ig_card.py` makes `ig/<date>-<word>.jpg` (1080×1350) and `ig/<date>-<word>.txt` (caption) from the newest lesson that has a photo, skipping words already in `ig/posted.json`.
 - After the owner approves a post: commit the image to `ig/` (so it has a public URL on englii.vercel.app), publish, then run `python3 scripts/ig_card.py --word <word> --record` and commit `ig/posted.json`.
 - Never post without the owner's explicit approval in that session. English only, no politics, no religion.
+
+## Hidden lessons
+To take a lesson off the site, add `"hide": true` to it in content.js. Never delete or reorder lessons: links use their position. Hidden lessons are skipped everywhere (lists, search, home, Instagram).
+Do not write lessons about religious holidays (for example Christmas).

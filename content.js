@@ -4782,6 +4782,7 @@ const EXTRA = {
         "globe",
         "jar"
       ],
+      "hide": true,
       "t": "Night of the Radishes: Oaxaca's One-Evening Art Show",
       "src": "Based on reporting by Smithsonian Magazine and Mexico News Daily.",
       "p": [
@@ -5078,6 +5079,7 @@ const EXTRA = {
         "book",
         "globe"
       ],
+      "hide": true,
       "t": "Iceland's Christmas Book Flood",
       "src": "Based on reporting by NPR, Visit Iceland and Penguin Books.",
       "p": [
@@ -5417,6 +5419,7 @@ const EXTRA = {
         "box",
         "globe"
       ],
+      "hide": true,
       "t": "Fried Chicken and Strawberry Cake: Christmas in Japan",
       "src": "Based on reporting by Smithsonian Magazine and Fortune, with details from the Japan National Tourism Organization.",
       "p": [
@@ -5502,6 +5505,7 @@ const EXTRA = {
         "newspaper",
         "globe"
       ],
+      "hide": true,
       "t": "Christmas Mistletoe Wins a World Record",
       "src": "Based on reporting by AFP and Queen Mary University of London.",
       "p": [
