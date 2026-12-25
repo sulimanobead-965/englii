@@ -467,17 +467,30 @@ const IC_CHAT='<svg width="22" height="22" viewBox="0 0 24 24" fill="none" strok
 function searchHits(q){q=q.trim().toLowerCase();if(q.length<2)return [];return newestIdx().filter(i=>{const L=LS[i];return L.t.toLowerCase().includes(q)||CAT[L.c][0].toLowerCase().includes(q)||L.v.some(w=>w.includes(q));}).slice(0,6);}
 function renderHits(q){const box=document.getElementById('hres');if(!box)return;const h=searchHits(q);if(q.trim().length<2){box.hidden=true;box.innerHTML='';return;}box.hidden=false;box.innerHTML=h.length?h.map(i=>`<button type="button" class="hit" data-open="${i}"><span class="hit-t">${esc(LS[i].t)}</span><span class="hit-c">${CAT[LS[i].c][0]} · ${LEV[LS[i].l][0]}</span></button>`).join(''):`<div class="hit-none">No lessons found</div>`;}
 function viewHome(){
- const tiles=CAT.map((c,i)=>{const n=LS.filter(L=>L.c===i).length;const t=TILE[i]||[c[0],'#eef2f7','#334'];return `<button type="button" class="tile" data-cat="${i}" aria-label="${c[0]}, ${n} lessons">${TILE_IMG[i]?`<img class="tile-img" src="${TILE_IMG[i]}" alt="" width="80" height="80">`:`<span class="tile-ic" style="background:${t[1]};color:${t[2]}">${ICON['c'+i]}</span>`}<span class="tile-n">${t[0]}</span><span class="tile-c">${n} lessons</span></button>`;}).join('');
+ const CTINT=['#e3f6e8','#e1edfb','#fde5da','#f3ebe1','#dfe3fb','#ece2fb'];
+ const tiles=CAT.map((c,i)=>{const n=LS.filter(L=>L.c===i).length;const t=TILE[i]||[c[0],'#eef2f7','#334'];return `<button type="button" class="ccard" data-cat="${i}" aria-label="${t[0]}, ${n} lessons"><span class="ccard-top" style="background:${CTINT[i]||'#eef2f7'}">${TILE_IMG[i]?`<img src="${TILE_IMG[i]}" alt="" width="92" height="92" draggable="false">`:`<span class="tile-ic" style="background:${t[1]};color:${t[2]}">${ICON['c'+i]}</span>`}</span><span class="ccard-b"><span class="ccard-n">${t[0]}</span><span class="ccard-c">${n} lessons</span></span></button>`;}).join('');
+ const dots=CAT.map((c,i)=>`<span class="cdot${i?'':' on'}"></span>`).join('');
  const ti=newestIdx()[0],T=LS[ti];
  return `<section class="home">
  <div class="home-top"><button type="button" class="round-btn" data-words aria-label="My Words">${ICON.starOn}${fav.length?`<span class="rb-n">${fav.length}</span>`:''}</button><button type="button" class="round-btn" data-all aria-label="All lessons"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg></button><button type="button" class="round-btn" data-account aria-label="${AUTH.user?'Account':'Sign in'}">${uAvatar()?`<img class="av-sm" src="${esc(uAvatar())}" alt="">`:'<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>'}</button></div>
  <div class="hs"><label class="sr-only" for="hsearch">Search lessons</label><span class="hs-ic">${IC_SEARCH}</span><input id="hsearch" class="hs-in" type="search" placeholder="Search ${LS.length} lessons" autocomplete="off" enterkeyhint="search"><div id="hres" class="hres" hidden></div></div>
  <div class="home-hero"><img class="home-banner" src="/home-logo.webp" alt="englii" width="608" height="640"><h1 class="sr-only">englii — learn English every day</h1></div>
  <button type="button" class="today" data-open="${ti}"><span class="today-pic">${cover(T,'today')}</span><span class="today-b"><span class="today-k">Today's lesson · ${(TILE[T.c]||CAT[T.c])[0]}</span><span class="today-t">${esc(T.t)}</span><span class="today-go">Start lesson <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span></button>
- <nav class="home-dock" aria-label="Categories">${tiles}</nav>
+ <div class="cats-h"><h2 class="cats-t">Categories</h2><span class="cats-s">Swipe to explore</span></div>
+ <nav class="cat-row" aria-label="Categories">${tiles}</nav>
+ <div class="cdots" aria-hidden="true">${dots}</div>
  </section>`;
 }
 document.addEventListener('input',e=>{if(e.target.id==='hsearch')renderHits(e.target.value);});
+/* category row: mouse drag to scroll, dots follow */
+(()=>{let d=null,moved=false;
+ document.addEventListener('pointerdown',e=>{const r=e.target.closest&&e.target.closest('.cat-row');moved=false;if(!r||e.pointerType!=='mouse')return;d={r,x:e.clientX,s:r.scrollLeft};r.classList.add('drag');});
+ document.addEventListener('pointermove',e=>{if(!d)return;const dx=e.clientX-d.x;if(Math.abs(dx)>5)moved=true;d.r.scrollLeft=d.s-dx;});
+ const end=()=>{if(!d)return;d.r.classList.remove('drag');d=null;};
+ document.addEventListener('pointerup',end);document.addEventListener('pointercancel',end);
+ document.addEventListener('click',e=>{if(moved&&e.target.closest&&e.target.closest('.cat-row')){e.preventDefault();e.stopPropagation();moved=false;}},true);
+ document.addEventListener('scroll',e=>{const r=e.target;if(!r.classList||!r.classList.contains('cat-row'))return;const c=r.querySelector('.ccard');if(!c)return;const step=c.offsetWidth+12;const max=r.scrollWidth-r.clientWidth;const n=r.children.length;let i=Math.round(r.scrollLeft/step);if(r.scrollLeft>=max-4)i=n-1;const ds=document.querySelectorAll('.cdot');ds.forEach((x,k)=>x.classList.toggle('on',k===i));},true);
+})();
 function lessonUrl(){return location.origin+'/#lesson-'+st.id;}
 function toast(msg){let t=document.getElementById('toast');if(!t){t=document.createElement('div');t.id='toast';t.className='toast';t.setAttribute('role','status');document.body.appendChild(t);}t.textContent=msg;t.classList.add('on');clearTimeout(toast._t);toast._t=setTimeout(()=>t.classList.remove('on'),2200);}
 async function copyLesson(){const u=lessonUrl();try{await navigator.clipboard.writeText(u);}catch(e){const a=document.createElement('textarea');a.value=u;a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();try{document.execCommand('copy');}catch(_){}a.remove();}toast('Link copied');}
