@@ -207,3 +207,4 @@ body.is-home .wa svg{width:26px;height:26px}
 .sl{display:flex;flex-direction:column;gap:8px}
 .sl-i{display:flex;flex-direction:column;align-items:flex-start;gap:2px;text-align:left;border:1px solid #e3e8f0;background:#fff;border-radius:12px;padding:12px 14px;min-height:44px;color:#1b2a5a;font:inherit;cursor:pointer}
 .sl-i:hover{background:#f6f8fc}.sl-t{font-weight:700;font-size:15px}.sl-c{font-size:12px;color:#5b6577}
+.linkbtn{background:none;border:0;color:#1e3a8a;font:inherit;font-size:14px;font-weight:600;text-decoration:underline;min-height:44px;cursor:pointer;padding:0 6px}
