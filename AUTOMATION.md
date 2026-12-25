@@ -1,7 +1,7 @@
 # Daily lessons — how the automation adds content
 
 The site is static: `index.html`, `style.css`, `app.js` (built-in lessons, dictionary, app code) and
-`content.js` (daily lessons). Every push to `main` deploys to https://englii.vercel.app via Vercel.
+`content.js` (daily lessons). Every push to `main` deploys to https://englii.app via Vercel.
 
 ## Rules
 - The built-in lessons in `app.js` are frozen. Never add lessons to `app.js`; daily lessons always go in `content.js`.
@@ -85,7 +85,7 @@ If none fits well, a new motif may be added to `MOTIFS` in `art.js` (simple flat
 
 ## Instagram "Word of the day" (every two days)
 - `python3 scripts/ig_card.py` makes `ig/<date>-<word>.jpg` (1080×1350) and `ig/<date>-<word>.txt` (caption) from the newest lesson that has a photo, skipping words already in `ig/posted.json`.
-- After the owner approves a post: commit the image to `ig/` (so it has a public URL on englii.vercel.app), publish, then run `python3 scripts/ig_card.py --word <word> --record` and commit `ig/posted.json`.
+- After the owner approves a post: commit the image to `ig/` (so it has a public URL on englii.app), publish, then run `python3 scripts/ig_card.py --word <word> --record` and commit `ig/posted.json`.
 - Never post without the owner's explicit approval in that session. English only, no politics, no religion.
 
 ## Hidden lessons
