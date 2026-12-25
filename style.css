@@ -243,7 +243,7 @@ body.is-home .wa svg{width:26px;height:26px}
 .qz-ring{width:104px;height:104px;border-radius:52px;display:grid;place-items:center;flex:none}.qz-ring span{width:80px;height:80px;border-radius:40px;background:#fff;display:grid;place-items:center;font-size:24px;font-weight:800;color:#14532d}
 .qz-wr{background:#f6f8fc;border-radius:16px;padding:14px 16px;margin-bottom:6px}.qz-wrow{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-top:1px solid #e3e8f0;font-size:14px}.qz-wrow span{color:#4a5568;text-align:right}
 
-.ft-about{margin:0}.ft-copy{margin:10px 0 0;font-weight:600;color:#3b4456;text-align:center}
+.ft-about{margin:0}.ft-copy{margin:0;font-weight:600;color:#3b4456;text-align:center}
 .ft-soc{display:flex;justify-content:center;gap:14px;margin-top:12px}
 .soc{width:48px;height:48px;border-radius:24px;display:grid;place-items:center;color:#fff;transition:transform .15s}
 .soc:hover{transform:scale(1.06)}.soc-wa{background:#25d366}.soc-ig{background:radial-gradient(circle at 30% 107%,#fdf497 0%,#fd5949 45%,#d6249f 60%,#285AEB 90%)}
