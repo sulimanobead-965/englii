@@ -641,3 +641,26 @@ function updateWa(){const a=document.getElementById('wa');if(!a)return;let msg="
 const _render=render;render=function(){_render();updateWa();};updateWa();
 
 if(CALL.open)setTimeout(()=>{const b=document.getElementById('callbox');if(b)b.scrollIntoView({block:'start'});},400);
+
+/* contact window */
+(function(){
+  var d=document.getElementById('mailbox'),b=document.getElementById('mailbtn'),f=document.getElementById('mailform');
+  if(!d||!b||!f)return;
+  var st=f.querySelector('.mbox-st'),send=f.querySelector('.mbox-send');
+  function say(t,c){st.textContent=t;st.className='mbox-st'+(c?' '+c:'');}
+  b.addEventListener('click',function(){say('');if(d.showModal)d.showModal();else d.setAttribute('open','');var n=f.elements.name;setTimeout(function(){n.focus();},50);});
+  f.querySelector('[data-mclose]').addEventListener('click',function(){d.close?d.close():d.removeAttribute('open');});
+  d.addEventListener('click',function(e){if(e.target===d)d.close();});
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var em=f.elements.email.value.trim(),msg=f.elements.message.value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(em)){say('Please enter a valid email.','err');f.elements.email.focus();return;}
+    if(msg.length<2){say('Please write a message.','err');f.elements.message.focus();return;}
+    send.disabled=true;say('Sending…');
+    fetch('/api/contact',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:f.elements.name.value,email:em,message:msg,website:f.elements.website.value})})
+      .then(function(r){if(!r.ok)throw 0;return r.json();})
+      .then(function(){say('Thank you! Your message was sent.','ok');f.reset();setTimeout(function(){if(d.open)d.close();},1800);})
+      .catch(function(){st.className='mbox-st err';st.innerHTML='Sorry, it could not be sent. Please email <a href="mailto:info@englii.app">info@englii.app</a>.';})
+      .then(function(){send.disabled=false;});
+  });
+})();

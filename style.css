@@ -246,7 +246,6 @@ body.is-home .wa svg{width:26px;height:26px}
 .ft-about{margin:0}.ft-copy{margin:0;font-weight:700;color:#77819b;text-align:center;letter-spacing:.02em;text-shadow:0 1px 0 #fff,0 -1px 0 rgba(30,40,80,.10)}
 .ft-soc{display:flex;justify-content:center;gap:14px;margin-top:12px}
 .soc{width:50px;height:50px;border-radius:50%;display:grid;place-items:center;color:#a3acc0;background:transparent;box-shadow:inset 5px 5px 10px rgba(30,58,138,.14),inset -5px -5px 10px #ffffff;transition:transform .15s,color .15s}
-.ft-mail{margin:12px 0 0;text-align:center}.ft-mail a{color:#77819b;font-weight:700;letter-spacing:.02em;text-decoration:none;text-shadow:0 1px 0 #fff,0 -1px 0 rgba(30,40,80,.10)}.ft-mail a:hover{color:#5c6680}
 .soc svg{filter:drop-shadow(0 1px 0 #fff)}
 .soc:hover{color:#7d88a3}
 .soc:active{transform:scale(.95)}
@@ -284,3 +283,17 @@ body.is-home .foot{background:transparent;border-top:0}
 .cdot{display:block;width:7px;height:7px;border-radius:4px;background:#c5cde0;transition:width .2s,background .2s}
 .cdot.on{width:20px;background:#1e3a8a}
 @media (prefers-reduced-motion:reduce){.ccard,.cdot{transition:none}}
+
+button.soc{border:0;padding:0;cursor:pointer;font:inherit}
+.mbox{border:0;border-radius:20px;padding:0;width:min(92vw,420px);box-shadow:0 20px 50px rgba(30,58,138,.25);color:#1f2937}
+.mbox::backdrop{background:rgba(15,23,42,.45)}
+.mbox-in{position:relative;display:flex;flex-direction:column;gap:12px;padding:22px 20px 20px}
+.mbox h2{margin:0 0 4px;font-size:19px;color:#1e3a8a}
+.mbox label{display:flex;flex-direction:column;gap:5px;font-size:13px;font-weight:600;color:#4b5563}
+.mbox input,.mbox textarea{font:inherit;font-size:16px;font-weight:400;border:1px solid #d6dbe6;border-radius:12px;padding:10px 12px;color:#111;background:#fff;resize:vertical}
+.mbox input:focus,.mbox textarea:focus{outline:2px solid #93b4f5;border-color:#93b4f5}
+.mbox-hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.mbox-x{position:absolute;top:10px;right:12px;width:36px;height:36px;border:0;background:none;font-size:26px;color:#8a93a8;cursor:pointer}
+.mbox-send{border:0;border-radius:12px;padding:12px;font:inherit;font-weight:700;font-size:16px;color:#fff;background:#1e3a8a;cursor:pointer}
+.mbox-send:disabled{opacity:.6}
+.mbox-st{margin:0;font-size:14px;min-height:1em}.mbox-st.ok{color:#15803d}.mbox-st.err{color:#b91c1c}
