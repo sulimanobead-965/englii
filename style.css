@@ -184,3 +184,19 @@ body.is-home .wa svg{width:26px;height:26px}
 
 .lpic{margin:18px 0 22px}.lpic img{display:block;width:100%;height:auto;border-radius:14px}.lpic figcaption{margin-top:8px;font-size:13px;color:#5b6577;text-align:center}
 .pic.pic-full{aspect-ratio:auto;max-width:none}.pic-full img{display:block;width:100%;height:auto;border-radius:4px}
+
+.sh-call{border-color:#1e3a8a;background:#1e3a8a;color:#fff}.sh-call:hover{background:#25469f}
+.callbox{border:2px solid #c9d6ee}
+.call-h{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.call-t{margin:0;font-size:20px;color:#1b2a5a}
+.call-x{width:44px;height:44px;border-radius:22px;border:1px solid #d6dfec;background:#fff;color:#1b2a5a;display:grid;place-items:center;cursor:pointer;flex:none}
+.call-p{color:#4a5568;margin:8px 0 14px;line-height:1.5}
+.call-l{display:block;font-size:13px;font-weight:700;color:#1b2a5a;margin-bottom:6px}
+.call-in{width:100%;max-width:360px;box-sizing:border-box;height:46px;border-radius:12px;border:1px solid #d6dfec;padding:0 14px;font:inherit;font-size:16px}
+.call-btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.call-b{min-height:46px;padding:0 18px;border-radius:23px;border:1px solid #d6dfec;background:#fff;color:#1e3a8a;font:inherit;font-size:15px;font-weight:700;cursor:pointer}
+.call-b.go{background:#1e3a8a;border-color:#1e3a8a;color:#fff}
+.call-b.wa-b{background:#1f8f4c;border-color:#1f8f4c;color:#fff}
+.call-s{margin-top:12px;font-size:14px;color:#4a5568;min-height:1em}
+.call-v{margin-top:14px;height:70vh;min-height:420px;border-radius:14px;overflow:hidden;background:#0d1530}
+.call-v iframe{border:0}

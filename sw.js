@@ -1,5 +1,5 @@
 // englii service worker: works offline, always prefers the newest version online.
-const CACHE = 'englii-v16';
+const CACHE = 'englii-v17';
 const SHELL = ['/', '/index.html', '/style.css', '/content.js', '/art.js', '/app.js', '/banner.jpg', '/manifest.webmanifest', '/icon-192.png', '/icon-512.png', '/favicon-32.png', '/cat-success.png', '/cat-finance.png', '/cat-cultures.png', '/cat-coffee.png','/cat-news.png','/cat-ai.png','/home-banner.jpg'];
 
 self.addEventListener('install', e => {
@@ -19,6 +19,7 @@ self.addEventListener('fetch', e => {
   const url = new URL(req.url);
   const isFont = url.hostname === 'fonts.googleapis.com' || url.hostname === 'fonts.gstatic.com';
   if (url.origin !== self.location.origin && !isFont) return;
+  if (url.pathname.startsWith('/api/')) return;
   // Network first, fall back to the saved copy when offline.
   e.respondWith(
     fetch(req).then(res => {
