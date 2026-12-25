@@ -27,8 +27,8 @@ def page(slug, title, desc, body, script=''):
 <main class="wrap sp">
 {body}
 </main>
-<footer class="foot"><div class="wrap"><p class="ft-copy">© 2026 englii. All rights reserved.</p><div class="ft-soc">{wa}{ig}</div>
-<nav class="ft-links" aria-label="Site information"><a href="/about">About</a><a href="/privacy">Privacy</a><a href="/contact">Contact</a></nav></div></footer>
+<footer class="foot"><div class="wrap"><div class="ft-soc">{wa}{ig}</div>
+<nav class="ft-links" aria-label="Site information"><a href="/about">About</a><a href="/privacy">Privacy</a><a href="/contact">Contact</a></nav><p class="ft-copy">© 2026 englii. All rights reserved.</p></div></footer>
 {script}
 </body>
 </html>
