@@ -476,7 +476,6 @@ function viewHome(){
  <div class="hs"><label class="sr-only" for="hsearch">Search lessons</label><span class="hs-ic">${IC_SEARCH}</span><input id="hsearch" class="hs-in" type="search" placeholder="Search ${LS.length} lessons" autocomplete="off" enterkeyhint="search"><div id="hres" class="hres" hidden></div></div>
  <div class="home-hero"><img class="home-banner" src="/home-logo.webp" alt="englii" width="608" height="640"><h1 class="sr-only">englii — learn English every day</h1></div>
  <button type="button" class="today" data-open="${ti}"><span class="today-pic">${cover(T,'today')}</span><span class="today-b"><span class="today-k">Today's lesson · ${(TILE[T.c]||CAT[T.c])[0]}</span><span class="today-t">${esc(T.t)}</span><span class="today-go">Start lesson <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span></button>
- <div class="cats-h"><h2 class="cats-t">Categories</h2><span class="cats-s">Swipe to explore</span></div>
  <nav class="cat-row" aria-label="Categories">${tiles}</nav>
  <div class="cdots" aria-hidden="true">${dots}</div>
  </section>`;
