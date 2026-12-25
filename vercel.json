@@ -19,7 +19,7 @@
    ]
   },
   {
-   "source": "/(cat-.*\\.png|home-logo\\.webp|home-banner\\.jpg|banner\\.jpg|icon-.*\\.png)",
+   "source": "/(cat-.*\\.png|home-logo\\.webp|home-banner\\.jpg|banner\\.jpg|banner-v2\\.jpg|og-v2\\.jpg|icon-.*\\.png)",
    "headers": [
     {
      "key": "Cache-Control",

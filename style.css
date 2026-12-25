@@ -176,7 +176,7 @@ body.is-home .wa svg{width:26px;height:26px}
 @media(max-width:600px){.ans{margin-left:8px}}
 
 .share-row{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
-.sh-btn{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 14px;border-radius:20px;border:1px solid #d6dfec;background:#fff;color:#1e3a8a;font:inherit;font-size:14px;font-weight:600;cursor:pointer}
+.sh-btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;width:46px;height:46px;min-height:46px;padding:0;border-radius:50%;border:1px solid #d6dfec;background:#fff;color:#1e3a8a;font:inherit;font-size:14px;font-weight:600;cursor:pointer}
 .sh-btn:hover{background:#f1f5fb}.sh-btn:active{transform:scale(.97)}
 .toast{position:fixed;left:50%;top:calc(16px + env(safe-area-inset-top));transform:translate(-50%,-20px);background:#1b2a5a;color:#fff;padding:10px 18px;border-radius:20px;font-size:14px;font-weight:600;opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;z-index:50}
 .toast.on{opacity:1;transform:translate(-50%,0)}
