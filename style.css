@@ -208,3 +208,5 @@ body.is-home .wa svg{width:26px;height:26px}
 .sl-i{display:flex;flex-direction:column;align-items:flex-start;gap:2px;text-align:left;border:1px solid #e3e8f0;background:#fff;border-radius:12px;padding:12px 14px;min-height:44px;color:#1b2a5a;font:inherit;cursor:pointer}
 .sl-i:hover{background:#f6f8fc}.sl-t{font-weight:700;font-size:15px}.sl-c{font-size:12px;color:#5b6577}
 .linkbtn{background:none;border:0;color:#1e3a8a;font:inherit;font-size:14px;font-weight:600;text-decoration:underline;min-height:44px;cursor:pointer;padding:0 6px}
+.gbtn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;max-width:360px;min-height:48px;border-radius:24px;border:1px solid #d6dfec;background:#fff;color:#1b2a5a;font:inherit;font-size:15px;font-weight:700;cursor:pointer;margin-top:6px}.gbtn:hover{background:#f6f8fc}
+.or{display:flex;align-items:center;gap:10px;max-width:360px;margin:16px 0 6px;color:#5b6577;font-size:13px}.or:before,.or:after{content:"";flex:1;height:1px;background:#e3e8f0}

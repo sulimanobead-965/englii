@@ -425,6 +425,7 @@ function viewAccount(){
  if(AUTH.recovery)return `<section class="box ex"><div class="exn">Account</div><h1>Choose a new password</h1><form id="newpassf" class="login"><label class="call-l" for="newpass">New password</label><input id="newpass" class="call-in" type="password" required minlength="6" autocomplete="new-password"><div class="call-btns"><button type="submit" class="call-b go">Save password</button></div></form><div class="call-s" id="loginstatus" role="status"></div></section>`;
  const up=AUTH.mode==='signup';
  return `<section class="box ex"><div class="exn">Account</div><h1>${up?'Create your account':'Sign in to englii'}</h1><p class="sub">${up?'Choose an email and a password. You will be signed in straight away.':'Sign in with your email and password.'}</p>
+ <button type="button" class="gbtn" data-google><svg width="20" height="20" viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.9 1.2 8 3.1l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.9 1.2 8 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-8l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.3-2.3 4.3-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg><span>Continue with Google</span></button><div class="or"><span>or use email</span></div>
  <form id="loginf" class="login"><label class="call-l" for="loginemail">Email</label><input id="loginemail" class="call-in" type="email" required autocomplete="email" inputmode="email" placeholder="you@example.com">
  <label class="call-l" for="loginpass" style="margin-top:12px">Password</label><input id="loginpass" class="call-in" type="password" required minlength="6" autocomplete="${up?'new-password':'current-password'}" placeholder="${up?'At least 6 characters':''}">
  <div class="call-btns"><button type="submit" class="call-b go">${up?'Create account':'Sign in'}</button></div></form>
@@ -510,6 +511,7 @@ async function doLogin(email,pass){const s=document.getElementById('loginstatus'
  say(AUTH.mode==='signup'?'Creating your account…':'Signing in…');
  if(AUTH.mode==='signup'){const {data,error}=await AUTH.sb.auth.signUp({email,password:pass,options:{emailRedirectTo:location.origin+'/'}});if(error){say(error.message.includes('registered')?'This email already has an account. Please sign in.':'Sorry: '+error.message);return;}if(!data.session)say('Account created. Please check your email once to confirm it, then sign in.');}
  else{const {error}=await AUTH.sb.auth.signInWithPassword({email,password:pass});if(error)say(/invalid/i.test(error.message)?'Wrong email or password.':/confirm/i.test(error.message)?'Please confirm your email first, then sign in.':'Sorry: '+error.message);}}
+async function google(){if(!AUTH.sb){toast('Sign-in is not available right now');return;}const {error}=await AUTH.sb.auth.signInWithOAuth({provider:'google',options:{redirectTo:location.origin+'/'}});if(error){const s=document.getElementById('loginstatus');if(s)s.textContent='Google sign-in is not ready yet: '+error.message;}}
 async function forgot(){const v=(document.getElementById('loginemail')||{}).value;const s=document.getElementById('loginstatus');if(!v){if(s)s.textContent='Type your email above first.';return;}const {error}=await AUTH.sb.auth.resetPasswordForEmail(v.trim(),{redirectTo:location.origin+'/#account'});if(s)s.textContent=error?'Sorry: '+error.message:'We sent you an email with a link to choose a new password.';}
 function acctLabel(){const l=document.getElementById('acctl');if(l)l.textContent=AUTH.user?'Account':'Sign in';}
 function initAuth(){if(!window.supabase||!window.supabase.createClient){AUTH.ready=true;render();return;}AUTH.sb=window.supabase.createClient(SB_URL,SB_KEY,{auth:{persistSession:true,detectSessionInUrl:true}});
@@ -540,6 +542,7 @@ document.addEventListener('click',e=>{
  else if(d.account!==undefined)go({view:'account'},true);
  else if(d.authmode!==undefined){AUTH.mode=d.authmode;render();}
  else if(d.forgot!==undefined)forgot();
+ else if(d.google!==undefined)google();
  else if(d.signout!==undefined){AUTH.sb&&AUTH.sb.auth.signOut();toast('Signed out');go({view:'home'},true);}
  else if(d.callopen!==undefined)callOpen();
  else if(d.callclose!==undefined)callClose();
