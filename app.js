@@ -500,6 +500,7 @@ async function callStart(){const st_=document.getElementById('callstatus'),v=doc
   CALL.api.addListener('readyToClose',callClose);say(CALL.host?'Call started. Your teacher can join with the invite link.':'You joined the call.');
  }catch(e){say('Sorry, the call could not start. Please check your connection and try again.');}}
 const AUTH={user:null,ready:false,sb:null,mode:'signin',recovery:false};
+if(/type=recovery/.test(location.hash))AUTH.recovery=true;
 const SB_URL='https://soipvmsxuxodeyfvheqq.supabase.co',SB_KEY='sb_publishable_0IdsJvs4cV0ZgvLnNiBV5g_xioli8ES';
 function needLogin(what){toast('Sign in to '+what);go({view:'account'},true);}
 async function loadCloud(){if(!AUTH.user||!AUTH.sb)return;const [w,l]=await Promise.all([AUTH.sb.from('saved_words').select('word').order('created_at'),AUTH.sb.from('saved_lessons').select('lesson_key').order('created_at',{ascending:false})]);if(!w.error)fav=w.data.map(r=>r.word);if(!l.error)savedL=l.data.map(r=>r.lesson_key);
@@ -550,7 +551,7 @@ document.addEventListener('click',e=>{
  else if(d.callcopy!==undefined)callCopy();
  else if(d.callstart!==undefined)callStart();
 });
-function fromHash(){const h=location.hash.slice(1);let m;if((m=h.match(/^lesson-(\d+)$/))&&LS[+m[1]])Object.assign(st,{view:'lesson',id:+m[1]});else if(h==='words')st.view='words';else if(h==='account')st.view='account';else if((m=h.match(/^cat-(\d)$/))&&CAT[+m[1]])Object.assign(st,{view:'list',cat:+m[1]});else if(h==='lessons')Object.assign(st,{view:'list',cat:-1});else Object.assign(st,{view:'home'});}
+function fromHash(){const h=location.hash.slice(1);let m;if(AUTH.recovery||/access_token=|error_description=/.test(h)){st.view='account';return;}if((m=h.match(/^lesson-(\d+)$/))&&LS[+m[1]])Object.assign(st,{view:'lesson',id:+m[1]});else if(h==='words')st.view='words';else if(h==='account')st.view='account';else if((m=h.match(/^cat-(\d)$/))&&CAT[+m[1]])Object.assign(st,{view:'list',cat:+m[1]});else if(h==='lessons')Object.assign(st,{view:'list',cat:-1});else Object.assign(st,{view:'home'});}
 window.addEventListener('hashchange',()=>{hush();if(CALL.api){try{CALL.api.dispose();}catch(e){}CALL.api=null;}CALL.open=false;st.playing=false;fromHash();render();});
 fromHash();render();
 
