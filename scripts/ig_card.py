@@ -94,7 +94,7 @@ def caption(L, v):
         Meaning: {v['def']}.
         Example: "{ex}"
 
-        Learn it in today's lesson, "{L['t']}", free on englii (link in bio).
+        Learn it in today's lesson, "{L['t']}", free on englii (link in bio @englii.app).
 
         Save this post and try to use "{v['w']}" in a sentence in the comments!
 
