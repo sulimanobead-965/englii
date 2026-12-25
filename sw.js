@@ -1,5 +1,6 @@
 // englii service worker: works offline, always prefers the newest version online.
-const CACHE = 'englii-v26';
+const CACHE = 'englii-v27';
+const IMG = 'englii-img-1';
 const SHELL = ['/', '/index.html', '/style.css', '/content.js', '/art.js', '/app.js', '/banner.jpg', '/manifest.webmanifest', '/icon-192.png', '/icon-512.png', '/favicon-32.png', '/cat-success.png', '/cat-finance.png', '/cat-cultures.png', '/cat-coffee.png','/cat-news.png','/cat-ai.png','/home-banner.jpg'];
 
 self.addEventListener('install', e => {
@@ -8,7 +9,7 @@ self.addEventListener('install', e => {
 
 self.addEventListener('activate', e => {
   e.waitUntil(
-    caches.keys().then(keys => Promise.all(keys.filter(k => k !== CACHE).map(k => caches.delete(k))))
+    caches.keys().then(keys => Promise.all(keys.filter(k => k !== CACHE && k !== IMG).map(k => caches.delete(k))))
       .then(() => self.clients.claim())
   );
 });
@@ -20,7 +21,17 @@ self.addEventListener('fetch', e => {
   const isFont = url.hostname === 'fonts.googleapis.com' || url.hostname === 'fonts.gstatic.com';
   if (url.origin !== self.location.origin && !isFont) return;
   if (url.pathname.startsWith('/api/')) return;
-  // Network first, fall back to the saved copy when offline.
+  // Pictures, fonts and the sign-in library rarely change: use the saved copy first.
+  const p = url.pathname;
+  const stable = isFont || p.startsWith('/img/') || p.startsWith('/vendor/') || /\.(png|jpe?g|webp|svg|woff2?)$/.test(p);
+  if (stable) {
+    e.respondWith(caches.match(req).then(hit => hit || fetch(req).then(res => {
+      if (res && (res.ok || res.type === 'opaque')) { const copy = res.clone(); caches.open(IMG).then(c => c.put(req, copy)); }
+      return res;
+    })));
+    return;
+  }
+  // Pages and code: network first, fall back to the saved copy when offline.
   e.respondWith(
     fetch(req).then(res => {
       if (res && (res.ok || res.type === 'opaque')) {

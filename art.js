@@ -69,7 +69,11 @@ const ART = {
   "The Science of Brewing a Better Cup": ['dripper', 'cup']
 };
 function cover(L, i) {
-  if (L.img) return `<img src="${L.img}" alt="" loading="lazy" style="display:block;width:100%;height:100%;object-fit:cover">`;
+  if (L.img) {
+    const big = typeof i === 'string' && i.charAt(0) === 'p';
+    const src = big ? L.img : (L.thumb || L.img.replace('/img/lessons/', '/img/lessons/t/'));
+    return `<img src="${src}" alt="" ${big ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async" width="${big ? 960 : 480}" height="${big ? 720 : 360}" style="display:block;width:100%;height:100%;object-fit:cover">`;
+  }
   const p = PAL[L.c] || PAL[0];
   const m = (L.a || ART[L.t] || CAT_DEFAULT[L.c] || ['globe']).filter(k => MOTIFS[k]).slice(0, 2);
   const id = 'g' + i;
