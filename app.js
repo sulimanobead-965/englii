@@ -398,7 +398,7 @@ function say(w){try{const s=window.speechSynthesis;if(!s)return;s.cancel();const
 function hush(){try{window.speechSynthesis&&window.speechSynthesis.cancel();}catch(e){}}
 function key(w){const c=w.toLowerCase().replace(/[^a-z'-]/g,'').replace(/^['-]+|['-]+$/g,'').replace(/'s$/,'');return V[c]?c:F[c];}
 function tog(k){if(!AUTH.user){needLogin('save words');return;}const on=fav.includes(k);fav=on?fav.filter(x=>x!==k):[...fav,k];render();cloudWord(k,!on);}
-function go(s,top){hush();Object.assign(st,{playing:false},s);const h=st.view==='lesson'?'lesson-'+st.id:st.view==='words'?'words':st.view==='account'?'account':st.view==='home'?'':(st.cat>=0?'cat-'+st.cat:'lessons');if(h)location.hash=h;else history.replaceState(null,'',location.pathname+location.search);render();if(top)window.scrollTo(0,0);}
+function go(s,top){hush();Object.assign(st,{playing:false},s);const h=st.view==='lesson'?'lesson-'+st.id:st.view==='quiz'?'quiz-'+st.id:st.view==='words'?'words':st.view==='account'?'account':st.view==='home'?'':(st.cat>=0?'cat-'+st.cat:'lessons');if(h)location.hash=h;else history.replaceState(null,'',location.pathname+location.search);render();if(top)window.scrollTo(0,0);}
 function play(){const s=window.speechSynthesis;if(!s)return;s.cancel();if(st.playing){st.playing=false;render();return;}const L=LS[st.id];const u=new SpeechSynthesisUtterance(L.t+'. '+L.p.join(' '));u.lang='en-US';u.rate=0.9;u.onend=()=>{st.playing=false;render();};st.playing=true;render();s.speak(u);}
 
 const LINK_RE=/^([^a-z0-9]*)((?:[a-z0-9-]+\.)+(?:app|com|io|net))([^a-z0-9]*)$/i;
@@ -446,6 +446,7 @@ function viewLesson(){
  ${L.ex&&L.ex.length?`<section class="box ex">${exHead(3,'Practice Problems','Solve each problem on paper, then tap “Show answer” to check your work.')}${L.ex.map((p,i)=>`<div class="pb"><div class="q"><span>${i+1}.</span><div>${toks(p.q)}</div></div><details class="ans"><summary>Show answer</summary><div>${p.a.split('\n').map(s=>`<p>${esc(s)}</p>`).join('')}</div></details></div>`).join('')}</section>`:''}
  <section class="box ex">${exHead(L.ex&&L.ex.length?4:3,'Discussion','Have a discussion based on the following questions.')}${qs(L.q)}</section>
  <section class="box ex">${exHead(L.ex&&L.ex.length?5:4,'Further Discussion','Have a discussion based on the following questions.')}${qs(L.f)}</section>
+ <section class="box quizcta"><div><div class="exn">Check yourself</div><h2 class="qz-h">Take the lesson quiz</h2><p class="sub">Short questions on the words and the article. About 3 minutes.</p></div><button type="button" class="call-b go" data-quiz>Start quiz</button></section>
  <section class="src"><div class="srct">Source</div><p>${esc(L.src||'An original learning text based on general, publicly known information.')}</p></section>
  <h2 class="rh">Related Lessons</h2><div class="grid">${rel.map(i=>card(i,true)).join('')}</div>`;
 }
@@ -519,12 +520,48 @@ function initAuth(){if(!window.supabase||!window.supabase.createClient){AUTH.rea
  AUTH.sb.auth.onAuthStateChange((ev,session)=>{if(ev==='PASSWORD_RECOVERY'){AUTH.recovery=true;setTimeout(()=>go({view:'account'},true),0);}const was=AUTH.user&&AUTH.user.id;AUTH.user=session?session.user:null;AUTH.ready=true;acctLabel();if(AUTH.user&&AUTH.user.id!==was){loadCloud();if(ev==='SIGNED_IN'&&st.view==='account'&&!AUTH.recovery)go({view:'words'},true);}else if(!AUTH.user){fav=[];savedL=[];render();}else render();});}
 window.addEventListener('load',initAuth);
 document.addEventListener('submit',async e=>{if(e.target.id==='loginf'){e.preventDefault();const v=document.getElementById('loginemail').value.trim(),p=document.getElementById('loginpass').value;if(v&&p)doLogin(v,p);}else if(e.target.id==='newpassf'){e.preventDefault();const p=document.getElementById('newpass').value;const {error}=await AUTH.sb.auth.updateUser({password:p});const s=document.getElementById('loginstatus');if(error){if(s)s.textContent='Sorry: '+error.message;}else{AUTH.recovery=false;toast('Password saved');go({view:'words'},true);}}});
+let QZ=null;
+const shuf=x=>{const a=x.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;};
+function pool(ex,n){return shuf(Object.keys(V).filter(k=>!ex.includes(k)&&V[k][3])).slice(0,n);}
+function quizNew(id){const L=LS[id],ws=L.v.filter(k=>V[k]&&V[k][3]),qs=[];
+ ws.forEach((k,i)=>{const e=V[k];const t=i%3;
+  if(t===1&&e[4]&&e[4][0]!==undefined){const opts=shuf([k,...shuf(ws.filter(x=>x!==k)).slice(0,2),...pool(ws,1)]).slice(0,4);if(!opts.includes(k))opts[0]=k;qs.push({type:'fill',word:k,before:e[4][0],after:e[4][1],opts:shuf(opts)});}
+  else if(t===2){const opts=shuf([k,...shuf(ws.filter(x=>x!==k)).slice(0,2),...pool(ws,1)]);qs.push({type:'listen',word:k,opts});}
+  else{const opts=shuf([e[3],...pool(ws,3).map(x=>V[x][3])]);qs.push({type:'def',word:k,opts,answer:e[3]});}});
+ if(ws.length>=3){const m=ws.slice(0,5);qs.push({type:'match',words:shuf(m),defs:shuf(m),sel:null,done:[],miss:0});}
+ const P=L.p;if(P.length>=4){const idx=[0,Math.floor(P.length/3),Math.floor(2*P.length/3),P.length-1];const items=idx.map(i=>P[i].split(/(?<=[.!?])\s+/)[0]);let cur=shuf(items.map((_,i)=>i));if(cur.every((v,i)=>v===i))cur=[1,0,2,3];qs.push({type:'order',items,cur,checked:false});}
+ QZ={id,qs,i:0,picked:null,score:0,wrong:[],done:false,saved:false};}
+function qAns(q){return q.type==='def'?q.answer:q.word;}
+function quizPick(v){const q=QZ.qs[QZ.i];if(QZ.picked!==null)return;QZ.picked=v;if(v===qAns(q))QZ.score++;else QZ.wrong.push(q.word);render();}
+function quizNext(){QZ.i++;QZ.picked=null;if(QZ.i>=QZ.qs.length){QZ.done=true;quizSave();}render();window.scrollTo(0,0);}
+function matchTap(kind,k){const q=QZ.qs[QZ.i];if(q.done.includes(k))return;if(kind==='w'){q.sel=k;q.bad=null;}else if(q.sel){if(q.sel===k){q.done.push(k);q.sel=null;if(q.done.length===q.words.length){QZ.picked='ok';if(!q.miss)QZ.score++;}}else{q.miss++;q.bad=k;if(!QZ.wrong.includes(q.sel))QZ.wrong.push(q.sel);q.sel=null;}}render();}
+function orderMove(i,d){const q=QZ.qs[QZ.i];if(q.checked)return;const j=i+d;if(j<0||j>=q.cur.length)return;[q.cur[i],q.cur[j]]=[q.cur[j],q.cur[i]];render();}
+function orderCheck(){const q=QZ.qs[QZ.i];q.checked=true;const ok=q.cur.every((v,i)=>v===i);QZ.picked=ok?'ok':'bad';if(ok)QZ.score++;render();}
+async function quizSave(){if(QZ.saved||!AUTH.user||!AUTH.sb)return;QZ.saved=true;await AUTH.sb.from('quiz_results').insert({lesson_key:LS[QZ.id].t,score:QZ.score,total:QZ.qs.length});const add=[...new Set(QZ.wrong)].filter(k=>V[k]&&!fav.includes(k));if(add.length){fav=fav.concat(add);await AUTH.sb.from('saved_words').upsert(add.map(word=>({word})),{onConflict:'user_id,word',ignoreDuplicates:true});render();}}
+function viewQuiz(){if(!QZ||QZ.id!==st.id)quizNew(st.id);const L=LS[st.id],n=QZ.qs.length;
+ const top=`<div class="qz-top"><button type="button" class="call-x" data-quizexit aria-label="Close quiz">${'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>'}</button><div class="qz-bar"><div style="width:${Math.round((QZ.done?n:QZ.i)/n*100)}%"></div></div><span class="qz-n">${Math.min(QZ.i+1,n)} / ${n}</span></div>`;
+ if(QZ.done){const uniq=[...new Set(QZ.wrong)].filter(k=>V[k]);const pct=Math.round(QZ.score/n*100);
+  return `<section class="box qz">${top}<div class="exn">Quiz complete</div><h1 class="qz-q">${pct>=80?'Excellent work!':pct>=50?'Good effort!':'Keep practising!'}</h1><div class="qz-res"><div class="qz-ring" style="background:conic-gradient(#1f7a45 0 ${pct}%,#e3e9f2 ${pct}% 100%)"><span>${QZ.score}/${n}</span></div><div><b>${esc(L.t)}</b><p class="sub">${AUTH.user?'Your result is saved to your account.':'Sign in to save your results and practise words.'}</p></div></div>
+  ${uniq.length?`<div class="qz-wr"><div class="exn">Words to practise${AUTH.user?' · added to My Words':''}</div>${uniq.map(k=>`<div class="qz-wrow"><b>${k}</b><span>${esc(V[k][3])}</span></div>`).join('')}</div>`:''}
+  <div class="call-btns"><button type="button" class="call-b ghost" data-quizagain>Try again</button><button type="button" class="call-b go" data-open="${st.id}">Back to the lesson</button>${AUTH.user?'':'<button type="button" class="call-b ghost" data-account>Sign in</button>'}</div></section>`;}
+ const q=QZ.qs[QZ.i],ans=qAns(q),p=QZ.picked;
+ const optBtn=(v,label)=>{let c='qz-o';if(p!==null){if(v===ans)c+=' ok';else if(v===p)c+=' bad';}return `<button type="button" class="${c}" data-qpick="${esc(v)}" ${p!==null?'aria-disabled="true"':''}><span>${esc(label)}</span>${p!==null&&v===ans?'<em>Correct</em>':p!==null&&v===p?'<em>Your answer</em>':''}</button>`;};
+ let body='',kick='',h='';
+ if(q.type==='def'){kick='Vocabulary · definition';h='Choose the correct definition.';body=`<div class="qz-card"><div class="qz-word">${q.word}</div><div class="qz-ipa">${V[q.word][0]} · ${POS[V[q.word][1]]||V[q.word][1]}</div><button type="button" class="call-b ghost sm" data-say="${q.word}">Listen</button></div><div class="qz-opts">${q.opts.map(o=>optBtn(o,o)).join('')}</div>`;}
+ else if(q.type==='fill'){kick='Vocabulary · fill in the blank';h='Choose the word that completes the sentence.';body=`<div class="qz-card qz-sent">${esc(q.before)}<span class="qz-blank${p!==null?' on':''}">${p!==null?q.word:'&nbsp;'}</span>${esc(q.after)}</div><div class="qz-opts g2">${q.opts.map(o=>optBtn(o,o)).join('')}</div>`;}
+ else if(q.type==='listen'){kick='Vocabulary · listening';h='Listen and choose the word you hear.';body=`<div class="qz-play"><button type="button" class="qz-big" data-say="${q.word}" aria-label="Play the word"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5L6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg></button><span class="sub">Tap to listen</span></div><div class="qz-opts">${q.opts.map(o=>optBtn(o,o)).join('')}</div>`;}
+ else if(q.type==='match'){kick='Vocabulary · matching';h='Tap a word, then tap its definition.';body=`<div class="qz-match"><div class="qz-col">${q.words.map(k=>`<button type="button" class="qz-m${q.done.includes(k)?' ok':q.sel===k?' sel':''}" data-qm="w:${k}">${k}</button>`).join('')}</div><div class="qz-col">${q.defs.map(k=>`<button type="button" class="qz-m d${q.done.includes(k)?' ok':q.bad===k?' bad':''}" data-qm="d:${k}">${esc(V[k][3])}</button>`).join('')}</div></div><p class="sub">${q.done.length} of ${q.words.length} matched.</p>`;}
+ else if(q.type==='order'){kick='Article · order the events';h='Put these sentences in the order they appear in the article.';body=`<div class="qz-ord">${q.cur.map((v,i)=>`<div class="qz-oi${q.checked?(v===i?' ok':' bad'):''}"><span class="qz-num">${i+1}</span><span class="qz-ot">${esc(q.items[v])}</span>${q.checked?'':`<span class="qz-mv"><button type="button" data-qup="${i}" aria-label="Move up" ${i===0?'disabled':''}>▲</button><button type="button" data-qdown="${i}" aria-label="Move down" ${i===q.cur.length-1?'disabled':''}>▼</button></span>`}</div>`).join('')}</div>${q.checked&&QZ.picked==='bad'?`<p class="sub">Correct order:</p><ol class="qz-key">${q.items.map(t=>`<li>${esc(t)}</li>`).join('')}</ol>`:''}`;}
+ let fb='';if(p!==null&&q.type!=='match'&&q.type!=='order'){const ok=p===ans;fb=`<div class="qz-fb ${ok?'ok':'bad'}">${ok?'Correct! ':'Not quite. '}<b>${q.word}</b>: ${esc(V[q.word][3])}</div>`;}
+ if(q.type==='order'&&q.checked)fb=`<div class="qz-fb ${QZ.picked==='ok'?'ok':'bad'}">${QZ.picked==='ok'?'Correct! That is the right order.':'Not quite. Look at the correct order above.'}</div>`;
+ const cta=q.type==='order'&&!q.checked?`<button type="button" class="call-b go wide" data-qcheck>Check</button>`:p!==null?`<button type="button" class="call-b go wide" data-qnext>${QZ.i===n-1?'See my result':'Next question'}</button>`:'';
+ return `<section class="box qz">${top}<div class="exn">${kick}</div><h1 class="qz-q">${h}</h1>${body}${fb}${cta}</section>`;}
 function render(){
  const tabs=[['All Lessons',-1]].concat(CAT.map((c,i)=>[c[0],i])).map(([n,i])=>{const on=(st.view==='list'&&i===st.cat)||(st.view==='lesson'&&i===LS[st.id].c);return `<button type="button" class="tab${on?' on':''}" data-cat="${i}">${n}</button>`;}).join('');
  document.getElementById('tabs').innerHTML=tabs;
  document.getElementById('favc').textContent=fav.length;
  document.body.classList.toggle('is-home',st.view==='home');
- document.getElementById('main').innerHTML=st.view==='home'?viewHome():st.view==='lesson'?viewLesson():st.view==='words'?viewWords():st.view==='account'?viewAccount():viewList();
+ document.getElementById('main').innerHTML=st.view==='home'?viewHome():st.view==='lesson'?viewLesson():st.view==='words'?viewWords():st.view==='account'?viewAccount():st.view==='quiz'?viewQuiz():viewList();
 }
 document.addEventListener('click',e=>{
  const b=e.target.closest('button');if(!b)return;const d=b.dataset;
@@ -539,6 +576,15 @@ document.addEventListener('click',e=>{
  else if(d.play!==undefined)play();
  else if(d.share!==undefined)shareLesson();
  else if(d.copy!==undefined)copyLesson();
+ else if(d.quiz!==undefined){quizNew(st.id);go({view:'quiz'},true);}
+ else if(d.quizexit!==undefined)go({view:'lesson'},true);
+ else if(d.quizagain!==undefined){quizNew(st.id);render();window.scrollTo(0,0);}
+ else if(d.qpick!==undefined)quizPick(d.qpick);
+ else if(d.qnext!==undefined)quizNext();
+ else if(d.qcheck!==undefined)orderCheck();
+ else if(d.qup!==undefined)orderMove(+d.qup,-1);
+ else if(d.qdown!==undefined)orderMove(+d.qdown,1);
+ else if(d.qm!==undefined){const [t,...r]=d.qm.split(':');matchTap(t,r.join(':'));}
  else if(d.savelesson!==undefined)togLesson();
  else if(d.account!==undefined)go({view:'account'},true);
  else if(d.authmode!==undefined){AUTH.mode=d.authmode;render();}
@@ -551,7 +597,7 @@ document.addEventListener('click',e=>{
  else if(d.callcopy!==undefined)callCopy();
  else if(d.callstart!==undefined)callStart();
 });
-function fromHash(){const h=location.hash.slice(1);let m;if(AUTH.recovery||/access_token=|error_description=/.test(h)){st.view='account';return;}if((m=h.match(/^lesson-(\d+)$/))&&LS[+m[1]])Object.assign(st,{view:'lesson',id:+m[1]});else if(h==='words')st.view='words';else if(h==='account')st.view='account';else if((m=h.match(/^cat-(\d)$/))&&CAT[+m[1]])Object.assign(st,{view:'list',cat:+m[1]});else if(h==='lessons')Object.assign(st,{view:'list',cat:-1});else Object.assign(st,{view:'home'});}
+function fromHash(){const h=location.hash.slice(1);let m;if(AUTH.recovery||/access_token=|error_description=/.test(h)){st.view='account';return;}if((m=h.match(/^lesson-(\d+)$/))&&LS[+m[1]])Object.assign(st,{view:'lesson',id:+m[1]});else if((m=h.match(/^quiz-(\d+)$/))&&LS[+m[1]]){Object.assign(st,{view:'quiz',id:+m[1]});if(!QZ||QZ.id!==+m[1])quizNew(+m[1]);}else if(h==='words')st.view='words';else if(h==='account')st.view='account';else if((m=h.match(/^cat-(\d)$/))&&CAT[+m[1]])Object.assign(st,{view:'list',cat:+m[1]});else if(h==='lessons')Object.assign(st,{view:'list',cat:-1});else Object.assign(st,{view:'home'});}
 window.addEventListener('hashchange',()=>{hush();if(CALL.api){try{CALL.api.dispose();}catch(e){}CALL.api=null;}CALL.open=false;st.playing=false;fromHash();render();});
 fromHash();render();
 
