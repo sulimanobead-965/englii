@@ -20,6 +20,7 @@ def page(slug, title, desc, body, script=''):
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap">
 <link rel="stylesheet" href="/style.css">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7007957380951568" crossorigin="anonymous"></script>
 </head>
 <body class="static">
 <header class="top"><div class="bar"><a class="brand" href="/" aria-label="englii home"><img class="logo" src="/icon-192-v2.png" alt="" width="34" height="34"><span class="bn">englii</span></a><a class="sp-back" href="/">Back to lessons</a></div></header>
