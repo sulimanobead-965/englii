@@ -74,3 +74,8 @@ The example sentence is shown as before + **word** + after.
 Every lesson card shows a drawn cover made from 1–2 motifs defined in `art.js`. Pick the motifs that best fit the topic:
 `newspaper, robot, chip, satellite, sun, cup, beans, box, chair, gear, car, jar, coins, bank, chart, house, teapot, glass, bubbles, globe, dallah, tent, tablet, book, scales, ship, scroll, quill, goat, finjan, mountain, espresso, dripper`.
 If none fits well, a new motif may be added to `MOTIFS` in `art.js` (simple flat SVG drawn in a 120×120 box, using the palette `p.a`, `p.d`, `p.l`). Never use logos, brand marks or real people.
+
+## Instagram "Word of the day" (every two days)
+- `python3 scripts/ig_card.py` makes `ig/<date>-<word>.jpg` (1080×1350) and `ig/<date>-<word>.txt` (caption) from the newest lesson that has a photo, skipping words already in `ig/posted.json`.
+- After the owner approves a post: commit the image to `ig/` (so it has a public URL on englii.vercel.app), publish, then run `python3 scripts/ig_card.py --word <word> --record` and commit `ig/posted.json`.
+- Never post without the owner's explicit approval in that session. English only, no politics, no religion.
