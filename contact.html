@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Contact — englii</title>
+<meta name="description" content="Contact englii: send a message, email info@englii.app, or reach us on WhatsApp or Instagram.">
+<meta name="theme-color" content="#1e3a8a">
+<link rel="canonical" href="https://englii.app/contact">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32-v2.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon-v2.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body class="static">
+<header class="top"><div class="bar"><a class="brand" href="/" aria-label="englii home"><img class="logo" src="/icon-192-v2.png" alt="" width="34" height="34"><span class="bn">englii</span></a><a class="sp-back" href="/">Back to lessons</a></div></header>
+<main class="wrap sp">
+
+<h1>Contact us</h1>
+<p>Questions, ideas for new lessons, or a problem with the site? Send us a message and we will reply by email.</p>
+<form id="cform" class="sp-form" novalidate>
+<label>Your name<input name="name" maxlength="80" autocomplete="name"></label>
+<label>Your email<input name="email" type="email" maxlength="120" required autocomplete="email" inputmode="email"></label>
+<label>Message<textarea name="message" rows="6" maxlength="4000" required></textarea></label>
+<input name="website" class="mbox-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+<p class="mbox-st" role="status" aria-live="polite"></p>
+<button type="submit" class="mbox-send">Send</button>
+</form>
+<h2>Other ways to reach us</h2>
+<ul>
+<li>Email: <a href="mailto:info@englii.app">info@englii.app</a></li>
+<li>WhatsApp: <a href="https://wa.me/96597815582" rel="noopener">message us on WhatsApp</a></li>
+<li>Instagram: <a href="https://www.instagram.com/englii.app/" rel="noopener">@englii.app</a></li>
+</ul>
+
+</main>
+<footer class="foot"><div class="wrap"><p class="ft-copy">© 2026 englii. All rights reserved.</p><div class="ft-soc"><a id="wa" class="soc soc-wa" href="https://wa.me/96597815582" target="_blank" rel="noopener" aria-label="Message us on WhatsApp"><svg width="24" height="24" viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3.2C8.9 3.2 3.2 8.9 3.2 15.9c0 2.4.7 4.7 1.9 6.7L3.1 28.8l6.4-2c1.9 1 4.1 1.6 6.5 1.6 7.1 0 12.8-5.7 12.8-12.7S23.1 3.2 16 3.2zm0 23c-2.1 0-4.1-.6-5.8-1.7l-.4-.2-3.8 1.2 1.2-3.7-.3-.4c-1.2-1.8-1.9-3.8-1.9-6 0-5.8 4.8-10.5 10.7-10.5s10.7 4.7 10.7 10.5S21.9 26.2 16 26.2z"/><path fill="currentColor" d="M21.9 18.6c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.3-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6-.1-.2-.7-1.7-1-2.3-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.7s1.2 3.1 1.3 3.3c.2.2 2.3 3.5 5.5 4.9.8.3 1.4.5 1.9.7.8.2 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg></a><a id="ig" class="soc soc-ig" href="https://www.instagram.com/englii.app/" target="_blank" rel="noopener" aria-label="Follow us on Instagram"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.1" fill="currentColor" stroke="none"/></svg></a></div>
+<nav class="ft-links" aria-label="Site information"><a href="/about">About</a><a href="/privacy">Privacy</a><a href="/contact">Contact</a></nav></div></footer>
+<script>
+(function(){var f=document.getElementById('cform'),st=f.querySelector('.mbox-st'),b=f.querySelector('.mbox-send');
+function say(t,c){st.textContent=t;st.className='mbox-st'+(c?' '+c:'');}
+f.addEventListener('submit',function(e){e.preventDefault();
+var em=f.elements.email.value.trim(),msg=f.elements.message.value.trim();
+if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(em)){say('Please enter a valid email.','err');f.elements.email.focus();return;}
+if(msg.length<2){say('Please write a message.','err');f.elements.message.focus();return;}
+b.disabled=true;say('Sending…');
+fetch('/api/contact',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:f.elements.name.value,email:em,message:msg,website:f.elements.website.value})})
+.then(function(r){if(!r.ok)throw 0;say('Thank you! Your message was sent.','ok');f.reset();})
+.catch(function(){st.className='mbox-st err';st.innerHTML='Sorry, it could not be sent. Please email <a href="mailto:info@englii.app">info@englii.app</a>.';})
+.then(function(){b.disabled=false;});});})();
+</script>
+</body>
+</html>

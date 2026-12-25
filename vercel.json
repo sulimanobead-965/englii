@@ -40,5 +40,6 @@
    "destination": "https://englii.app/:path*",
    "permanent": true
   }
- ]
+ ],
+ "cleanUrls": true
 }
