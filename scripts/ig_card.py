@@ -118,15 +118,6 @@ def card(L, v, path):
     definition = v['def'][0].upper() + v['def'][1:] + '.'
     ex = f"{v['ex'][0]}{word}{v['ex'][1]}" if v['ex'] else ''
 
-    # header
-    icon = os.path.join(ROOT, 'scripts', 'brand', 'icon.png')
-    if os.path.exists(icon):
-        im.paste(Image.open(icon).convert('RGB').resize((92, 88), Image.LANCZOS), (70, 60))
-    d.text((176, 70), 'englii', font=font('Inter-ExtraBold.otf', 40), fill=INK)
-    d.text((176, 120), 'Word of the day', font=font('Inter-SemiBold.otf', 26), fill=VIOLET)
-    d.ellipse((W - 116, 98, W - 92, 122), fill=(52, 211, 153))
-    d.line((70, 180, W - 70, 180), fill=(236, 233, 250), width=3)
-
     # measure text blocks
     qf, df, ef = font('Inter-SemiBold.otf', 40), font('Inter-SemiBold.otf', 38), font('Inter-SemiBold.otf', 34)
     wf = font('Inter-ExtraBold.otf', 54)
@@ -138,19 +129,20 @@ def card(L, v, path):
     q_h = int(qf.size * 1.35) * len(q_lines) + 56
     d_h = 110 + 52 * len(d_lines) + 30
     e_h = (int(ef.size * 1.35) * len(e_lines) + 56) if e_lines else 0
-    top, bottom, gap = 230, 1240, 40
-    free = bottom - top - q_h - d_h - e_h - gap * (3 if e_lines else 2)
-    photo_h = min(330, free - 34) if L['img'] else 0
+    top, bottom, gap = 90, 1260, 40
+    fixed = q_h + d_h + e_h + gap * (2 if e_lines else 1)
+    free = bottom - top - fixed - gap
+    photo_h = min(440, free - 34) if L['img'] else 0
     if photo_h < 160:
         photo_h = 0
-
-    y = top
+    used = fixed + (photo_h + 34 if photo_h else 0)
+    y = top + max(0, (bottom - top - used) // 2)
     gbubble(im, W - 80 - 580, y, 580, q_lines, qf, [SKY, TEAL], True); y += q_h + gap
     if photo_h:
         src = os.path.join(ROOT, L['img'].lstrip('/'))
-        ph = ImageOps.fit(ImageOps.exif_transpose(Image.open(src)).convert('RGB'), (560, photo_h), Image.LANCZOS)
-        soft_shadow(im, (80, y, 640, y + photo_h), 40)
-        im.paste(ph, (80, y), rmask((560, photo_h), 40)); y += photo_h + 34
+        ph = ImageOps.fit(ImageOps.exif_transpose(Image.open(src)).convert('RGB'), (680, photo_h), Image.LANCZOS)
+        soft_shadow(im, (80, y, 760, y + photo_h), 40)
+        im.paste(ph, (80, y), rmask((680, photo_h), 40)); y += photo_h + 34
     d = ImageDraw.Draw(im)
     x0, w0 = 80, 880
     soft_shadow(im, (x0, y, x0 + w0, y + d_h), 40)
@@ -167,9 +159,6 @@ def card(L, v, path):
     y += d_h + gap
     if e_lines:
         gbubble(im, W - 80 - 720, y, 720, e_lines, ef, [MAGENTA, PINK, CORAL], True)
-    d = ImageDraw.Draw(im)
-    d.text((80, 1270), 'englii.vercel.app', font=font('Inter-SemiBold.otf', 30), fill=INDIGO)
-    d.text((W - 80, 1270), '@englii.app', font=font('Inter-SemiBold.otf', 30), fill=MAGENTA, anchor='ra')
     im.convert('RGB').save(path, quality=92)
 
 
