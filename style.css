@@ -245,8 +245,10 @@ body.is-home .wa svg{width:26px;height:26px}
 
 .ft-about{margin:0}.ft-copy{margin:0;font-weight:600;color:#3b4456;text-align:center}
 .ft-soc{display:flex;justify-content:center;gap:14px;margin-top:12px}
-.soc{width:48px;height:48px;border-radius:24px;display:grid;place-items:center;color:#fff;transition:transform .15s}
-.soc:hover{transform:scale(1.06)}.soc-wa{background:#25d366}.soc-ig{background:radial-gradient(circle at 30% 107%,#fdf497 0%,#fd5949 45%,#d6249f 60%,#285AEB 90%)}
+.soc{width:50px;height:50px;border-radius:50%;display:grid;place-items:center;color:#a3acc0;background:transparent;box-shadow:inset 5px 5px 10px rgba(30,58,138,.14),inset -5px -5px 10px #ffffff;transition:transform .15s,color .15s}
+.soc svg{filter:drop-shadow(0 1px 0 #fff)}
+.soc:hover{color:#7d88a3}
+.soc:active{transform:scale(.95)}
 @media (prefers-reduced-motion:reduce){.soc{transition:none}}
 body.is-home .foot{background:transparent;border-top:0}
 .av{width:84px;height:84px;border-radius:42px;object-fit:cover;background:#e8eef8;color:#1e3a8a;display:grid;place-items:center;font-size:32px;font-weight:800;flex:none}
