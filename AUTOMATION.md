@@ -16,6 +16,14 @@ The site is static: `index.html`, `style.css`, `app.js` (built-in lessons, dicti
   sanctions or diplomatic relations — above all anything political about Kuwait or any Arab country. Do not mention
   rulers or political figures even in passing; a lesson about a celebration covers its customs only.
 - Also avoid crime, religious debates, medical advice and investment advice.
+- OWNER'S CONTENT RULES (firm, apply to lessons, quizzes, photos, image prompts and Instagram):
+  - No lessons about Christmas or any religious holiday, and nothing about religions, faiths or beliefs.
+  - No lessons about singers, music stars or pop/entertainment celebrities.
+  - Never mention Israel or Iran, and never write anything that touches either of them negatively.
+  - Nothing that could break laws against antisemitism or against insulting religions and beliefs.
+  - No women's fashion topics.
+  - Photos and image prompts: no women in revealing or immodest clothing; prefer objects, places, hands
+    or modestly dressed people.
 - Run `node scripts/validate.js` and fix every error before committing.
 
 ## Categories (`c`) and levels (`l`)

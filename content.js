@@ -2269,8 +2269,8 @@ const EXTRA = {
       "الظهور الأول",
       "the first time a person or company appears or performs in public or in a new place",
       [
-        "The young singer made her ",
-        " on a small stage in her home town."
+        "The young chef made her ",
+        " at a small café in her home town."
       ]
     ],
     "outlet": [
@@ -2289,7 +2289,7 @@ const EXTRA = {
       "المتجر الرئيسي",
       "the biggest or most important shop of a company, used to show off its brand",
       [
-        "The fashion brand opened a huge ",
+        "The coffee brand opened a huge ",
         " on the city's main street."
       ]
     ],
@@ -3083,6 +3083,7 @@ const EXTRA = {
         "house",
         "book"
       ],
+      "hide": true,
       "t": "Yalda Night: Pomegranates, Poems and Family",
       "src": "Based on information from The Canadian Encyclopedia and the Remitly culture blog.",
       "p": [
