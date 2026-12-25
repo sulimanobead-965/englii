@@ -470,25 +470,28 @@ function viewHome(){
  const CTINT=['#e3f6e8','#e1edfb','#fde5da','#f3ebe1','#dfe3fb','#ece2fb'];
  const tiles=CAT.map((c,i)=>{const n=LS.filter(L=>L.c===i).length;const t=TILE[i]||[c[0],'#eef2f7','#334'];return `<button type="button" class="ccard" data-cat="${i}" aria-label="${t[0]}, ${n} lessons"><span class="ccard-top" style="background:${CTINT[i]||'#eef2f7'}">${TILE_IMG[i]?`<img src="${TILE_IMG[i]}" alt="" width="92" height="92" draggable="false">`:`<span class="tile-ic" style="background:${t[1]};color:${t[2]}">${ICON['c'+i]}</span>`}</span><span class="ccard-b"><span class="ccard-n">${t[0]}</span><span class="ccard-c">${n} lessons</span></span></button>`;}).join('');
  const dots=CAT.map((c,i)=>`<span class="cdot${i?'':' on'}"></span>`).join('');
- const ti=newestIdx()[0],T=LS[ti];
+ const lat=newestIdx().slice(0,6);
+ const latest=lat.map((li,k)=>{const T=LS[li];return `<button type="button" class="today" data-open="${li}"><span class="today-pic">${cover(T,'today'+k)}</span><span class="today-b"><span class="today-k">${k?'New':"Today's lesson"} · ${(TILE[T.c]||CAT[T.c])[0]}</span><span class="today-t">${esc(T.t)}</span><span class="today-l">${LEV[T.l][0]}</span></span></button>`;}).join('');
+ const ldots=lat.map((x,k)=>`<span class="cdot${k?'':' on'}"></span>`).join('');
  return `<section class="home">
  <div class="home-top"><button type="button" class="round-btn" data-words aria-label="My Words">${ICON.starOn}${fav.length?`<span class="rb-n">${fav.length}</span>`:''}</button><button type="button" class="round-btn" data-all aria-label="All lessons"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg></button><button type="button" class="round-btn" data-account aria-label="${AUTH.user?'Account':'Sign in'}">${uAvatar()?`<img class="av-sm" src="${esc(uAvatar())}" alt="">`:'<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>'}</button></div>
  <div class="hs"><label class="sr-only" for="hsearch">Search lessons</label><span class="hs-ic">${IC_SEARCH}</span><input id="hsearch" class="hs-in" type="search" placeholder="Search ${LS.length} lessons" autocomplete="off" enterkeyhint="search"><div id="hres" class="hres" hidden></div></div>
  <div class="home-hero"><img class="home-banner" src="/home-logo.webp" alt="englii" width="608" height="640"><h1 class="sr-only">englii — learn English every day</h1></div>
- <button type="button" class="today" data-open="${ti}"><span class="today-pic">${cover(T,'today')}</span><span class="today-b"><span class="today-k">Today's lesson · ${(TILE[T.c]||CAT[T.c])[0]}</span><span class="today-t">${esc(T.t)}</span><span class="today-go">Start lesson <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span></button>
- <nav class="cat-row" aria-label="Categories">${tiles}</nav>
+ <nav class="les-row hrow" aria-label="Latest lessons">${latest}</nav>
+ <div class="cdots" aria-hidden="true">${ldots}</div>
+ <nav class="cat-row hrow" aria-label="Categories">${tiles}</nav>
  <div class="cdots" aria-hidden="true">${dots}</div>
  </section>`;
 }
 document.addEventListener('input',e=>{if(e.target.id==='hsearch')renderHits(e.target.value);});
 /* category row: mouse drag to scroll, dots follow */
 (()=>{let d=null,moved=false;
- document.addEventListener('pointerdown',e=>{const r=e.target.closest&&e.target.closest('.cat-row');moved=false;if(!r||e.pointerType!=='mouse')return;d={r,x:e.clientX,s:r.scrollLeft};r.classList.add('drag');});
+ document.addEventListener('pointerdown',e=>{const r=e.target.closest&&e.target.closest('.hrow');moved=false;if(!r||e.pointerType!=='mouse')return;d={r,x:e.clientX,s:r.scrollLeft};r.classList.add('drag');});
  document.addEventListener('pointermove',e=>{if(!d)return;const dx=e.clientX-d.x;if(Math.abs(dx)>5)moved=true;d.r.scrollLeft=d.s-dx;});
  const end=()=>{if(!d)return;d.r.classList.remove('drag');d=null;};
  document.addEventListener('pointerup',end);document.addEventListener('pointercancel',end);
- document.addEventListener('click',e=>{if(moved&&e.target.closest&&e.target.closest('.cat-row')){e.preventDefault();e.stopPropagation();moved=false;}},true);
- document.addEventListener('scroll',e=>{const r=e.target;if(!r.classList||!r.classList.contains('cat-row'))return;const c=r.querySelector('.ccard');if(!c)return;const step=c.offsetWidth+12;const max=r.scrollWidth-r.clientWidth;const n=r.children.length;let i=Math.round(r.scrollLeft/step);if(r.scrollLeft>=max-4)i=n-1;const ds=document.querySelectorAll('.cdot');ds.forEach((x,k)=>x.classList.toggle('on',k===i));},true);
+ document.addEventListener('click',e=>{if(moved&&e.target.closest&&e.target.closest('.hrow')){e.preventDefault();e.stopPropagation();moved=false;}},true);
+ document.addEventListener('scroll',e=>{const r=e.target;if(!r.classList||!r.classList.contains('hrow'))return;const c=r.firstElementChild;if(!c)return;const step=c.offsetWidth+12;const max=r.scrollWidth-r.clientWidth;const n=r.children.length;let i=Math.round(r.scrollLeft/step);if(r.scrollLeft>=max-4)i=n-1;const dd=r.nextElementSibling;if(!dd||!dd.classList.contains('cdots'))return;[...dd.children].forEach((x,k)=>x.classList.toggle('on',k===i));},true);
 })();
 function lessonUrl(){return location.origin+'/#lesson-'+st.id;}
 function toast(msg){let t=document.getElementById('toast');if(!t){t=document.createElement('div');t.id='toast';t.className='toast';t.setAttribute('role','status');document.body.appendChild(t);}t.textContent=msg;t.classList.add('on');clearTimeout(toast._t);toast._t=setTimeout(()=>t.classList.remove('on'),2200);}
