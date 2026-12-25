@@ -1,7 +1,7 @@
 // englii service worker: works offline, always prefers the newest version online.
-const CACHE = 'englii-v28';
+const CACHE = 'englii-v29';
 const IMG = 'englii-img-1';
-const SHELL = ['/', '/index.html', '/style.css', '/content.js', '/art.js', '/app.js', '/banner.jpg', '/manifest.webmanifest', '/icon-192.png', '/icon-512.png', '/favicon-32.png', '/cat-success.png', '/cat-finance.png', '/cat-cultures.png', '/cat-coffee.png','/cat-news.png','/cat-ai.png','/home-banner.jpg'];
+const SHELL = ['/', '/index.html', '/style.css', '/content.js', '/art.js', '/app.js', '/banner.jpg', '/manifest.webmanifest', '/icon-192.png', '/icon-512.png', '/favicon-32.png', '/cat-success.png', '/cat-finance.png', '/cat-cultures.png', '/cat-coffee.png','/cat-news.png','/cat-ai.png','/home-banner-v2.jpg'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));
