@@ -2402,6 +2402,296 @@ const EXTRA = {
         "Reading for ten minutes before bed is a good ",
         "."
       ]
+    ],
+    "coach": [
+      "/koʊtʃ/",
+      "n.",
+      "مُدرِّب",
+      "a person who trains a sports player or a team",
+      [
+        "Our football ",
+        " told us to run every morning."
+      ]
+    ],
+    "athlete": [
+      "/ˈæθ.liːt/",
+      "n.",
+      "رياضي",
+      "a person who is good at sports and trains to compete",
+      [
+        "The young ",
+        " won three races this year."
+      ]
+    ],
+    "logo": [
+      "/ˈloʊ.ɡoʊ/",
+      "n.",
+      "شعار (علامة الشركة)",
+      "a small picture or design that a company uses as its sign",
+      [
+        "You can see the bank's ",
+        " on every card."
+      ]
+    ],
+    "sole": [
+      "/soʊl/",
+      "n.",
+      "نعل (الحذاء)",
+      "the bottom part of a shoe that touches the ground",
+      [
+        "The ",
+        " of my old shoe has a small hole."
+      ]
+    ],
+    "employee": [
+      "/ɪmˈplɔɪ.iː/",
+      "n.",
+      "موظف",
+      "a person who works for a company and gets paid by it",
+      [
+        "Every new ",
+        " gets a short training on the first day."
+      ]
+    ],
+    "paperwork": [
+      "/ˈpeɪpəwɜːk/",
+      "n.",
+      "الأوراق والمعاملات الورقية",
+      "the forms and documents you must fill in or prepare for an official task",
+      [
+        "Moving to a new flat took a week because of all the ",
+        "."
+      ]
+    ],
+    "pilot": [
+      "/ˈpaɪlət/",
+      "n.",
+      "تجربة أولية؛ مشروع تجريبي",
+      "a small first test of a new system or idea before it is used widely",
+      [
+        "The school ran a three-month ",
+        " of the new timetable before using it for every class."
+      ]
+    ],
+    "identity": [
+      "/aɪˈdentəti/",
+      "n.",
+      "هوية",
+      "who a person is, often shown by an official card or document",
+      [
+        "The airport officer looked at my passport to check my ",
+        "."
+      ]
+    ],
+    "duplicate": [
+      "/ˈdjuːplɪkət/",
+      "adj.",
+      "مكرَّر؛ مزدوج",
+      "exactly the same as something else, so it is done or made twice",
+      [
+        "The shop removed the ",
+        " charge from my card after I complained."
+      ]
+    ],
+    "streamline": [
+      "/ˈstriːmlaɪn/",
+      "v.",
+      "يبسّط ويسرّع (إجراءً أو عملية)",
+      "to make a process simpler and faster by removing unnecessary steps",
+      [
+        "The clinic used an app to ",
+        " its booking system."
+      ]
+    ],
+    "troupe": [
+      "/truːp/",
+      "n.",
+      "فرقة (من المؤدّين)",
+      "a group of dancers, actors or other performers who work and perform together",
+      [
+        "The dance ",
+        " practised every evening before the festival."
+      ]
+    ],
+    "elaborate": [
+      "/ɪˈlæbərət/",
+      "adj.",
+      "متقَن ومفصَّل",
+      "made with many careful details and parts; not simple",
+      [
+        "She baked an ",
+        " cake with three layers and sugar flowers."
+      ]
+    ],
+    "rehearsal": [
+      "/rɪˈhɜːsl/",
+      "n.",
+      "بروفة؛ تمرين قبل العرض",
+      "a practice of a performance before the real show",
+      [
+        "The band had one last ",
+        " the night before the concert."
+      ]
+    ],
+    "onlooker": [
+      "/ˈɒnlʊkə/",
+      "n.",
+      "متفرّج",
+      "a person who watches something happen without taking part in it",
+      [
+        "Every ",
+        " clapped when the young drummer finished his solo."
+      ]
+    ],
+    "stove": [
+      "/stoʊv/",
+      "n.",
+      "موقد؛ طبّاخ",
+      "a kitchen machine with a hot top where you cook food in pots and pans",
+      [
+        "My mother puts the soup on the ",
+        " and waits for it to get hot."
+      ]
+    ],
+    "chamber": [
+      "/ˈtʃeɪmbər/",
+      "n.",
+      "حُجرة؛ تجويف",
+      "a closed space inside a machine or object",
+      [
+        "The water stays in the bottom ",
+        " until it gets hot."
+      ]
+    ],
+    "gurgle": [
+      "/ˈɡɜːrɡəl/",
+      "v.",
+      "يُقرقر؛ يُصدر صوت قرقرة",
+      "to make a low, bubbling sound like water moving",
+      [
+        "The pipe in the old house began to ",
+        " when we turned on the tap."
+      ]
+    ],
+    "aluminium": [
+      "/ˌæljəˈmɪniəm/",
+      "n.",
+      "ألومنيوم",
+      "a light, silver-colored metal that is used to make pans, cans and windows",
+      [
+        "These soft drink cans are made of ",
+        ", so they are very light."
+      ]
+    ],
+    "waste": [
+      "/weɪst/",
+      "n.",
+      "نفايات؛ مخلّفات",
+      "things that people throw away because they no longer need them",
+      [
+        "The restaurant sorts its kitchen ",
+        " into food scraps, paper and glass."
+      ]
+    ],
+    "bacteria": [
+      "/bækˈtɪəriə/",
+      "n.",
+      "بكتيريا (جراثيم)",
+      "very small living things made of one cell; some cause illness, others are useful",
+      [
+        "Yoghurt is made when friendly ",
+        " change the milk."
+      ]
+    ],
+    "nutrient": [
+      "/ˈnjuːtriənt/",
+      "n.",
+      "مادة مغذّية",
+      "a substance in food that a living thing needs to grow and stay healthy",
+      [
+        "Spinach contains iron, an important ",
+        " for our blood."
+      ]
+    ],
+    "ingredient": [
+      "/ɪnˈɡriːdiənt/",
+      "n.",
+      "مكوِّن (من مكوّنات الطعام)",
+      "one of the things you mix together to make a food or dish",
+      [
+        "Flour is the main ",
+        " in this bread."
+      ]
+    ],
+    "purify": [
+      "/ˈpjʊərɪfaɪ/",
+      "v.",
+      "يُنقّي؛ يُطهّر",
+      "to remove dirty or harmful things from something so it becomes clean",
+      [
+        "The camp uses a small filter to ",
+        " water from the river."
+      ]
+    ],
+    "edible": [
+      "/ˈedəbl/",
+      "adj.",
+      "صالح للأكل",
+      "safe and suitable to eat",
+      [
+        "Some flowers on the cake were real and ",
+        ", so the children ate them."
+      ]
+    ],
+    "productivity": [
+      "/ˌprɒdʌkˈtɪvəti/",
+      "n.",
+      "الإنتاجية",
+      "how much useful work a person or tool helps you get done",
+      [
+        "Turning off phone alerts boosted her ",
+        " at work."
+      ]
+    ],
+    "protocol": [
+      "/ˈprəʊtəkɒl/",
+      "n.",
+      "بروتوكول؛ مجموعة قواعد للتواصل",
+      "a set of rules that controls how computers or programs share information",
+      [
+        "The printer and the laptop use the same wireless ",
+        " to communicate."
+      ]
+    ],
+    "cautious": [
+      "/ˈkɔːʃəs/",
+      "adj.",
+      "حذِر",
+      "careful to avoid risks or mistakes",
+      [
+        "Be ",
+        " when you open links from strangers."
+      ]
+    ],
+    "default": [
+      "/dɪˈfɔːlt/",
+      "n.",
+      "الإعداد الافتراضي",
+      "the setting a device or program uses unless you change it",
+      [
+        "The camera saves photos in colour by ",
+        ", but you can choose black and white."
+      ]
+    ],
+    "revoke": [
+      "/rɪˈvəʊk/",
+      "v.",
+      "يُلغي؛ يسحب (إذنًا)",
+      "to officially take back a permission or right",
+      [
+        "If you no longer trust the game, you can ",
+        " its access to your contacts."
+      ]
     ]
   },
   "forms": {
@@ -2518,7 +2808,13 @@ const EXTRA = {
     "outlets": "outlet",
     "sequenced": "sequence",
     "assembled": "assemble",
-    "reviewers": "reviewer"
+    "reviewers": "reviewer",
+    "inventing": "invent",
+    "rehearsals": "rehearsal",
+    "nutrients": "nutrient",
+    "ingredients": "ingredient",
+    "purified": "purify",
+    "bacterium": "bacteria"
   },
   "lessons": [
     {
@@ -5581,6 +5877,263 @@ const EXTRA = {
         "Should schools and companies set clear rules about using AI tools? Explain your answer.",
         "Would you be comfortable knowing that a person might read some of your chats? Why?",
         "What other everyday habits help you protect your privacy online?"
+      ]
+    },
+    {
+      "c": 0,
+      "l": 0,
+      "d": "2026-12-26",
+      "a": [
+        "box",
+        "gear"
+      ],
+      "t": "Nike: How a Running Coach and a Waffle Iron Made a Famous Shoe",
+      "src": "Based on reporting by Nike (company history pages) and Mental Floss.",
+      "p": [
+        "Nike is one of the biggest sports brands in the world. But the company did not start big. It started with a running coach and one of his young runners.",
+        "Bill Bowerman was a coach at the University of Oregon in the United States. He wanted his runners to be faster. So he learned how to make shoes, and he made light shoes for them by hand.",
+        "Phil Knight was one of his runners. In 1958, he was the first student athlete to try a pair of Bowerman's shoes. Later, Knight had a business idea. He wanted to sell good running shoes from Japan in America.",
+        "In 1964, the two men started a small company called Blue Ribbon Sports. Each man put in half of the money. They sold Onitsuka Tiger shoes from Japan, and Knight sold many pairs from the back of his car.",
+        "In 1971, the company needed its own shoe and its own logo. A design student, Carolyn Davidson, drew a simple curved line. Today we call it the Swoosh. She asked for only $35. An employee, Jeff Johnson, suggested the name Nike.",
+        "The first shoe with the Swoosh was a black football boot called \"the Nike\". A factory in Mexico made it, and it cost $16.95 in shops.",
+        "Bowerman never stopped inventing. One morning at breakfast, he looked at a waffle and had an idea. He put a special melted material into his family's waffle iron. It made a sole with a grid of little squares. This idea later led to the Waffle Trainer, a very popular shoe in 1974.",
+        "Today, people all over the world know the Swoosh. The Nike story shows that a big brand can grow from a small idea, hard work and a little creativity."
+      ],
+      "v": [
+        "coach",
+        "athlete",
+        "logo",
+        "sole",
+        "employee"
+      ],
+      "q": [
+        "What was Bill Bowerman's job?",
+        "Why did Bowerman make shoes by hand?",
+        "What did Blue Ribbon Sports sell, and where did Knight sell many pairs?",
+        "Who drew the Swoosh, and how much money did she ask for?",
+        "How did a waffle iron help Bowerman make a new kind of shoe?"
+      ],
+      "f": [
+        "Do you have a favourite sports brand? Why do you like it?",
+        "Do you think a logo is important for a company? Why or why not?",
+        "Have you ever had a good idea at home, like Bowerman at breakfast?",
+        "Which sport do you like, and what shoes do you need for it?",
+        "Would you like to start a small business with a friend? What would you sell?"
+      ]
+    },
+    {
+      "c": 1,
+      "l": 1,
+      "d": "2026-12-26",
+      "a": [
+        "bank",
+        "tablet"
+      ],
+      "t": "One Check for Every Bank: Kuwait Tests a Digital Customer Platform",
+      "src": "Based on reporting by Kuwait Times, ID Tech and The Edge (Kuwait), and a Central Bank of Kuwait press release.",
+      "p": [
+        "Anyone who has opened a bank account knows the routine. You bring your civil ID, fill in long forms and answer many questions. Then, if you open an account at a second bank, you often do the same paperwork all over again.",
+        "On 21 December 2026, the Central Bank of Kuwait announced that it had started a pilot of a new national system to make this process easier. It is called the National Unified Electronic Know Your Customer platform, or e-KYC for short.",
+        "\"Know your customer\" is a basic rule in banking. Before a bank gives you an account or a loan, it must verify your identity and keep your details correct and up to date. This helps banks follow the rules and keeps the financial system safe and reliable.",
+        "Today, every bank collects this information on its own. The new platform aims to create one shared framework for customer data. Banks and other firms regulated by the central bank will be able to check who a customer is and update their records through it.",
+        "The main goal is to cut duplicate steps, so people do not have to hand in the same documents again and again. The platform will also connect electronically with other official bodies, which should improve the quality of the data.",
+        "The central bank owns the platform and all of its data. A local company, Kuwait Credit Information Network (Ci-Net), will run the technology under the bank's close supervision. Strict cybersecurity rules apply, so that private information stays safe and the service keeps working during problems.",
+        "Because this is only a test, the current phase checks how well the participating institutions can share customer information, and what users think of the service. No timeline has been given for full use. Services are planned to expand step by step.",
+        "If the pilot succeeds, the central bank expects banks to work more efficiently and customers to enjoy better service. It also hopes the system will streamline digital banking and give people more trust in online financial services."
+      ],
+      "v": [
+        "paperwork",
+        "pilot",
+        "verify",
+        "identity",
+        "duplicate",
+        "streamline"
+      ],
+      "q": [
+        "What did the Central Bank of Kuwait announce on 21 December 2026?",
+        "What does \"know your customer\" mean in banking?",
+        "What problem is the new platform trying to solve for customers?",
+        "Who owns the platform, and which company will run its technology?",
+        "What is being tested during the current phase of the pilot?"
+      ],
+      "f": [
+        "How many bank accounts do you have, and what documents did you need to open them?",
+        "Do you prefer doing banking tasks online or in a branch? Why?",
+        "Would you feel comfortable if your personal data were shared between banks through one platform? Why or why not?",
+        "What other everyday tasks in your life involve too much paperwork?",
+        "What could banks do to make you trust digital financial services more?"
+      ]
+    },
+    {
+      "c": 2,
+      "l": 2,
+      "d": "2026-12-26",
+      "a": [
+        "sun",
+        "globe"
+      ],
+      "t": "Junkanoo: The Bahamas Dances Through Boxing Day Night",
+      "src": "Based on reporting by National Geographic, The Christian Science Monitor and the Bahamas tourism board (Bahamas.com).",
+      "p": [
+        "While many people are fast asleep, the streets of Nassau, the capital of the Bahamas, are wide awake. In the small hours of 26 December, known as Boxing Day, the city hosts Junkanoo, a huge street parade full of colour, noise and dancing.",
+        "The biggest celebration takes place on Bay Street in downtown Nassau, but people on many of the country's islands hold their own versions. A second parade follows on New Year's Day, and smaller Junkanoo events are also staged on some Saturdays in summer.",
+        "The party begins in the middle of the night. According to the Bahamas tourism board, the main event gets going late on 25 December, and National Geographic reports that dancers are on the move from around 2 a.m. until long after dawn.",
+        "Performers march in organised groups, and one troupe follows another along the route. A single group can include as many as 1,000 people, so the parade feels less like a show and more like a whole community on the move.",
+        "The costumes are the real stars. They are elaborate creations made of brightly coloured crepe paper glued onto cardboard and supported by thin aluminium rods. Some of the largest pieces weigh more than 45 kilograms, which makes dancing in them a serious test of strength.",
+        "Building these outfits takes almost the entire year. Groups save money for months and work in 'shacks', simple sheds, often behind a member's house, that are used only for making costumes. In the autumn, rehearsals begin so that everyone can learn the beat and the steps.",
+        "Music drives everything. Goatskin drums pound, cowbells clang, and whistles, brass horns and rhythm sticks fill the air. When the parade starts, the dancers 'rush out' into the street, and the sound can be heard blocks away.",
+        "Junkanoo is also a contest. Groups compete for prizes, and judges reward the best-dressed performers. Meanwhile, every onlooker becomes part of the scene: crowds pack the pavements, balconies and even rooftops, and many people dance where they stand.",
+        "Hungry visitors do not have to go far. Food vendors along the side streets sell local favourites such as conch fritters and johnnycakes, a kind of fried cornbread. Visitors who want more than a snack can even speak to a group leader, or ask their hotel, about joining a troupe themselves."
+      ],
+      "v": [
+        "troupe",
+        "elaborate",
+        "rehearsal",
+        "onlooker",
+        "vendor"
+      ],
+      "q": [
+        "When and where does the biggest Junkanoo parade take place?",
+        "What materials are used to make Junkanoo costumes?",
+        "What is a 'shack', and why is it important to the groups?",
+        "Which instruments create the sound of Junkanoo?",
+        "How do onlookers take part in the celebration?"
+      ],
+      "f": [
+        "Have you ever watched or taken part in a street parade? What was it like?",
+        "Would you prefer to dance in the parade or watch it from a balcony? Why?",
+        "Which traditional street food from your country would you offer visitors at a festival?",
+        "Would you be willing to spend a whole year preparing for a single night? Why or why not?",
+        "Do you think competitions and prizes make a festival better or worse? Explain your view."
+      ]
+    },
+    {
+      "c": 3,
+      "l": 0,
+      "d": "2026-12-26",
+      "a": [
+        "cup",
+        "beans"
+      ],
+      "t": "The Moka Pot: Italy's Little Coffee Maker",
+      "src": "Based on information from Wikipedia and Open Culture.",
+      "p": [
+        "Many homes in Italy have a small metal coffee pot on the kitchen stove. It is called a moka pot. People use it to make strong, dark coffee every morning.",
+        "The moka pot comes from Italy. A metal company owned by Alfonso Bialetti started to sell it in 1933. The first model was called the Moka Express. Its name comes from Mokha, an old coffee port in Yemen.",
+        "The pot has three parts. The bottom part is a chamber for water. In the middle, there is a small metal basket for ground coffee. The top part collects the hot coffee.",
+        "How does it work? You put the pot on the stove. The water gets hot, and pressure builds inside the bottom chamber. This pressure pushes the hot water up through the coffee. Then the fresh coffee rises into the top part.",
+        "When the pot is almost finished, it makes a funny noise. People say it begins to gurgle. This sound tells you to take the pot off the heat.",
+        "At first, the pot did not sell well. In the 1940s, Alfonso's son Renato started big advertisements. In 1952, a drawing of a little man with a big moustache was added to the pot. Soon people all over the world knew it.",
+        "The classic pot is made of aluminium, a light metal. A study from 2010 found that nine out of ten Italian families have a Bialetti moka pot.",
+        "Here are some easy tips. Do not press the coffee down hard in the basket, and do not grind it too fine. Wash the aluminium pot by hand, not in a dishwasher."
+      ],
+      "v": [
+        "stove",
+        "chamber",
+        "pressure",
+        "gurgle",
+        "aluminium"
+      ],
+      "q": [
+        "Where is a moka pot usually put to make coffee?",
+        "In which year did the Bialetti company start to sell the Moka Express?",
+        "What are the three parts of a moka pot?",
+        "What noise tells you that the coffee is almost ready?",
+        "What did a study from 2010 find about Italian families?"
+      ],
+      "f": [
+        "How do you usually make coffee or tea at home?",
+        "Would you like to try coffee from a moka pot? Why or why not?",
+        "Do you like strong coffee or light coffee?",
+        "Which kitchen tool do you use every day?",
+        "Is there a famous coffee pot or teapot in your culture, like the dallah?"
+      ]
+    },
+    {
+      "c": 4,
+      "l": 1,
+      "d": "2026-12-26",
+      "a": [
+        "jar",
+        "glass"
+      ],
+      "t": "Bacteria Turn Plastic Waste into Food Ingredients",
+      "src": "Based on reporting by MIT News and Interesting Engineering.",
+      "p": [
+        "The United States produces more than 40 million metric tons of plastic waste every year. Now a team of engineers at MIT has found a surprising use for some of it: they have turned it into food ingredients. Their study was published on December 24 in the journal Nature Chemical Engineering.",
+        "The method works in two stages. First, a chemical process breaks the plastic's long chains into smaller pieces called dicarboxylic acids. The team worked with a company that recycles mixed plastics, and the researchers adapted the technique so that it produced shorter pieces.",
+        "Short pieces matter because of the second stage, where tiny living cells do the work. The researchers used a soil bacterium called Acinetobacter baylyi. These bacteria naturally eat chains with six carbon atoms, and the scientists changed them so they can also eat chains with five or seven.",
+        "Next, the team added new genes to the bacteria. Five genes allowed the cells to make vitamin B2. Fourteen more let them make beta-carotene, which the human body turns into vitamin A. Other changes, based on cow genes, helped the cells make building blocks for two proteins found in milk and meat.",
+        "To show what is possible, the researchers mixed these nutrients with oats, sugar and other ingredients and made protein bars. However, nobody should expect to buy one soon. The bacterium is not approved as a food, so it would need careful safety tests first.",
+        "There is another problem. Plastic often contains colours and heavy metals, so it would have to be purified before it could become part of any food. One idea is to heat the plastic in a machine that turns it into clean little pellets before it is fed to the bacteria.",
+        "The system is not ready for large factories yet, and making the acids is expensive. The team says the process must still be proven on a much bigger scale. It may also be more useful for valuable products than for everyday meals.",
+        "Even so, the researchers are hopeful. They imagine small machines at recycling plants or in disaster areas, where people urgently need food. They also want to try other kinds of waste, such as nylon and farm runoff, and to make other products, including medicines. One day, an old plastic bag might help to make something edible."
+      ],
+      "v": [
+        "waste",
+        "bacteria",
+        "nutrient",
+        "ingredient",
+        "purify",
+        "edible"
+      ],
+      "q": [
+        "How much plastic waste does the United States produce each year?",
+        "What happens to the plastic in the first stage of the process?",
+        "Which nutrients did the engineered bacteria learn to make?",
+        "Why can people not buy the protein bars yet?",
+        "Where do the researchers imagine using this system in the future?"
+      ],
+      "f": [
+        "How much plastic do you and your family throw away in a normal week?",
+        "Would you eat a protein bar made with the help of plastic waste? Why or why not?",
+        "Does your city or neighbourhood recycle plastic? How does it work?",
+        "Which everyday plastic item would you most like to stop using?",
+        "What other kinds of waste do you think scientists should try to turn into something useful?"
+      ]
+    },
+    {
+      "c": 5,
+      "l": 2,
+      "d": "2026-12-26",
+      "a": [
+        "tablet",
+        "robot"
+      ],
+      "t": "A Popular To-Do App Lets AI Assistants Manage Your Tasks",
+      "src": "Based on reporting by Neural Minute and MLQ.ai, citing Cultured Code.",
+      "p": [
+        "Many people keep their daily plans in a to-do app, and many now chat with AI assistants every day. Until recently, these two worlds rarely met. This week, one well-known productivity app tried to bring them together.",
+        "On December 22, Cultured Code, the small company behind the app Things, released version 3.26. The update allows AI assistants such as ChatGPT and Claude to work directly with a person's task lists. Grok can also connect through the online option.",
+        "The feature is built on the Model Context Protocol, usually called MCP. A protocol is a shared set of rules that lets different programs talk to each other. With MCP, a chatbot can reach outside the chat window and use another app's tools.",
+        "Things offers two ways to connect. The first runs inside the Mac app and gives the assistant wide powers: it can create to-dos with notes and checklists, plan projects, set dates, mark tasks as done, read every list and even change settings.",
+        "The second option works through Things Cloud, so it can be used from an iPhone, an iPad or the web. It is deliberately limited. The assistant can add new tasks and projects, but it cannot read the items you already have.",
+        "Imagine finishing a long call and asking your assistant to turn the meeting notes into a tidy project with deadlines. Instead of typing each task by hand, you could review the result in a few seconds.",
+        "The company is clearly cautious about privacy. Every connection is switched off by default, so nothing happens until the user turns it on. Cultured Code also warns that the AI app, and the company that runs it, will be able to see your Things data, which then becomes part of your chat history on that company's servers.",
+        "Users can check their connections and revoke them at any time in their Things Cloud account settings. The developer also advises against unofficial tools that edit the app's database, saying such tools have led to damaged files and lost data.",
+        "For now, the feature is a public beta open to all users, and no date has been given for a final version. It is a small step, but it shows how AI assistants are slowly becoming helpers that can act inside the apps we already use."
+      ],
+      "v": [
+        "productivity",
+        "protocol",
+        "cautious",
+        "default",
+        "revoke",
+        "beta"
+      ],
+      "q": [
+        "What did Cultured Code release on December 22, and which AI assistants can work with it?",
+        "What is the Model Context Protocol, according to the article?",
+        "How is the Mac connection different from the Things Cloud connection?",
+        "Why are AI connections switched off by default?",
+        "What warning does the company give about unofficial tools?"
+      ],
+      "f": [
+        "Do you use a to-do list or a planner? Is it on paper or on your phone?",
+        "Would you let an AI assistant read and change your personal task lists? Why or why not?",
+        "Which everyday job would you most like an AI assistant to do for you inside another app?",
+        "How cautious are you when an app asks for permission to see your data?",
+        "Do you think AI helpers will make people more productive, or more dependent on technology?"
       ]
     }
   ]
