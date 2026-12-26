@@ -1,0 +1,184 @@
+{
+ "1": {
+  "word": "gurgle",
+  "ipa": "/ˈɡɜːrɡəl/",
+  "pos": "verb",
+  "ar": "يُقرقر",
+  "def": "to make a low bubbling sound, like water moving",
+  "hook": "What sound is this?",
+  "ex": "The moka pot began to gurgle on the stove.",
+  "caps": [
+   {
+    "en": "Amara is making coffee in a moka pot.",
+    "ar": "أمارا تحضّر القهوة في إبريق الموكا."
+   },
+   {
+    "en": "Listen… the coffee starts to bubble.",
+    "ar": "اسمع… القهوة بدأت تغلي."
+   },
+   {
+    "card": true
+   },
+   {
+    "en": "When it gurgles, the coffee is ready!",
+    "ar": "عندما يُقرقر، تكون القهوة جاهزة!"
+   }
+  ]
+ },
+ "2": {
+  "word": "paperwork",
+  "ipa": "/ˈpeɪpəwɜːk/",
+  "pos": "noun",
+  "ar": "المعاملات الورقية",
+  "def": "all the forms and documents you must fill in",
+  "hook": "Monday mood…",
+  "ex": "Opening the account took an hour because of all the paperwork.",
+  "caps": [
+   {
+    "en": "Leo wants to open a bank account.",
+    "ar": "ليو يريد أن يفتح حساباً بنكياً."
+   },
+   {
+    "en": "But first… so many forms!",
+    "ar": "لكن أولاً… أوراق كثيرة!"
+   },
+   {
+    "card": true
+   },
+   {
+    "en": "Now he does the paperwork on his phone!",
+    "ar": "الآن ينجز المعاملات من جواله!"
+   }
+  ]
+ },
+ "3": {
+  "word": "streamline",
+  "ipa": "/ˈstriːmlaɪn/",
+  "pos": "verb",
+  "ar": "يبسّط ويسرّع",
+  "def": "to make something simpler and faster",
+  "hook": "Too many steps?",
+  "ex": "She used an app to streamline her morning routine.",
+  "caps": [
+   {
+    "en": "Priya has ten steps for one small job.",
+    "ar": "عند بريا عشر خطوات لمهمة صغيرة."
+   },
+   {
+    "en": "So she decides to streamline it.",
+    "ar": "فقرّرت أن تبسّطها."
+   },
+   {
+    "card": true
+   },
+   {
+    "en": "Fewer steps, more free time!",
+    "ar": "خطوات أقل ووقت أكثر!"
+   }
+  ]
+ },
+ "4": {
+  "word": "edible",
+  "ipa": "/ˈedəbl/",
+  "pos": "adjective",
+  "ar": "صالح للأكل",
+  "def": "safe to eat",
+  "hook": "Can you eat flowers?",
+  "ex": "The little flowers on the cake are edible.",
+  "caps": [
+   {
+    "en": "Amara is putting flowers on a cake.",
+    "ar": "أمارا تضع زهوراً على الكيكة."
+   },
+   {
+    "en": "Leo is shocked!",
+    "ar": "ليو مصدوم!"
+   },
+   {
+    "card": true
+   },
+   {
+    "en": "Don't worry, Leo. They're edible!",
+    "ar": "لا تقلق يا ليو، إنها صالحة للأكل!"
+   }
+  ]
+ },
+ "5": {
+  "word": "onlooker",
+  "ipa": "/ˈɒnlʊkə/",
+  "pos": "noun",
+  "ar": "متفرّج",
+  "def": "a person who watches something without taking part",
+  "hook": "Everyone stopped to watch…",
+  "ex": "Hundreds of onlookers watched the performance.",
+  "caps": [
+   {
+    "en": "A street performer starts juggling.",
+    "ar": "فنان شارع يبدأ عرض الخفّة."
+   },
+   {
+    "en": "Leo is not in the show. He just watches.",
+    "ar": "ليو ليس في العرض، هو يتفرّج فقط."
+   },
+   {
+    "card": true
+   },
+   {
+    "en": "All the onlookers clap and cheer!",
+    "ar": "كل المتفرّجين يصفّقون ويهتفون!"
+   }
+  ]
+ },
+ "6": {
+  "word": "revoke",
+  "ipa": "/rɪˈvəʊk/",
+  "pos": "verb",
+  "ar": "يُلغي؛ يسحب إذناً",
+  "def": "to take back a permission",
+  "hook": "Does this app really need that?",
+  "ex": "You can revoke an app's access at any time.",
+  "caps": [
+   {
+    "en": "A game wants Priya's photos and contacts.",
+    "ar": "لعبة تريد صور بريا وجهات اتصالها."
+   },
+   {
+    "en": "No way! She switches the access off.",
+    "ar": "مستحيل! أوقفت الصلاحية."
+   },
+   {
+    "card": true
+   },
+   {
+    "en": "She revoked it. Her data is safe!",
+    "ar": "سحبت الإذن، وبياناتها في أمان!"
+   }
+  ]
+ },
+ "7": {
+  "word": "rehearsal",
+  "ipa": "/rɪˈhɜːsl/",
+  "pos": "noun",
+  "ar": "",
+  "def": "a practice of something before the real thing",
+  "hook": "Practice makes perfect!",
+  "ex": "We had one last rehearsal before the show.",
+  "caps": [
+   {
+    "en": "Leo is nervous about ordering in English.",
+    "ar": ""
+   },
+   {
+    "en": "So he does a rehearsal at home.",
+    "ar": ""
+   },
+   {
+    "card": true
+   },
+   {
+    "en": "The rehearsal worked. Perfect order!",
+    "ar": ""
+   }
+  ]
+ }
+}

@@ -1,7 +1,7 @@
 import numpy as np
 from scipy.io import wavfile
 from scipy.signal import butter, lfilter
-SR=44100; BPM=104; beat=60/BPM; DUR=18.6
+SR=44100; BPM=104; beat=60/BPM; DUR=22.7
 N=int(SR*(DUR+0.5)); L=np.zeros(N); R=np.zeros(N)
 rng=np.random.default_rng(7)
 def midi(m): return 440*2**((m-69)/12)
