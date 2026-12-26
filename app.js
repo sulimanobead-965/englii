@@ -637,7 +637,7 @@ if(installBtn)installBtn.addEventListener('click',async()=>{if(!deferredInstall)
 window.addEventListener('appinstalled',()=>{if(installBtn)installBtn.hidden=true;});
 
 /* ---------- WhatsApp contact ---------- */
-function updateWa(){const a=document.getElementById('wa');if(!a)return;let msg="Hello! Could you please help me with something on the englii website?";if(st.view==='lesson'&&LS[st.id])msg+=` I'm on the lesson "${LS[st.id].t}".`;a.href='https://wa.me/96597815582?text='+encodeURIComponent(msg);}
+function updateWa(){const a=document.getElementById('wa');if(!a)return;if(/Android|iPhone|iPad|iPod/i.test(navigator.userAgent)){a.href='whatsapp://';a.removeAttribute('target');}else a.href='https://web.whatsapp.com/';}
 const _render=render;render=function(){_render();updateWa();};updateWa();
 
 if(CALL.open)setTimeout(()=>{const b=document.getElementById('callbox');if(b)b.scrollIntoView({block:'start'});},400);

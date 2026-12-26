@@ -30,6 +30,7 @@ def page(slug, title, desc, body, script=''):
 <footer class="foot"><div class="wrap"><div class="ft-box"><div class="ft-soc">{wa}{ig}<a class="soc soc-mail" href="/contact" aria-label="Contact us"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M4 7l8 6 8-6"/></svg></a></div>
 <hr class="ft-eg"><nav class="ft-links" aria-label="Site information"><a href="/about">About</a><a href="/privacy">Privacy</a><a href="/contact">Contact</a></nav></div></div></footer>
 {script}
+<script>(function(){{var a=document.getElementById('wa');if(a&&/Android|iPhone|iPad|iPod/i.test(navigator.userAgent)){{a.href='whatsapp://';a.removeAttribute('target');}}}})();</script>
 </body>
 </html>
 '''
@@ -96,7 +97,7 @@ privacy = page('privacy', 'Privacy Policy', 'How englii collects, uses and prote
 <p>Questions about this policy? Write to <a href="mailto:info@englii.app">info@englii.app</a> or use our <a href="/contact">contact page</a>.</p>
 ''')
 
-contact = page('contact', 'Contact', 'Contact englii: send a message, email info@englii.app, or reach us on WhatsApp or Instagram.', '''
+contact = page('contact', 'Contact', 'Contact englii: send a message, email info@englii.app, or reach us on Instagram.', '''
 <h1>Contact us</h1>
 <p>Questions, ideas for new lessons, or a problem with the site? Send us a message and we will reply by email.</p>
 <form id="cform" class="sp-form" novalidate>
@@ -110,7 +111,6 @@ contact = page('contact', 'Contact', 'Contact englii: send a message, email info
 <h2>Other ways to reach us</h2>
 <ul>
 <li>Email: <a href="mailto:info@englii.app">info@englii.app</a></li>
-<li>WhatsApp: <a href="https://wa.me/96597815582" rel="noopener">message us on WhatsApp</a></li>
 <li>Instagram: <a href="https://www.instagram.com/englii.app/" rel="noopener">@englii.app</a></li>
 </ul>
 ''', '''<script>
