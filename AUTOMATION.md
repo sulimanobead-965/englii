@@ -91,3 +91,9 @@ If none fits well, a new motif may be added to `MOTIFS` in `art.js` (simple flat
 ## Hidden lessons
 To take a lesson off the site, add `"hide": true` to it in content.js. Never delete or reorder lessons: links use their position. Hidden lessons are skipped everywhere (lists, search, home, Instagram).
 Do not write lessons about religious holidays (for example Christmas).
+
+## Lesson photos (required for every new lesson)
+- Every new lesson needs a real photo like the others: free stock photos only (Unsplash, Pexels or Pixabay), objects, places or hands; follow the OWNER'S CONTENT RULES for people.
+- Save it as `img/lessons/lesson-N.jpg` (960×720, JPEG quality ~82) and a thumbnail `img/lessons/t/lesson-N.jpg` (480×360), where N is the lesson's position in the full list (base lessons + EXTRA.lessons).
+- Add N to the photo index list in `app.js` (search for "lesson photos (img/lessons/lesson-N.jpg)").
+- Unsplash trick when the shell can't download: open `https://unsplash.com/photos/<id>/download?w=960` in the browser to learn the image ID, then open `https://images.unsplash.com/<photo-id>?w=960&h=720&fit=crop&q=85` in a 960×720 browser window; the page capture is the finished photo.
