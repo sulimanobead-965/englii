@@ -324,3 +324,7 @@ button.soc{border:0;padding:0;cursor:pointer;font:inherit}
 .ft-box .ft-soc,.ft-box .ft-links{display:grid;grid-template-columns:repeat(3,84px);justify-content:center;justify-items:center;gap:0}
 .ft-box .ft-links{margin-top:12px}
 .ft-box .ft-eg{width:252px;max-width:90%}
+
+.pic{position:relative}
+.pic-cr{position:absolute;right:0;bottom:0;margin:0;padding:10px 8px 4px 24px;font-size:10px;line-height:1.2;color:rgba(255,255,255,.92);background:linear-gradient(90deg,transparent,rgba(0,0,0,.45) 30%);border-top-left-radius:6px;text-shadow:0 1px 1px rgba(0,0,0,.4)}
+.pic-cr a{color:inherit;text-decoration:none}
