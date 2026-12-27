@@ -87,6 +87,14 @@ If none fits well, a new motif may be added to `MOTIFS` in `art.js` (simple flat
 - `python3 scripts/ig_card.py` makes `ig/<date>-<word>.jpg` (1080×1350) and `ig/<date>-<word>.txt` (caption) from the newest lesson that has a photo, skipping words already in `ig/posted.json`.
 - After the owner approves a post: commit the image to `ig/` (so it has a public URL on englii.app), publish, then run `python3 scripts/ig_card.py --word <word> --record` and commit `ig/posted.json`.
 - Never post without the owner's explicit approval in that session. English only, no politics, no religion.
+- Replaced from 2026-12-29 by the illustrated carousel below (kept for reference).
+
+## Instagram illustrated carousel (every two days, from 2026-12-29)
+- One theme of everyday places per post (airport, supermarket, café...), 3–6 slides. Each slide is an original
+  watercolor-style illustrated scene (1024×1024, made with OpenAI images via Zapier) with a title + IPA and 10–14
+  labelled objects, each with its IPA, and a small "englii.app" mark. No brands, modest people, owner's content rules apply.
+- Files: `ig/<date>-<theme-slug>-<n>.jpg` and `ig/<date>-<theme-slug>.txt` (caption). Used themes are listed in `ig/scenes.json`.
+- Check every word and IPA in every image before sending it to the owner. Publish (as one carousel) only after his explicit yes.
 
 ## Hidden lessons
 To take a lesson off the site, add `"hide": true` to it in content.js. Never delete or reorder lessons: links use their position. Hidden lessons are skipped everywhere (lists, search, home, Instagram).
