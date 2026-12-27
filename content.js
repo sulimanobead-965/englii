@@ -2692,6 +2692,326 @@ const EXTRA = {
         "If you no longer trust the game, you can ",
         " its access to your contacts."
       ]
+    ],
+    "prototype": [
+      "/ˈproʊtəˌtaɪp/",
+      "n.",
+      "نموذج أولي",
+      "an early test version of a product, made before the final one",
+      [
+        "The team built a simple ",
+        " of the new phone to test the idea."
+      ]
+    ],
+    "suction": [
+      "/ˈsʌkʃən/",
+      "n.",
+      "قوة الشفط",
+      "the force that pulls air or liquid into a space",
+      [
+        "The pump uses strong ",
+        " to pull water out of the well."
+      ]
+    ],
+    "clog": [
+      "/klɑɡ/",
+      "v.",
+      "يسدّ / ينسدّ",
+      "to block something so that air or liquid cannot pass through",
+      [
+        "Hair and soap can ",
+        " the pipe under the sink."
+      ]
+    ],
+    "reject": [
+      "/rɪˈdʒɛkt/",
+      "v.",
+      "يرفض",
+      "to say no to an offer, idea or request",
+      [
+        "The manager may ",
+        " my plan if it costs too much."
+      ]
+    ],
+    "transparent": [
+      "/trænsˈpɛrənt/",
+      "adj.",
+      "شفاف",
+      "clear enough that you can see through it",
+      [
+        "She keeps her pens in a ",
+        " box so she can find them quickly."
+      ]
+    ],
+    "persistence": [
+      "/pərˈsɪstəns/",
+      "n.",
+      "المثابرة",
+      "continuing to try hard even when something is difficult",
+      [
+        "With ",
+        " and daily practice, he finally passed his driving test."
+      ]
+    ],
+    "corridor": [
+      "/ˈkɔrɪdər/",
+      "n.",
+      "ممر؛ نطاق (نطاق أسعار الفائدة)",
+      "a range between an upper and a lower limit; also a long narrow passage",
+      [
+        "The central bank keeps market rates inside a narrow ",
+        ", between a ceiling and a floor."
+      ]
+    ],
+    "premature": [
+      "/ˌpriməˈtʃʊr/",
+      "adj.",
+      "سابق لأوانه",
+      "happening or done too early, before the right time",
+      [
+        "It is ",
+        " to celebrate before the final results are known."
+      ]
+    ],
+    "revive": [
+      "/rɪˈvaɪv/",
+      "v.",
+      "يُنعش؛ يُحيي",
+      "to make something active, strong or popular again",
+      [
+        "The town hopes a new market will ",
+        " its quiet old streets."
+      ]
+    ],
+    "grape": [
+      "/ɡreɪp/",
+      "n.",
+      "حبة عنب",
+      "a small round green or purple fruit that grows in bunches",
+      [
+        "She put one sweet ",
+        " in her mouth."
+      ]
+    ],
+    "chime": [
+      "/tʃaɪm/",
+      "n.",
+      "دقّة (رنّة) الجرس أو الساعة",
+      "a ringing sound made by a bell or a clock",
+      [
+        "We heard the first ",
+        " of the old clock and stood up."
+      ]
+    ],
+    "midnight": [
+      "/ˈmɪdnaɪt/",
+      "n.",
+      "منتصف الليل",
+      "twelve o'clock at night",
+      [
+        "The children were still awake at ",
+        "."
+      ]
+    ],
+    "luck": [
+      "/lʌk/",
+      "n.",
+      "حظ",
+      "good or bad things that happen by chance",
+      [
+        "Good ",
+        " on your test tomorrow!"
+      ]
+    ],
+    "cheer": [
+      "/tʃɪr/",
+      "v.",
+      "يهتف (فرحًا)",
+      "to shout because you are happy or excited",
+      [
+        "The fans began to ",
+        " when the team won."
+      ]
+    ],
+    "capsule": [
+      "/ˈkæpsəl/",
+      "n.",
+      "كبسولة",
+      "a small closed container that holds a measured amount of something",
+      [
+        "She put a coffee ",
+        " into the machine and pressed the button."
+      ]
+    ],
+    "shrinkflation": [
+      "/ʃrɪŋkˈfleɪʃən/",
+      "n.",
+      "تقليص كمية المنتج مع بقاء سعره كما هو (التضخم الخفي)",
+      "when a product gets smaller but its price stays the same",
+      [
+        "The chocolate bar looks much smaller now, and people are calling it ",
+        "."
+      ]
+    ],
+    "complain": [
+      "/kəmˈpleɪn/",
+      "v.",
+      "يشتكي؛ يتذمّر",
+      "to say that you are unhappy or not satisfied with something",
+      [
+        "My little brother likes to ",
+        " when his tea is too sweet."
+      ]
+    ],
+    "backlash": [
+      "/ˈbækˌlæʃ/",
+      "n.",
+      "ردّ فعل غاضب واسع",
+      "a strong angry reaction from many people against a change",
+      [
+        "The new parking rules caused a ",
+        " from people who live in the area."
+      ]
+    ],
+    "recipe": [
+      "/ˈrɛsəpi/",
+      "n.",
+      "وصفة (طبخ أو تحضير)",
+      "a set of instructions for making a food or drink",
+      [
+        "My grandmother never wrote down her ",
+        " for date cookies."
+      ]
+    ],
+    "loyal": [
+      "/ˈlɔɪəl/",
+      "adj.",
+      "وفيّ؛ مُخلص",
+      "always supporting the same person, group or brand",
+      [
+        "He is a ",
+        " customer who has bought bread from this bakery for ten years."
+      ]
+    ],
+    "pupil": [
+      "/ˈpjupəl/",
+      "n.",
+      "بؤبؤ العين",
+      "the small black circle or opening in the middle of the eye that lets light in",
+      [
+        "In a dark room, the ",
+        " of your eye becomes larger to let in more light."
+      ]
+    ],
+    "nocturnal": [
+      "/nɑkˈtɝnəl/",
+      "adj.",
+      "ليليّ (ينشط في الليل)",
+      "active mainly at night rather than during the day",
+      [
+        "Owls are ",
+        " birds that hunt while most animals are asleep."
+      ]
+    ],
+    "predator": [
+      "/ˈprɛdətɚ/",
+      "n.",
+      "حيوان مفترس",
+      "an animal that hunts, kills and eats other animals",
+      [
+        "The lion is the top ",
+        " in many parts of Africa."
+      ]
+    ],
+    "ambush": [
+      "/ˈæmbʊʃ/",
+      "n.",
+      "كمين",
+      "a surprise attack by someone or something that has been waiting in a hidden place",
+      [
+        "The crocodile lay still in the river, ready for an ",
+        " when the zebras came to drink."
+      ]
+    ],
+    "peripheral": [
+      "/pəˈrɪfərəl/",
+      "adj.",
+      "طَرَفيّ؛ جانبي (عند الحديث عن الرؤية)",
+      "at or near the edge of something, such as the outer part of what you can see",
+      [
+        "Good ",
+        " vision helps football players notice teammates running beside them."
+      ]
+    ],
+    "dim": [
+      "/dɪm/",
+      "adj.",
+      "خافت؛ معتم قليلاً",
+      "not bright; having only a little light",
+      [
+        "It is hard to read a book in such ",
+        " light, so please turn on the lamp."
+      ]
+    ],
+    "noise": [
+      "/nɔɪz/",
+      "n.",
+      "تشويش (نقاط عشوائية في الصورة)",
+      "random dots or marks that hide a clear picture or sound",
+      [
+        "The old photo had so much ",
+        " that I could not see the faces."
+      ]
+    ],
+    "guess": [
+      "/ɡɛs/",
+      "v.",
+      "يخمّن",
+      "to give an answer when you are not sure it is right",
+      [
+        "Can you ",
+        " how old my grandfather is?"
+      ]
+    ],
+    "remove": [
+      "/rɪˈmuv/",
+      "v.",
+      "يُزيل",
+      "to take something away from a place",
+      [
+        "Please ",
+        " your shoes before you come inside."
+      ]
+    ],
+    "random": [
+      "/ˈrændəm/",
+      "adj.",
+      "عشوائي",
+      "happening or chosen without any plan or order",
+      [
+        "The teacher picked a ",
+        " student to read first."
+      ]
+    ],
+    "detail": [
+      "/dɪˈteɪl/",
+      "n.",
+      "تفصيل",
+      "a small part or fact that you notice in something",
+      [
+        "I love the small ",
+        " on this old wooden door."
+      ]
+    ],
+    "erase": [
+      "/ɪˈreɪs/",
+      "v.",
+      "يمحو",
+      "to remove writing or a mark so it cannot be seen",
+      [
+        "She used an eraser to ",
+        " the wrong answer."
+      ]
     ]
   },
   "forms": {
@@ -2814,7 +3134,19 @@ const EXTRA = {
     "nutrients": "nutrient",
     "ingredients": "ingredient",
     "purified": "purify",
-    "bacterium": "bacteria"
+    "bacterium": "bacteria",
+    "prototypes": "prototype",
+    "clogged": "clog",
+    "rejected": "reject",
+    "grapes": "grape",
+    "chimes": "chime",
+    "cheers": "cheer",
+    "capsules": "capsule",
+    "pupils": "pupil",
+    "predators": "predator",
+    "guesses": "guess",
+    "removes": "remove",
+    "erases": "erase"
   },
   "lessons": [
     {
@@ -6134,6 +6466,293 @@ const EXTRA = {
         "Which everyday job would you most like an AI assistant to do for you inside another app?",
         "How cautious are you when an app asks for permission to see your data?",
         "Do you think AI helpers will make people more productive, or more dependent on technology?"
+      ]
+    },
+    {
+      "c": 0,
+      "l": 1,
+      "d": "2026-12-27",
+      "a": [
+        "gear",
+        "house"
+      ],
+      "t": "Dyson: How 5,127 Prototypes Made a Bagless Vacuum",
+      "src": "Based on reporting by Dyson, London Business School and Ara.",
+      "p": [
+        "In 1978, a British designer named James Dyson was cleaning his home when he noticed something annoying. His vacuum cleaner was losing suction. The bag inside was full of dust, and its tiny holes were clogged, so the machine could no longer pull dirt from the floor. Most people would simply buy a new bag, but Dyson wanted to fix the problem itself.",
+        "Dyson already had experience as an inventor. In 1974, he had created the Ballbarrow, a garden wheelbarrow that used a large ball instead of a wheel, so it did not sink into soft ground. Now he thought of something he had seen at a local timber mill: a cyclone, a fast spinning column of air, that could separate fine powder from the air without any filter or bag.",
+        "He wondered if the same idea could work inside a small home vacuum cleaner. Working in a shed behind his house, he began to build test models. The very first one was made from cardboard and tape. Each model taught him something new, and he kept changing the design again and again.",
+        "In the end, he built 5,127 prototypes over about five years. During this difficult time, he ran out of money, and his wife taught art to help support the family. Dyson later said that failure is a great teacher, because every mistake showed him what to try next.",
+        "When his machine finally worked, he offered it to large vacuum companies in Britain and America. They rejected it. One reason was simple: they earned a lot of money from selling replacement bags, and a bagless machine would end that business.",
+        "Success came first in Japan. In 1986, after a licensing deal, a Japanese company began selling his design as the G-Force, an expensive and stylish vacuum cleaner. The money from this license helped Dyson start his own company in Britain in 1991.",
+        "In 1993, the DC01 went on sale. It had a transparent bin, so customers could see exactly how much dust the machine collected. Shoppers loved it, and by 1995, less than two years later, Dyson became the best-selling vacuum brand in the UK.",
+        "Today, the company also makes hand dryers, bladeless fans, hair dryers and robot vacuums, and it sells them in dozens of countries. About half of its team are engineers and scientists. Dyson's story is a strong lesson in persistence: a good idea is often not enough without the patience to keep trying."
+      ],
+      "v": [
+        "prototype",
+        "suction",
+        "clog",
+        "reject",
+        "transparent",
+        "persistence"
+      ],
+      "q": [
+        "What problem did James Dyson notice with his vacuum cleaner in 1978?",
+        "Where did Dyson get the idea of using a cyclone instead of a bag?",
+        "How many prototypes did he build, and how did his family survive during that time?",
+        "Why did big vacuum companies in Britain and America reject his invention?",
+        "Why do you think the transparent bin of the DC01 was popular with shoppers?"
+      ],
+      "f": [
+        "Have you ever tried many times before you succeeded at something? What was it?",
+        "Do you agree that failure is a good teacher? Why or why not?",
+        "Which household machine in your home would you most like to improve, and how?",
+        "Would you rather work for a big company or start your own business like Dyson? Why?",
+        "Do you pay more for a product because it has a smart or new design? Give an example."
+      ]
+    },
+    {
+      "c": 1,
+      "l": 2,
+      "d": "2026-12-27",
+      "a": [
+        "bank",
+        "chart"
+      ],
+      "t": "Bangladesh Cuts Its Main Interest Rate to Make Loans Cheaper",
+      "src": "Based on reporting by The Business Standard, The Daily Star and The Financial Express.",
+      "p": [
+        "On December 23, Bangladesh Bank, the country's central bank, announced that it would cut its main interest rate, called the policy rate or repo rate, from 9.5 percent to 9 percent. The new rate will apply from January 3, 2027, and covers the first three months of the year.",
+        "The policy rate is the price that commercial banks pay when they borrow money from the central bank for a short time. When this price goes down, banks can borrow more cheaply, and in theory they pass the saving on to families and companies by charging less for their loans.",
+        "The bank also changed what experts call the interest rate corridor. This is a range with a ceiling and a floor. The ceiling is the rate banks pay for emergency overnight loans, and it fell by a full percentage point, from 11 percent to 10 percent. The floor, the rate banks earn when they park spare cash at the central bank, stayed at 7.5 percent. A narrower corridor keeps short-term market rates closer to the policy rate.",
+        "Why cut now? Supporters hope that cheaper credit will encourage businesses to invest more and create jobs. Lending to private companies has been extremely weak. In October, private sector credit grew by only 4.48 percent from a year earlier. The central bank had hoped for growth of about 5.5 percent by June, but the slowdown has lasted for months.",
+        "At the same time, prices are rising more slowly. Official data showed that inflation fell to 7.97 percent in November, down from 8.27 percent in October. It was the first time in more than four years that the figure dropped below 8 percent. Food prices rose by 6.44 percent, while non-food prices rose faster, by 9.26 percent.",
+        "Not everyone is happy with the decision. Several economists called it premature. They argue that a central bank should usually keep its rate clearly above inflation, so that savers still earn a real return. With inflation close to 8 percent, a 9 percent rate leaves only a small gap.",
+        "Critics also say that a lower rate may not solve the real problem. Many banks are weighed down by bad loans that borrowers cannot repay, and they can earn about 9 to 10 percent with almost no risk by buying Treasury bills and bonds. For them, lending to private firms is less attractive, whatever the policy rate is.",
+        "Bankers were more positive. Some said the cut was realistic and could help the economy recover. However, they warned that deposit rates may also fall, which would hurt ordinary people who keep their savings in the bank.",
+        "This was not the first move of its kind. An earlier half-point cut this year did little to revive lending. The coming months will show whether cheaper money finally encourages companies to borrow, or whether banks keep their cash in safe Treasury bills instead."
+      ],
+      "v": [
+        "corridor",
+        "credit",
+        "inflation",
+        "premature",
+        "revive"
+      ],
+      "tb": [
+        {
+          "t": "Bangladesh Bank's interest rates (from January 3, 2027)",
+          "h": [
+            "Rate",
+            "Before",
+            "After"
+          ],
+          "r": [
+            [
+              "Policy (repo) rate",
+              "9.5%",
+              "9%"
+            ],
+            [
+              "Ceiling: Standing Lending Facility",
+              "11%",
+              "10%"
+            ],
+            [
+              "Floor: Standing Deposit Facility",
+              "7.5%",
+              "7.5%"
+            ]
+          ],
+          "n": "Source: Bangladesh Bank decision of December 23, 2026, as reported by The Daily Star and The Business Standard."
+        }
+      ],
+      "q": [
+        "What is the new policy rate in Bangladesh, and when does it start?",
+        "What is the interest rate corridor, and which part of it did not change?",
+        "Why do supporters hope the rate cut will help the economy?",
+        "Why do some economists think the cut is premature?",
+        "Why might banks still prefer Treasury bills to lending to private companies?"
+      ],
+      "f": [
+        "Have you ever compared interest rates before taking a loan or opening a savings account? What did you look at?",
+        "If loans became cheaper in your country, would you borrow money for something? Why or why not?",
+        "Do you think people should be rewarded more for saving or for spending? Explain your view.",
+        "How do rising prices affect your family's monthly budget?",
+        "Would you rather keep your savings in a bank, in gold, or somewhere else? Why?"
+      ]
+    },
+    {
+      "c": 2,
+      "l": 0,
+      "d": "2026-12-27",
+      "a": [
+        "globe",
+        "box"
+      ],
+      "t": "Twelve Grapes at Midnight: Spain's Lucky New Year",
+      "src": "Based on reporting by NPR and CBS News.",
+      "p": [
+        "In Spain, New Year's Eve has a special name: Nochevieja, or \"old night.\" At midnight, many people eat twelve grapes. It is one of the most famous traditions in the country. This year, families will do it again on the night of December 31.",
+        "The rule is simple. At midnight, a big clock rings twelve times. You eat one grape with each chime. You must finish all twelve grapes before the last chime ends.",
+        "Each grape stands for one month of the new year. People say that if you eat all twelve in time, you will have good luck for the whole year. Some people joke that missing a grape brings a little bad luck. But most people just laugh.",
+        "The most famous clock is in Madrid, in a big square called Puerta del Sol. Many people go there to hear the bells. Many more families stay at home and watch the clock on live TV. After the grapes, some young people go out and celebrate until sunrise.",
+        "Eating fast is not easy! Twelve grapes in a few seconds is a lot. Many people choose small green grapes with no seeds. Other people like grapes with seeds. They say the seeds make each bite crunchy.",
+        "In the last week of December, supermarkets sell big boxes of grapes. Some shops sell small packs with exactly twelve grapes inside. You can also buy cans of peeled grapes with no seeds. These cans are very popular because the grapes are easy to eat.",
+        "Nobody knows exactly how the tradition started. One story says that grape farmers in Alicante, in the east of Spain, had too many grapes in the early 1900s. So they had a smart idea. They sold them as \"lucky grapes\" for New Year's Eve.",
+        "Today, the grapes are a fun family moment. People look at each other, try not to laugh and chew very fast. When the last chime rings, everyone cheers, hugs and says \"Happy New Year!\""
+      ],
+      "v": [
+        "grape",
+        "chime",
+        "midnight",
+        "luck",
+        "seed",
+        "cheer"
+      ],
+      "q": [
+        "What do many people in Spain eat at midnight on New Year's Eve?",
+        "What does each grape stand for?",
+        "Where is the most famous clock in Spain?",
+        "Why do some people choose small grapes with no seeds?",
+        "According to one story, who started the tradition, and why?"
+      ],
+      "f": [
+        "How does your family celebrate the start of a new year?",
+        "Do you think you could eat twelve grapes in a few seconds? Why or why not?",
+        "Do you prefer to celebrate at home with family or outside with many people?",
+        "Is there a special food that people in your country eat for good luck?",
+        "What is one thing you hope for in the new year?"
+      ]
+    },
+    {
+      "c": 3,
+      "l": 1,
+      "d": "2026-12-27",
+      "a": [
+        "espresso",
+        "box"
+      ],
+      "t": "Smaller Capsules, Weaker Coffee? The Nespresso Shrinkflation Story",
+      "src": "Based on reporting by Daily Coffee News, Fortune and Money.ca (with figures from Business Insider).",
+      "p": [
+        "Many coffee lovers start the day with a capsule machine. Recently, fans of Nespresso, the capsule brand owned by the Swiss food company Nestlé, began to complain that their morning coffee was not as strong as before and tasted thin. The story spread quickly online, and coffee news sites wrote about the backlash again this week.",
+        "Most of the complaints first appeared on Reddit and TikTok. Some customers said a coffee they had enjoyed for years no longer tasted good. Others compared old and new boxes and noticed that the weight printed on the package was lower.",
+        "Reporters then checked the numbers. According to Business Insider, a sleeve of ten Melozio capsules for Nespresso's Vertuo machines seems to have dropped from 125 grams of coffee to 108 grams. That is almost 14 percent less coffee, but the price did not go down.",
+        "There is a special word for this: shrinkflation. It happens when a company keeps the price of a product the same but quietly puts less inside the package. Shoppers pay the same money for a smaller amount. In Canada, the national statistics office even counts a smaller pack at the same price as a price increase.",
+        "Nespresso has confirmed that it changed some of its capsules. The company says it created a new two-step roasting process to bring out better flavors, and that coffee drinkers tested the new recipe before it reached shops. It also says customers who prefer the old taste can speak to its coffee specialists.",
+        "Why would a company make this kind of change? In late 2024, when coffee beans were very expensive, Nestlé said it planned to raise prices and make some packs smaller. Arabica coffee reached a record price of about $4.41 a pound in February 2025. Since November 2026, coffee prices have been about 40 percent lower than that record, but the smaller capsules are still on the shelves.",
+        "Experts say shoppers often get angrier about shrinkflation than about a simple price rise, because it feels hidden. Taste matters too: less coffee in each capsule can really change the cup. Vertuo owners also have few other choices, because their machines cannot use capsules from other brands.",
+        "For now, many loyal customers are reading labels more carefully. Some compare the weight printed on each box, and others are trying different coffees. The story is a useful reminder for all of us: when you buy food or drinks, check how much is inside, not only how much it costs."
+      ],
+      "v": [
+        "capsule",
+        "shrinkflation",
+        "complain",
+        "backlash",
+        "recipe",
+        "loyal"
+      ],
+      "q": [
+        "What did Nespresso customers complain about?",
+        "Where did most of the complaints first appear, and what did some people notice on the boxes?",
+        "How much coffee was in a sleeve of ten Melozio capsules before and after the change?",
+        "What reason does Nespresso give for changing some of its capsules?",
+        "Why do experts say shrinkflation makes shoppers angrier than a normal price rise?"
+      ],
+      "f": [
+        "How do you usually make your coffee or tea at home?",
+        "Have you ever noticed a product getting smaller while the price stayed the same? What was it?",
+        "Would you prefer a company to raise its price or to make its product smaller? Why?",
+        "Do you read the weight or size on a package before you buy it?",
+        "Are you a loyal customer of any brand? What would make you stop buying it?"
+      ]
+    },
+    {
+      "c": 4,
+      "l": 2,
+      "d": "2026-12-27",
+      "a": [
+        "newspaper",
+        "globe"
+      ],
+      "t": "Why Do Cats Have Slit Pupils? A Study of 721 Mammals Offers a New Answer",
+      "src": "Based on reporting by Phys.org and the journal Proceedings of the Royal Society B.",
+      "p": [
+        "Look closely at a house cat in bright sunlight and you will see that the black centre of its eye, the pupil, has shrunk to a thin vertical line. Humans, by contrast, have round pupils. For decades, scientists have tried to explain why some mammals have slit-shaped pupils, and a new study suggests that the most popular answer may be wrong.",
+        "The research appeared in the journal Proceedings of the Royal Society B on December 23, 2026, and the science news site Phys.org reported on it the following day. It was carried out by two researchers in Sydney, Australia: Jesse Parsons, an independent scientist, and John Morris of Westmead Hospital.",
+        "The pair studied 721 species of land mammals. They sorted the animals' pupils into four shapes (round, vertical slit, vertically oval and horizontal) and then compared these shapes with information about each animal's diet, the way it finds food, the time of day it is active, its body size and the angle of its eye sockets.",
+        "Until now, many experts believed that vertical pupils mainly helped ambush hunters, animals such as cats that wait quietly and then jump on their prey. Another common idea was that slit pupils protect sensitive eyes from strong light. The new data did not support either explanation. The researchers found no clear link to ambush hunting; in fact, only about one in five ambush predators in the study had vertical pupils.",
+        "Surprisingly, slit pupils turned out to be common among plant-eaters. Koalas, chinchillas, some gerbils and bamboo rats all have them. What these animals tend to share is a small body, a habit of being active at night or at dusk, and eye sockets that point in a more upright direction.",
+        "To understand why this shape might be useful, the team built a computer model of a cat's eye and traced how rays of light travel through it. When the pupil narrowed in dim, twilight-like conditions, a vertical slit let in about 11 percent more light from the sides than a round pupil did.",
+        "This suggests that vertical pupils may help small nocturnal animals with peripheral vision, which means seeing what is happening to their left and right without turning their heads. For a small animal, spotting movement at the edge of its view in the dark could mean finding food or noticing danger in time.",
+        "The authors are careful about their conclusions. Their idea is based on a model, not on tests with living animals, so it does not yet prove that these creatures actually see better or survive longer. The study also did not examine whether slit pupils reduce glare from the sky above.",
+        "Even so, the work shows how a large comparison across hundreds of species can challenge ideas that have been repeated for years. The next step will be to test the theory in real animals, which could finally explain what that thin black line in a cat's eye is really for."
+      ],
+      "v": [
+        "pupil",
+        "nocturnal",
+        "predator",
+        "ambush",
+        "peripheral",
+        "dim"
+      ],
+      "q": [
+        "How many mammal species did the two researchers study, and what information did they compare?",
+        "What were the two older explanations for vertical pupils, and what did the new study find about them?",
+        "Which kinds of animals turned out to have slit pupils most often?",
+        "What did the computer model of a cat's eye show about vertical and round pupils in dim light?",
+        "Why do the authors say their conclusions are not yet proven?"
+      ],
+      "f": [
+        "Have you ever noticed the shape of an animal's pupils, for example a cat's or a goat's? What did you see?",
+        "Do you think it is worth spending time and money on research about animal eyes? Why or why not?",
+        "How good is your own peripheral vision? In which situations, such as driving or playing sports, is it important?",
+        "The study challenged an idea that many experts had repeated for years. Can you think of something you once believed that later turned out to be wrong?",
+        "If you could study any animal for a year, which one would you choose and what question would you try to answer?"
+      ]
+    },
+    {
+      "c": 5,
+      "l": 0,
+      "d": "2026-12-27",
+      "a": [
+        "robot",
+        "tablet"
+      ],
+      "t": "How Does AI Make a Picture from Words?",
+      "src": "Based on reporting by Built In and How-To Geek.",
+      "p": [
+        "You type a few words, like \"a cat on a red chair.\" A few seconds later, you see a new picture. Tools like Midjourney, DALL-E and Stable Diffusion can do this. But how do they work?",
+        "Most of these tools use a method called \"diffusion.\" The main idea is surprising. The AI starts with noise. Noise looks like the grey dots on an old TV screen. There is no picture in it at all.",
+        "First, the AI must learn. During training, it sees a very large number of real pictures. Step by step, the computer adds a little noise to each picture. In the end, the picture is only noise.",
+        "Then the AI practices the opposite job. It looks at a noisy picture and guesses which part is noise. It removes a small part of the noise. It does this again and again. Slowly, it learns how to make a clear picture from a messy one.",
+        "When you write a prompt, the AI begins with new random noise. It cleans the noise away in many small steps. Your words guide each step, so the dots slowly become a cat on a red chair.",
+        "Because the noise is random, every picture is different. You can use the same words twice and get two new pictures. More steps usually give more detail, but they also take more time.",
+        "These tools are not perfect. Sometimes a person in the picture has too many fingers. You can fix small problems with a tool called \"generative fill.\" It erases one part of the picture and makes that part again.",
+        "So be patient and try different words. Describe the colors, the place and the style clearly. A good picture often needs a few tries, so do not stop after the first one."
+      ],
+      "v": [
+        "noise",
+        "guess",
+        "remove",
+        "random",
+        "detail",
+        "erase"
+      ],
+      "q": [
+        "What method do most AI image tools use?",
+        "What does noise look like, according to the article?",
+        "What does the computer do to real pictures during training?",
+        "Why is every new picture different, even with the same words?",
+        "What can you do if a person in the picture has too many fingers?"
+      ],
+      "f": [
+        "Have you ever made a picture with an AI tool? What did you make?",
+        "What picture would you like an AI tool to make for you today?",
+        "Do you think AI pictures are real art? Why or why not?",
+        "Would you use an AI picture for a school project or for work? Why?",
+        "Do you prefer to draw or take photos yourself, or to use AI? Why?"
       ]
     }
   ]
