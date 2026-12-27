@@ -105,3 +105,7 @@ Do not write lessons about religious holidays (for example Christmas).
 - Save it as `img/lessons/lesson-N.jpg` (960×720, JPEG quality ~82) and a thumbnail `img/lessons/t/lesson-N.jpg` (480×360), where N is the lesson's position in the full list (base lessons + EXTRA.lessons).
 - Add N to the photo index list in `app.js` (search for "lesson photos (img/lessons/lesson-N.jpg)"), and add the photographer's name and Unsplash photo id to `PHOTO_CREDIT` just below it (the credit shows in small text on the photo).
 - Unsplash trick when the shell can't download: open `https://unsplash.com/photos/<id>/download?w=960` in the browser to learn the image ID, then open `https://images.unsplash.com/<photo-id>?w=960&h=720&fit=crop&q=85` in a 960×720 browser window; the page capture is the finished photo.
+
+## Picture-dictionary posters
+- Each lesson can show a vocabulary poster under the Vocabulary exercise: `img/posters/lesson-N.jpg` (1080×1350, JPEG ~80).
+- To add one, save the file and add N to the poster index list in `app.js` (search for "picture-dictionary posters"). The owner supplies the posters; do not generate them.
