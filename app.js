@@ -376,9 +376,9 @@ CAT.push(["News","background:#e6e9f5;color:#2d3a7a;","Science, space, technology
 if(typeof EXTRA!=='undefined'){Object.assign(V,EXTRA.words||{});Object.assign(F,EXTRA.forms||{});(EXTRA.lessons||[]).forEach(l=>LS.push(l));}
 
 /* ---------- lesson photos (img/lessons/lesson-N.jpg) ---------- */
-[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,64,65,66,67,68,69,70,71,72,73,74,75].forEach(i=>{if(LS[i]&&!LS[i].img)LS[i].img='/img/lessons/lesson-'+i+'.jpg';});
+[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81].forEach(i=>{if(LS[i]&&!LS[i].img)LS[i].img='/img/lessons/lesson-'+i+'.jpg';});
 /* photo credits (free stock photos): index -> [photographer, unsplash photo id] */
-const PHOTO_CREDIT={70:['Ryan Waring','164_6wVEHfI'],71:['CardMapr.nl','XH2JFgT4Abc'],72:['Kristin Whylly','Ugc7Ev16XRc'],73:['Lauren Kay','upENrpI3bAY'],74:['tanvi sharma','-4bD2p5zbdA'],75:['Jakub \u017berdzicki','IWAiMMBVY9E']};
+const PHOTO_CREDIT={70:['Ryan Waring','164_6wVEHfI'],71:['CardMapr.nl','XH2JFgT4Abc'],72:['Kristin Whylly','Ugc7Ev16XRc'],73:['Lauren Kay','upENrpI3bAY'],74:['tanvi sharma','-4bD2p5zbdA'],75:['Jakub \u017berdzicki','IWAiMMBVY9E'],76:['Andrey Matveev','AKEMh3y86dE'],77:['Fayaz Ahmed Sunny','LlniHzPB1a8'],78:['Bernd Dittrich','l6sBLZr9mkQ'],79:['Jisu Han','-LQJ7fB9amY'],80:['Pavel Brodsky','auK19KSCKM8'],81:['Aerps.com','dg6brj2PnOg']};
 Object.keys(PHOTO_CREDIT).forEach(i=>{if(LS[i]&&!LS[i].cr)LS[i].cr={n:PHOTO_CREDIT[i][0],u:'https://unsplash.com/photos/'+PHOTO_CREDIT[i][1],s:'Unsplash'};});
 
 /* ---------- app ---------- */
