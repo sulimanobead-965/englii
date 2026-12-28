@@ -2080,3 +2080,165 @@ Small text in the bottom-right corner: englii.app
 Labels must be clear, readable and evenly spread so they don't overlap.
 Every word and IPA must be spelled correctly.
 ```
+
+## Lesson 82: Michelin: How a Punctured Bicycle Tyre Led to a Famous Guide
+
+```
+Create a soft watercolor-and-ink illustrated English vocabulary poster, portrait 4:5. Warm, cheerful colours, clean and friendly, like a picture book.
+
+At the top, a big bold dark-brown hand-lettered title: "From Tyres to Travel Guides"
+with the IPA under it: /frɒm ˈtaɪəz tə ˈtrævl ɡaɪdz/
+
+Scene: a cosy 1890s French rubber workshop where two brothers repair a bicycle with a flat tyre; on a side table lies a red travel guidebook, and through a window a small restaurant where a man quietly tastes food and takes notes. People are modestly dressed (men in smart or casual clothes; women in long modest clothing with a headscarf). No brand names, no logos, no real people. Also: no Michelin name, no Michelin Man figure, no star symbols or logos.
+
+Label these 8 items with clean thin black leader lines. Each label: the word in bold dark text, with its IPA in smaller text under it. Spell everything EXACTLY:
+
+1. Puncture /ˈpʌŋktʃə/ → a small hole in the tyre with air hissing out
+2. Detachable /dɪˈtætʃəbl/ → a tyre being lifted off the wheel
+3. Tyre /ˈtaɪə/ → a rubber tyre on the wall
+4. Durable /ˈdjʊərəbl/ → a strong tyre rolling over stones
+5. Mascot /ˈmæskɒt/ → a small friendly original cartoon mascot on a shelf
+6. Guidebook /ˈɡaɪdbʊk/ → the red guidebook
+7. Inspector /ɪnˈspektə/ → the man tasting food with a notebook
+8. Anonymous /əˈnɒnɪməs/ → the inspector's face hidden behind a menu
+
+Small text in the bottom-right corner: englii.app
+
+Labels must be clear, readable and evenly spread so they don't overlap.
+Every word and IPA must be spelled correctly.
+```
+
+## Lesson 83: How Kuwait Pays: Cards, Phones and Cash in 2026
+
+```
+Create a soft watercolor-and-ink illustrated English vocabulary poster, portrait 4:5. Warm, cheerful colours, clean and friendly, like a picture book.
+
+At the top, a big bold dark-brown hand-lettered title: "How People Pay"
+with the IPA under it: /haʊ ˈpiːpl peɪ/
+
+Scene: a bright café checkout in Kuwait where a customer taps his phone on a card machine while another pays with a card, and a little cash sits on the counter. People are modestly dressed (men in smart or casual clothes; women in long modest clothing with a headscarf). No brand names, no logos, no real people. Also: no real bank names, no real banknote designs, no flags.
+
+Label these 8 items with clean thin black leader lines. Each label: the word in bold dark text, with its IPA in smaller text under it. Spell everything EXACTLY:
+
+1. Transaction /trænˈzækʃn/ → a receipt printing
+2. Terminal /ˈtɜːmɪnl/ → the card machine
+3. Instant /ˈɪnstənt/ → a phone screen with a lightning icon and a green tick
+4. Debit Card /ˈdebɪt kɑːd/ → a bank card
+5. Cash /kæʃ/ → banknotes and coins
+6. Average /ˈævərɪdʒ/ → a small bar chart with a middle line on a poster
+7. Smartphone /ˈsmɑːtfəʊn/ → the phone
+8. Cashier /kæˈʃɪə/ → the cashier
+
+Small text in the bottom-right corner: englii.app
+
+Labels must be clear, readable and evenly spread so they don't overlap.
+Every word and IPA must be spelled correctly.
+```
+
+## Lesson 84: Oliebollen: The Sweet Dough Balls of a Dutch New Year
+
+```
+Create a soft watercolor-and-ink illustrated English vocabulary poster, portrait 4:5. Warm, cheerful colours, clean and friendly, like a picture book.
+
+At the top, a big bold dark-brown hand-lettered title: "Dutch New Year Treats"
+with the IPA under it: /dʌtʃ njuː jɪə triːts/
+
+Scene: a little wooden street stall in a Dutch town on a cold winter evening, where a cook fries round dough balls and sprinkles them with powdered sugar for a queue of people. People are modestly dressed (men in smart or casual clothes; women in long modest clothing with a headscarf). No brand names, no logos, no real people. Also: no alcohol, no religious symbols.
+
+Label these 8 items with clean thin black leader lines. Each label: the word in bold dark text, with its IPA in smaller text under it. Spell everything EXACTLY:
+
+1. Dough /dəʊ/ → a big bowl of dough
+2. Batter /ˈbætə/ → a spoonful dropping into the oil
+3. Fry /fraɪ/ → the bubbling oil
+4. Crispy /ˈkrɪspi/ → a golden ball close up
+5. Sprinkle /ˈsprɪŋkl/ → a hand sprinkling sugar
+6. Stall /stɔːl/ → the wooden stall
+7. Powdered Sugar /ˈpaʊdəd ˈʃʊɡə/ → the white sugar
+8. Paper Bag /ˈpeɪpə bæɡ/ → a paper bag of treats
+
+Small text in the bottom-right corner: englii.app
+
+Labels must be clear, readable and evenly spread so they don't overlap.
+Every word and IPA must be spelled correctly.
+```
+
+## Lesson 85: Decaf Coffee: How the Caffeine Comes Out
+
+```
+Create a soft watercolor-and-ink illustrated English vocabulary poster, portrait 4:5. Warm, cheerful colours, clean and friendly, like a picture book.
+
+At the top, a big bold dark-brown hand-lettered title: "Taking Out the Caffeine"
+with the IPA under it: /ˈteɪkɪŋ aʊt ðə ˈkæfiːn/
+
+Scene: a cheerful cut-away of a decaf coffee factory: green beans soaking in big water tanks, pipes, a charcoal filter, and sacks being loaded onto a ship. People are modestly dressed (men in smart or casual clothes; women in long modest clothing with a headscarf). No brand names, no logos, no real people. Also: no brand names.
+
+Label these 8 items with clean thin black leader lines. Each label: the word in bold dark text, with its IPA in smaller text under it. Spell everything EXACTLY:
+
+1. Soak /səʊk/ → beans in a water tank
+2. Solvent /ˈsɒlvənt/ → a glass bottle of clear liquid
+3. Dissolve /dɪˈzɒlv/ → tiny crystals fading away in water
+4. Charcoal /ˈtʃɑːkəʊl/ → the black charcoal filter
+5. Absorb /əbˈzɔːb/ → arrows going into the filter
+6. Caffeine /ˈkæfiːn/ → tiny molecule shapes leaving the beans
+7. Green Beans /ɡriːn biːnz/ → a tray of green beans
+8. Shipment /ˈʃɪpmənt/ → sacks loaded onto a ship
+
+Small text in the bottom-right corner: englii.app
+
+Labels must be clear, readable and evenly spread so they don't overlap.
+Every word and IPA must be spelled correctly.
+```
+
+## Lesson 86: Big Boats Race from Sydney to Hobart
+
+```
+Create a soft watercolor-and-ink illustrated English vocabulary poster, portrait 4:5. Warm, cheerful colours, clean and friendly, like a picture book.
+
+At the top, a big bold dark-brown hand-lettered title: "A Big Sailing Race"
+with the IPA under it: /ə bɪɡ ˈseɪlɪŋ reɪs/
+
+Scene: a sunny harbour full of white yachts starting a long ocean race, with a small map in the corner showing the route across a narrow sea. People are modestly dressed (men in smart or casual clothes; women in long modest clothing with a headscarf). No brand names, no logos, no real people. Also: no flags, no sponsor logos.
+
+Label these 8 items with clean thin black leader lines. Each label: the word in bold dark text, with its IPA in smaller text under it. Spell everything EXACTLY:
+
+1. Yacht /jɒt/ → a big racing yacht
+2. Harbour /ˈhɑːbə/ → the harbour
+3. Crew /kruː/ → sailors on deck
+4. Fleet /fliːt/ → the group of boats
+5. Strait /streɪt/ → the narrow sea on the map
+6. Sail /seɪl/ → a white sail
+7. Wave /weɪv/ → a big wave
+8. Lighthouse /ˈlaɪthaʊs/ → a lighthouse on the coast
+
+Small text in the bottom-right corner: englii.app
+
+Labels must be clear, readable and evenly spread so they don't overlap.
+Every word and IPA must be spelled correctly.
+```
+
+## Lesson 87: Proton Launches a Free AI Translator That Protects Your Privacy
+
+```
+Create a soft watercolor-and-ink illustrated English vocabulary poster, portrait 4:5. Warm, cheerful colours, clean and friendly, like a picture book.
+
+At the top, a big bold dark-brown hand-lettered title: "A Private AI Translator"
+with the IPA under it: /ə ˈpraɪvət ˌeɪ ˈaɪ trænzˈleɪtə/
+
+Scene: a person at a laptop translating a document from one language to another, with a padlock and privacy symbols around the screen. People are modestly dressed (men in smart or casual clothes; women in long modest clothing with a headscarf). No brand names, no logos, no real people. Also: no company names or logos.
+
+Label these 8 items with clean thin black leader lines. Each label: the word in bold dark text, with its IPA in smaller text under it. Spell everything EXACTLY:
+
+1. Translation /trænsˈleɪʃn/ → two text boxes in different languages
+2. Encrypt /ɪnˈkrɪpt/ → a padlock over the text
+3. Layout /ˈleɪaʊt/ → a document whose columns stay the same
+4. Dictation /dɪkˈteɪʃn/ → a microphone icon
+5. Alternative /ɔːlˈtɜːnətɪv/ → a signpost with two arrows
+6. Accurate /ˈækjərət/ → a target with a dart in the middle
+7. Formal /ˈfɔːml/ → a formal letter with a tie icon
+8. Laptop /ˈlæptɒp/ → the laptop
+
+Small text in the bottom-right corner: englii.app
+
+Labels must be clear, readable and evenly spread so they don't overlap.
+Every word and IPA must be spelled correctly.
+```
