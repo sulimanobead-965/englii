@@ -381,7 +381,7 @@ if(typeof EXTRA!=='undefined'){Object.assign(V,EXTRA.words||{});Object.assign(F,
 const PHOTO_CREDIT={70:['Ryan Waring','164_6wVEHfI'],71:['CardMapr.nl','XH2JFgT4Abc'],72:['Kristin Whylly','Ugc7Ev16XRc'],73:['Lauren Kay','upENrpI3bAY'],74:['tanvi sharma','-4bD2p5zbdA'],75:['Jakub \u017berdzicki','IWAiMMBVY9E'],76:['Andrey Matveev','AKEMh3y86dE'],77:['Fayaz Ahmed Sunny','LlniHzPB1a8'],78:['Bernd Dittrich','l6sBLZr9mkQ'],79:['Jisu Han','-LQJ7fB9amY'],80:['Pavel Brodsky','auK19KSCKM8'],81:['Aerps.com','dg6brj2PnOg'],82:['Marija Zaric','-hE93kISEo4'],83:['Clay Banks','tgquMvhNLc4'],84:['Bern Fresen','qAWrzGCDpzM'],85:['Nathan Dumlao','ybn7jei_-i4'],86:['John Bell','70WS-H8l4tk'],87:['Ling App','p5VW_ZUon7o']};
 Object.keys(PHOTO_CREDIT).forEach(i=>{if(LS[i]&&!LS[i].cr)LS[i].cr={n:PHOTO_CREDIT[i][0],u:'https://unsplash.com/photos/'+PHOTO_CREDIT[i][1],s:'Unsplash'};});
 /* picture-dictionary posters (img/posters/lesson-N.jpg) */
-[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,54,55,56,57,58,60,61,62,63,64,65,67,69,70,71,72,73,74,75,76,77,78,79,80,81].forEach(i=>{if(LS[i]&&!LS[i].poster)LS[i].poster='/img/posters/lesson-'+i+'.jpg';});
+[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,54,55,56,57,58,60,61,62,63,64,65,67,69,70,71,72,73,74,75,76,77,78,79,80,81,82,83,85,86,87].forEach(i=>{if(LS[i]&&!LS[i].poster)LS[i].poster='/img/posters/lesson-'+i+'.jpg';});
 
 /* ---------- app ---------- */
 const ICON={

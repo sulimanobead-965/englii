@@ -108,4 +108,5 @@ Do not write lessons about religious holidays (for example Christmas).
 
 ## Picture-dictionary posters
 - Each lesson can show a vocabulary poster under the Vocabulary exercise: `img/posters/lesson-N.jpg` (1080×1350, JPEG ~80).
+- Also save a 900×1125 WebP copy as `img/posters/w/lesson-N.webp` (the page loads this lighter version).
 - To add one, save the file and add N to the poster index list in `app.js` (search for "picture-dictionary posters"). The owner supplies the posters; do not generate them.
