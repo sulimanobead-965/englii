@@ -330,3 +330,25 @@ button.soc{border:0;padding:0;cursor:pointer;font:inherit}
 .pic-cr a{color:inherit;text-decoration:none}
 
 .poster .sub{margin:4px 0 12px}.poster a{display:block}.poster img{display:block;width:100%;max-width:560px;height:auto;aspect-ratio:4/5;background:#f6efe4;margin:0 auto;border-radius:14px;box-shadow:0 2px 10px rgba(0,0,0,.08)}
+
+/* language switch */
+.langbtn{display:inline-flex;align-items:center;gap:4px;height:34px;padding:0 10px;border:1px solid #d6dbe6;border-radius:999px;background:#fff;color:#1e3a8a;font:inherit;font-weight:700;font-size:13px;cursor:pointer}
+.langbtn .lg-l{font-family:"Noto Sans Arabic","Open Sans",sans-serif;line-height:1}
+html.lang-ar .langbtn .lg-l{font-family:"Open Sans",sans-serif}
+/* Arabic translations under English lesson text */
+.tr{font-family:"Noto Sans Arabic",sans-serif;direction:rtl;text-align:right;color:#55607a;line-height:1.85}
+.tr-p{margin:-6px 0 16px;padding:8px 12px;border-right:3px solid #c7d3ef;background:#f6f8fd;border-radius:6px;font-size:15px}
+.tr-q{margin:-4px 0 12px;padding-right:26px;font-size:14px}
+.tr-h{margin:4px 0 6px;font-size:16px;font-weight:600;color:#3b4a6b}
+.tr-c{display:block;margin-top:4px;font-size:13px;font-weight:600;color:#5c6680}
+/* Arabic interface: right to left, lesson text stays left to right */
+html.lang-ar body{font-family:"Noto Sans Arabic","Open Sans",sans-serif}
+html.lang-ar .para,html.lang-ar .at,html.lang-ar .hero h1,html.lang-ar .q>div,html.lang-ar .vw,html.lang-ar .def,html.lang-ar .exs,html.lang-ar .ct,html.lang-ar .today-t,html.lang-ar .hit-t,html.lang-ar .qz-q,html.lang-ar .qz-word,html.lang-ar .qz-opts,html.lang-ar .qz-card,html.lang-ar .qz-sent,html.lang-ar .ipa,html.lang-ar .src p,html.lang-ar .dt{direction:ltr;text-align:left;font-family:"Open Sans",sans-serif}
+html.lang-ar .q{direction:ltr}
+html.lang-ar .tr-q{direction:rtl}
+html.lang-ar .ct,html.lang-ar .today-t{text-align:right;direction:ltr;unicode-bidi:plaintext}
+.rb-lang{position:relative}.rb-l{position:absolute;right:-2px;bottom:-2px;min-width:16px;height:16px;padding:0 3px;border-radius:8px;background:#1e3a8a;color:#fff;font-size:10px;font-weight:700;line-height:16px;font-family:"Noto Sans Arabic","Open Sans",sans-serif}
+html.lang-ar .l-en{display:none}html:not(.lang-ar) .l-ar{display:none}
+.sp-r{display:flex;align-items:center;gap:10px}
+html.lang-ar .sp{font-family:"Noto Sans Arabic",sans-serif}
+html.lang-ar .sp .l-ar ul{padding-right:22px;padding-left:0}

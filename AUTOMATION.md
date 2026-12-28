@@ -110,3 +110,11 @@ Do not write lessons about religious holidays (for example Christmas).
 - Each lesson can show a vocabulary poster under the Vocabulary exercise: `img/posters/lesson-N.jpg` (1080×1350, JPEG ~80).
 - Also save a 900×1125 WebP copy as `img/posters/w/lesson-N.webp` (the page loads this lighter version).
 - To add one, save the file and add N to the poster index list in `app.js` (search for "picture-dictionary posters"). The owner supplies the posters; do not generate them.
+
+## Arabic translation (required)
+The site has an English/Arabic switch (globe button). Lessons stay in English; their Arabic translation lives in `i18n/ar.js`, keyed by the exact English lesson title.
+- For every NEW lesson, add to `i18n/ar.js`: its title in `AR.t`, and a full entry in `AR.l` with `p` (one Arabic paragraph per English paragraph, same order), `q` and `f` (one Arabic line per question, same order).
+- Backfill: each run, also add full `AR.l` entries for 3 older visible lessons that do not have one yet, newest first, until every visible lesson is translated. Every lesson title must always be in `AR.t`.
+- Write natural Modern Standard Arabic, faithful to the English. Keep names, brands and numbers as in the English. Follow the OWNER'S CONTENT RULES.
+- New interface text in `app.js` must get its Arabic in `i18n.js` (`UI` for text, `ATTR` for aria-labels/placeholders).
+- After editing, bump `?v=` in the `loadAR` script URL in `i18n.js` and the cache name in `sw.js`.
