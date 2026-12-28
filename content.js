@@ -7358,6 +7358,13 @@ const EXTRA = {
         "tablet"
       ],
       "t": "Proton Launches a Free AI Translator That Protects Your Privacy",
+      "pics": [
+        [
+          "/img/vocab/lesson-87.jpg",
+          1,
+          "Vocabulary poster: words from this lesson with their pronunciation"
+        ]
+      ],
       "src": "Based on reporting by BetaNews and TechRadar, and Proton's own announcement.",
       "p": [
         "On 21 December 2026, the Swiss technology company Proton launched a new tool called Proton Translate. Proton is best known for its secure email service, Proton Mail. The new translator is free, and it works with 75 languages.",
