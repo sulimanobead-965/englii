@@ -125,7 +125,7 @@ function applyDir(){
   document.documentElement.dir=ar?'rtl':'ltr';
   document.documentElement.classList.toggle('lang-ar',ar);
   const b=document.getElementById('langbtn');
-  if(b){b.querySelector('.lg-l').textContent=ar?'EN':'ع';b.setAttribute('aria-label',ar?'English':'العربية');}
+  if(b)b.setAttribute('aria-label',ar?'English':'العربية');
 }
 function loadAR(cb){
   if(window.AR){cb&&cb();return;}

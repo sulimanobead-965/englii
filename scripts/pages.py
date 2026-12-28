@@ -8,7 +8,7 @@ ig = re.search(r'(<a id="ig".*?</a>)', SOC, re.S).group(1)
 def both(en, ar):
     return f'<div class="l-en">{en}</div><div class="l-ar" dir="rtl" lang="ar">{ar}</div>'
 
-GLOBE = '<button type="button" class="langbtn" id="langbtn" data-lang aria-label="العربية"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18a14 14 0 0 1 0-18"/></svg><span class="lg-l">ع</span></button>'
+GLOBE = '<button type="button" class="langbtn" id="langbtn" data-lang aria-label="العربية"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18a14 14 0 0 1 0-18"/></svg></button>'
 
 def page(slug, title, desc, body, script=''):
     return f'''<!doctype html>
