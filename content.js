@@ -3012,6 +3012,346 @@ const EXTRA = {
         "She used an eraser to ",
         " the wrong answer."
       ]
+    ],
+    "puncture": [
+      "/ˈpʌŋktʃər/",
+      "n.",
+      "ثقب (في الإطار)",
+      "a small hole made by a sharp object, especially in a tyre",
+      [
+        "We had a ",
+        " on the way home, so Dad changed the wheel."
+      ]
+    ],
+    "detachable": [
+      "/dɪˈtætʃəbəl/",
+      "adj.",
+      "قابل للفصل",
+      "able to be removed from the thing it is fixed to",
+      [
+        "My jacket has a ",
+        " hood that I take off in summer."
+      ]
+    ],
+    "mascot": [
+      "/ˈmæskɑt/",
+      "n.",
+      "تميمة؛ شخصية رمزية",
+      "a person, animal or figure that represents a team, event or company",
+      [
+        "The football club's ",
+        " is a big smiling lion."
+      ]
+    ],
+    "anonymous": [
+      "/əˈnɑnəməs/",
+      "adj.",
+      "مجهول الهوية",
+      "with a name that is not known or not made public",
+      [
+        "An ",
+        " visitor left a kind note for the teacher."
+      ]
+    ],
+    "inspector": [
+      "/ɪnˈspɛktər/",
+      "n.",
+      "مفتّش",
+      "a person whose job is to check that something is done properly",
+      [
+        "The ",
+        " checked every room in the new hotel."
+      ]
+    ],
+    "durable": [
+      "/ˈdʊrəbəl/",
+      "adj.",
+      "متين؛ يدوم طويلاً",
+      "able to last a long time without breaking or wearing out",
+      [
+        "These ",
+        " boots lasted me five winters."
+      ]
+    ],
+    "transaction": [
+      "/trænˈzækʃən/",
+      "n.",
+      "معاملة (عملية مالية)",
+      "one act of paying, buying, selling or moving money",
+      [
+        "She checked her phone to see the last ",
+        " on her bank account."
+      ]
+    ],
+    "terminal": [
+      "/ˈtɝmənəl/",
+      "n.",
+      "جهاز الدفع (جهاز نقاط البيع)",
+      "a small machine in a shop that takes card payments",
+      [
+        "The cashier said the card ",
+        " was not working, so I paid in cash."
+      ]
+    ],
+    "instant": [
+      "/ˈɪnstənt/",
+      "adj.",
+      "فوري",
+      "happening at once, with no waiting",
+      [
+        "The bank sends an ",
+        " message to my phone after every payment."
+      ]
+    ],
+    "average": [
+      "/ˈævərɪdʒ/",
+      "n.",
+      "متوسط؛ معدّل",
+      "the usual or middle amount, found by adding numbers and dividing by how many there are",
+      [
+        "On ",
+        ", my family spends ten dinars a day on food."
+      ]
+    ],
+    "debit": [
+      "/ˈdɛbɪt/",
+      "adj.",
+      "مدين (بطاقة السحب المباشر من الحساب)",
+      "taking money straight from your own bank account",
+      [
+        "He paid for the shoes with his ",
+        " card, not his credit card."
+      ]
+    ],
+    "dough": [
+      "/doʊ/",
+      "n.",
+      "عجين؛ عجينة",
+      "a thick, soft mixture of flour and water used to make bread or cakes",
+      [
+        "She pressed the ",
+        " flat with her hands before baking it."
+      ]
+    ],
+    "fry": [
+      "/fraɪ/",
+      "v.",
+      "يقلي",
+      "to cook food in hot oil or fat",
+      [
+        "My uncle likes to ",
+        " fish and potatoes on Friday evenings."
+      ]
+    ],
+    "crispy": [
+      "/ˈkrɪspi/",
+      "adj.",
+      "مقرمش",
+      "hard and dry in a pleasant way, making a light sound when you bite it",
+      [
+        "The bread was soft inside with a ",
+        " crust on top."
+      ]
+    ],
+    "sprinkle": [
+      "/ˈsprɪŋkəl/",
+      "v.",
+      "يرشّ",
+      "to drop small amounts of something, like sugar or salt, over a surface",
+      [
+        "Please ",
+        " a little salt on the salad before you serve it."
+      ]
+    ],
+    "stall": [
+      "/stɔl/",
+      "n.",
+      "كشك / بسطة",
+      "a small shop or table, often outdoors, where things are sold",
+      [
+        "We bought fresh dates from a ",
+        " at the weekend market."
+      ]
+    ],
+    "batter": [
+      "/ˈbætər/",
+      "n.",
+      "خليط سائل (من الطحين والبيض والحليب)",
+      "a liquid mixture of flour, eggs and milk used for cooking",
+      [
+        "He dipped the vegetables in ",
+        " and cooked them until they were golden."
+      ]
+    ],
+    "soak": [
+      "/soʊk/",
+      "v.",
+      "يَنقَع",
+      "to leave something in a liquid so that it becomes completely wet",
+      [
+        "Before cooking, she likes to ",
+        " the rice in cold water for half an hour."
+      ]
+    ],
+    "solvent": [
+      "/ˈsɑːlvənt/",
+      "n.",
+      "مُذيب",
+      "a liquid that can dissolve another substance",
+      [
+        "The painter cleaned his brushes with a special ",
+        " to remove the oil paint."
+      ]
+    ],
+    "dissolve": [
+      "/dɪˈzɑːlv/",
+      "v.",
+      "يُذيب؛ يَذوب",
+      "to mix completely into a liquid and become part of it",
+      [
+        "Stir the tea until the sugar starts to ",
+        " completely."
+      ]
+    ],
+    "charcoal": [
+      "/ˈtʃɑːrkoʊl/",
+      "n.",
+      "الفحم النباتي",
+      "a black material made by burning wood slowly, used as fuel or in filters",
+      [
+        "My uncle grills the meat over ",
+        " because he loves the smoky taste."
+      ]
+    ],
+    "shipment": [
+      "/ˈʃɪpmənt/",
+      "n.",
+      "شُحنة",
+      "a quantity of goods sent together from one place to another",
+      [
+        "The shop is waiting for a new ",
+        " of phones to arrive next week."
+      ]
+    ],
+    "absorb": [
+      "/əbˈzɔːrb/",
+      "v.",
+      "يَمتَص",
+      "to take in a liquid, gas or other substance",
+      [
+        "A thick towel can ",
+        " a lot of water very quickly."
+      ]
+    ],
+    "yacht": [
+      "/jɑːt/",
+      "n.",
+      "يخت",
+      "a boat with sails or an engine, used for racing or for fun",
+      [
+        "We watched a white ",
+        " sail slowly past the beach."
+      ]
+    ],
+    "harbour": [
+      "/ˈhɑːrbər/",
+      "n.",
+      "ميناء؛ مرفأ",
+      "a safe area of water near land where boats and ships stay",
+      [
+        "The fishing boats came back to the ",
+        " before the storm."
+      ]
+    ],
+    "crew": [
+      "/kruː/",
+      "n.",
+      "طاقم",
+      "the group of people who work together on a boat, ship or plane",
+      [
+        "The ",
+        " cleaned the deck after the long trip."
+      ]
+    ],
+    "strait": [
+      "/streɪt/",
+      "n.",
+      "مضيق",
+      "a narrow area of sea between two pieces of land",
+      [
+        "The ferry crosses the ",
+        " in about two hours."
+      ]
+    ],
+    "fleet": [
+      "/fliːt/",
+      "n.",
+      "أسطول",
+      "a group of boats, ships or cars that move or work together",
+      [
+        "The whole ",
+        " of small boats left the port at sunrise."
+      ]
+    ],
+    "encrypt": [
+      "/ɪnˈkrɪpt/",
+      "v.",
+      "يُشفِّر",
+      "to change information into a secret code so that other people cannot read it",
+      [
+        "The bank will ",
+        " your password before it is stored."
+      ]
+    ],
+    "layout": [
+      "/ˈleɪˌaʊt/",
+      "n.",
+      "التنسيق؛ تخطيط الصفحة",
+      "the way text, pictures and other parts are arranged on a page",
+      [
+        "I like the clean ",
+        " of this magazine."
+      ]
+    ],
+    "dictation": [
+      "/dɪkˈteɪʃən/",
+      "n.",
+      "الإملاء الصوتي",
+      "speaking words aloud so that a person or machine can write them down",
+      [
+        "My phone's ",
+        " feature writes my messages while I drive."
+      ]
+    ],
+    "alternative": [
+      "/ɔlˈtɝnətɪv/",
+      "n.",
+      "بديل",
+      "another thing that you can choose instead of something else",
+      [
+        "Walking is a healthy ",
+        " to taking the car."
+      ]
+    ],
+    "accurate": [
+      "/ˈækjərət/",
+      "adj.",
+      "دقيق",
+      "correct and without mistakes",
+      [
+        "The new clock is more ",
+        " than my old watch."
+      ]
+    ],
+    "formal": [
+      "/ˈfɔrməl/",
+      "adj.",
+      "رسمي",
+      "serious and polite, used in official or important situations",
+      [
+        "Please write a ",
+        " email to the manager."
+      ]
     ]
   },
   "forms": {
@@ -3146,7 +3486,18 @@ const EXTRA = {
     "predators": "predator",
     "guesses": "guess",
     "removes": "remove",
-    "erases": "erase"
+    "erases": "erase",
+    "punctures": "puncture",
+    "inspectors": "inspector",
+    "transactions": "transaction",
+    "terminals": "terminal",
+    "fried": "fry",
+    "stalls": "stall",
+    "soaked": "soak",
+    "dissolved": "dissolve",
+    "absorbs": "absorb",
+    "yachts": "yacht",
+    "encrypted": "encrypt"
   },
   "lessons": [
     {
@@ -6753,6 +7104,292 @@ const EXTRA = {
         "Do you think AI pictures are real art? Why or why not?",
         "Would you use an AI picture for a school project or for work? Why?",
         "Do you prefer to draw or take photos yourself, or to use AI? Why?"
+      ]
+    },
+    {
+      "c": 0,
+      "l": 2,
+      "d": "2026-12-28",
+      "a": [
+        "car",
+        "book"
+      ],
+      "t": "Michelin: How a Punctured Bicycle Tyre Led to a Famous Guide",
+      "src": "Based on reporting by the Michelin Guide, Michelin and Encyclopedia.com.",
+      "p": [
+        "When people hear the name Michelin, many think of two very different things: car tyres and famous restaurant awards. The link seems strange, but it makes sense once you know how a small rubber workshop in France became a global brand.",
+        "The story begins in Clermont-Ferrand, where a family firm had made rubber goods such as balls and hoses since the 1830s. In the late 1880s, two brothers, André and Édouard Michelin, took charge of the struggling business and in 1889 founded Michelin et Compagnie. Surprisingly, its best seller was rubber brake pads for horse-drawn carriages.",
+        "That year, a cyclist brought in a damaged air-filled tyre that was fixed firmly to its wheel. Repairing the puncture took about three hours, plus a night of drying, and the repair still failed. The brothers saw an opportunity: what if a tyre could be removed and mended in minutes?",
+        "In 1891 they patented a detachable bicycle tyre that did exactly that. In a 1,200-kilometre race that autumn, their rider suffered five punctures yet won by about eight hours. By 1893, around 10,000 cyclists were riding on Michelin tyres.",
+        "The brothers soon turned their attention to cars. In 1895 they announced the first air-filled car tyre and tested it in a gruelling race. Their car finished last of the nine that reached the end, but it proved the idea could work.",
+        "They also understood marketing. In 1894, Édouard looked at a stack of tyres and remarked that, with arms, it would look like a man. The cartoonist O'Galop turned the idea into a drawing, and in 1898 the mascot Bibendum, better known as the Michelin Man, was unveiled.",
+        "Their cleverest idea, however, was a book. In 1900, when France had fewer than 3,000 cars, they published a free guide with maps, tyre-changing tips and lists of places to eat and sleep. The logic was simple: more driving meant more worn-out tyres to replace.",
+        "In 1920 the guide stopped being free, reportedly after André found copies being used to hold up a workbench in a tyre shop. Michelin also began sending anonymous inspectors to judge restaurants. The first stars appeared in 1926, and today the guide rates more than 15,000 restaurants in over 35 territories.",
+        "Michelin kept innovating. Its radial tyre, patented in 1946 and put on sale in 1949, proved far more durable than older designs. From one ruined bicycle tyre, the brothers built a company that shows how solving a small, annoying problem can open the road to enormous success."
+      ],
+      "v": [
+        "puncture",
+        "detachable",
+        "mascot",
+        "anonymous",
+        "inspector",
+        "durable"
+      ],
+      "q": [
+        "What did the Michelin family business make before the brothers took charge?",
+        "What problem did the cyclist's tyre show the brothers in 1889?",
+        "How did Michelin prove that its detachable tyre was useful?",
+        "Why did the brothers publish a free guide in 1900, when there were very few cars in France?",
+        "What changes did the guide go through from 1920 onwards?"
+      ],
+      "f": [
+        "Can you think of a product that was invented because someone was annoyed by a small problem?",
+        "Why do you think a tyre company's restaurant guide became so trusted around the world?",
+        "Do you think people really value things more when they have to pay for them? Why or why not?",
+        "How important is a mascot or logo to a company's success? Which mascots do you remember?",
+        "If you ran a company, what free service could you offer that would also help your business grow?"
+      ]
+    },
+    {
+      "c": 1,
+      "l": 0,
+      "d": "2026-12-28",
+      "a": [
+        "coins",
+        "bank"
+      ],
+      "t": "How Kuwait Pays: Cards, Phones and Cash in 2026",
+      "src": "Based on reporting by Times Kuwait, Al-Anba and The Edge for Economic Consultancy, using data from the Central Bank of Kuwait.",
+      "p": [
+        "Every day, people in Kuwait pay for food, petrol, clothes and coffee. New numbers from the Central Bank of Kuwait show how they pay, from January to November 2026.",
+        "In these months, people spent about 51.9 billion Kuwaiti dinars through banks. That is about 155 million dinars every day. Each day, there were about 4.6 million payments. One payment like this is called a transaction.",
+        "The biggest part was shopping in stores. Every day, people paid about 52.8 million dinars with cards at shop terminals, in Kuwait and in other countries. A terminal is the small machine next to the cash desk. You tap your card on it, and it takes the money from your account.",
+        "Online shopping was close behind. People paid about 46.8 million dinars a day on websites and apps.",
+        "Many people also used WAMD. This is an instant payment service. With WAMD, you can send money to another person's bank account in a few seconds. You use their mobile number. Every day, people sent about 32.6 million dinars this way.",
+        "Cash is still here, but it is smaller. On average, people took about 23.1 million dinars a day from ATMs. That is less than half of the money they paid in shops with cards.",
+        "At the end of November, there were about 8.27 million active bank cards in Kuwait. About 6.4 million were debit cards, which use your own money. The other 1.87 million were credit cards. With these, you borrow from the bank and pay later.",
+        "People also keep more money in Kuwaiti banks now. In November, deposits were about 62.6 billion dinars. That is around 6% more than one year before. The picture is clear: in Kuwait, paying with cards and phones is now much bigger than taking out cash."
+      ],
+      "v": [
+        "transaction",
+        "terminal",
+        "instant",
+        "average",
+        "debit"
+      ],
+      "tb": [
+        {
+          "t": "How much people in Kuwait paid each day (January to November 2026)",
+          "h": [
+            "Way to pay",
+            "Average per day (KD)"
+          ],
+          "r": [
+            [
+              "Card payments in shops",
+              "52.8 million"
+            ],
+            [
+              "Online payments",
+              "46.8 million"
+            ],
+            [
+              "WAMD instant transfers",
+              "32.6 million"
+            ],
+            [
+              "Cash from ATMs",
+              "23.1 million"
+            ]
+          ],
+          "n": "Source: Central Bank of Kuwait data, as reported by Times Kuwait and Al-Anba."
+        }
+      ],
+      "q": [
+        "How much money did people in Kuwait spend through banks every day?",
+        "What is a terminal, and where can you find one?",
+        "What can you do with the WAMD service?",
+        "Which was bigger: money paid in shops with cards or cash taken from ATMs?",
+        "What is the difference between a debit card and a credit card?"
+      ],
+      "f": [
+        "How do you usually pay in a shop: with a card, a phone or cash?",
+        "Do you shop online? What do you buy most often?",
+        "Have you ever sent money to a friend with your phone? Was it easy?",
+        "Do you think cash will disappear one day? Why or why not?",
+        "Is it easier to spend too much money with a card than with cash? Why?"
+      ]
+    },
+    {
+      "c": 2,
+      "l": 1,
+      "d": "2026-12-28",
+      "a": [
+        "jar",
+        "house"
+      ],
+      "t": "Oliebollen: The Sweet Dough Balls of a Dutch New Year",
+      "src": "Based on reporting by SBS Food, NOS, DutchNews and I amsterdam.",
+      "p": [
+        "This week, in towns and cities across the Netherlands, small wooden huts are busy selling one special snack. They are called oliebollen, which means \"oil balls\" in Dutch, and for many families the last days of the year would not feel complete without them.",
+        "An oliebol is a round ball of sweet dough that is fried in hot oil until it turns golden brown. The dough is made with simple things: flour, milk or water, yeast, a little sugar and salt. Many bakers also add raisins or currants, and some put in small pieces of apple.",
+        "When the balls come out of the oil, they are still hot and soft inside but slightly crispy on the outside. Before eating, people sprinkle them with a thick layer of powdered sugar. Eating one without getting white sugar on your coat is almost impossible.",
+        "The snack is very old. A Dutch cookbook from 1667 already had a recipe for \"oil cakes\", which were flatter than today's version and filled with raisins, apple and almonds. The round, airy oliebol that people know now became common much later, in the twentieth century.",
+        "Most people buy their oliebollen from a stall on the street. These stalls appear weeks before the end of the year, and in the last days of December some popular bakers have long lines of customers waiting in the cold. Every year, newspapers and websites also publish lists of the best oliebollen, and bakers are proud when their name is on them.",
+        "Next to the oliebollen, the stalls sell appelflappen. These are rings or pieces of apple covered in batter, fried in the same way and also dusted with sugar. Some families prefer to stay at home and fry both snacks together in their own kitchen.",
+        "Bakers like to try new ideas, too. In Amsterdam, some stalls now sell oliebollen filled with chocolate cream, pistachio or spiced pumpkin. One modern version, sometimes called the \"Dubai bol\", is even filled with pistachio cream and crispy kanafeh, the sweet pastry loved in many Arab countries.",
+        "On New Year's Eve, families and friends sit together, share a big bag of oliebollen and wait for midnight. On New Year's Day, thousands of brave people run into the cold sea or a lake for a New Year swim. For many Dutch people, these two traditions, the sweet snack and the icy swim, are the perfect way to start the year."
+      ],
+      "v": [
+        "dough",
+        "fry",
+        "crispy",
+        "sprinkle",
+        "stall",
+        "batter"
+      ],
+      "q": [
+        "What does the word oliebollen mean in English?",
+        "What simple ingredients are used to make the dough?",
+        "How were the \"oil cakes\" in the 1667 cookbook different from today's oliebollen?",
+        "What are appelflappen, and where can people buy them?",
+        "What do thousands of Dutch people do on New Year's Day?"
+      ],
+      "f": [
+        "Is there a special food that your family always eats at the end of the year or on a holiday?",
+        "Would you prefer to buy oliebollen from a street stall or make them at home? Why?",
+        "Why do you think fried and sweet foods are popular in cold winter months?",
+        "Do you like it when bakers add new flavours to old traditional snacks, or do you prefer the classic version?",
+        "Which sweet from your own country would you like visitors from the Netherlands to try?"
+      ]
+    },
+    {
+      "c": 3,
+      "l": 2,
+      "d": "2026-12-28",
+      "a": [
+        "beans",
+        "cup"
+      ],
+      "t": "Decaf Coffee: How the Caffeine Comes Out",
+      "src": "Based on reporting by Scientific American and Live Science.",
+      "p": [
+        "Many people love the taste and aroma of coffee but prefer to drink it in the evening without staying awake half the night. For them, decaffeinated coffee, usually called decaf, is the answer. Yet few drinkers stop to wonder how a natural substance that sits deep inside every bean can be taken out while the flavor stays behind.",
+        "The story goes back more than a century. According to a popular account, a German coffee merchant named Ludwig Roselius received a shipment of beans in the early 1900s that had been accidentally soaked in seawater. The beans had lost much of their caffeine, but they still tasted like coffee. Roselius turned this happy accident into a method, which he patented in 1906, and his company, Kaffee HAG, made decaf a familiar product across Europe.",
+        "His early process relied on benzene, a chemical that dissolved the caffeine well but is no longer used in food today. Since then, coffee makers have developed several cleaner techniques. All of them share one important rule: the work is done on green, unroasted beans, which are first moistened with water or steam so that the caffeine can move out of them more easily.",
+        "The most common approach is the solvent method. The wet beans are rinsed with a liquid such as ethyl acetate, a compound that also occurs naturally in some fruits, or methylene chloride. The solvent picks up the caffeine, and the beans are then washed and steamed to remove any remaining traces before they are dried.",
+        "A second approach uses only water. In the famous Swiss Water Process, which went into commercial use in the late 1970s or early 1980s, beans are first soaked in hot water to create a liquid full of coffee flavor. This liquid is passed through charcoal filters, which absorb the caffeine but let the flavor compounds through. Fresh beans are then placed in this special liquid, and their caffeine slowly moves out while their taste stays inside.",
+        "The third approach is the most high-tech. A scientist named Kurt Zosel patented it in 1970. Here, carbon dioxide, the same gas found in fizzy drinks, is put under enormous pressure, roughly 250 to 300 times normal air pressure. In this state it behaves like a liquid and pulls caffeine from the beans. The equipment is expensive, but the gas can be reused again and again.",
+        "No method is perfect. Depending on the technique, between about 94 and 98 percent of the caffeine is removed. In the United States, a coffee labeled decaf must have lost at least 97 percent of its original caffeine, while the European standard is even stricter. As a result, a typical cup of decaf still contains a few milligrams of caffeine, compared with roughly 80 to 100 milligrams in a regular cup.",
+        "Interestingly, the caffeine that is taken out is not simply thrown away. Companies often collect it and sell it to makers of soft drinks and other products. In this way, one industry's leftover becomes another industry's ingredient.",
+        "Decaf makes up about 12 percent of the coffee people drink around the world. The next time you order a cup in the evening, you might remember the long journey those beans have taken, from a soggy cargo of beans to modern machines full of water, charcoal and pressurized gas."
+      ],
+      "v": [
+        "soak",
+        "solvent",
+        "dissolve",
+        "charcoal",
+        "shipment",
+        "absorb"
+      ],
+      "q": [
+        "According to the popular account, what happened to the shipment of beans that Ludwig Roselius received?",
+        "Why are beans moistened before the caffeine is removed?",
+        "How does the Swiss Water Process remove caffeine without using chemical solvents?",
+        "What happens to carbon dioxide when it is put under very high pressure?",
+        "What usually happens to the caffeine after it is taken out of the beans?"
+      ],
+      "f": [
+        "Do you drink decaf coffee or tea? Why or why not?",
+        "Which of the three methods described in the text sounds the most interesting to you, and why?",
+        "Can you think of other famous inventions that started with an accident?",
+        "Should coffee companies tell customers which decaf method they use? Explain your view.",
+        "At what time of day do people in your country usually drink coffee, and does that affect their choice of drink?"
+      ]
+    },
+    {
+      "c": 4,
+      "l": 0,
+      "d": "2026-12-28",
+      "a": [
+        "ship",
+        "globe"
+      ],
+      "t": "Big Boats Race from Sydney to Hobart",
+      "src": "Based on reporting by ABC News (Australia), Taipei Times (AFP), Boating NZ and the official race website.",
+      "p": [
+        "A famous sailing race started in Australia on Saturday, 26 December 2026. It is the Sydney to Hobart Yacht Race. This year is the 81st race. The first race was in 1945.",
+        "The boats leave from Sydney Harbour. Then they sail south along the coast to Hobart, a city on the island of Tasmania. The trip is long, and the sea can be very rough.",
+        "This year, 91 yachts started the race. Some are small, and some are very big. Eight boats came from other places, like New Zealand, Hong Kong, Poland and the United States.",
+        "The first day was slow. The wind was very light in the evening, and the big boats almost stopped. Then the wind came back at night, and the boats moved much faster.",
+        "Four huge boats are fighting to finish first. Each one is about 30 metres long. On Monday morning, a boat called Tribeca Loyal was in front. It was about 120 nautical miles from Hobart. InfoTrack was second.",
+        "Tribeca Loyal is not a new boat. It used to have the name Comanche. With that name, it was the first boat to reach Hobart five times. Now it has a new owner and a new crew.",
+        "Two boats left the race early because of technical problems. The other 89 boats are still sailing. Many of the smaller boats must still cross Bass Strait. This piece of sea between Australia and Tasmania is often difficult.",
+        "The leaders may reach Hobart on Monday evening, Australian time, but this is not certain yet. The race has a second prize too. Experts compare the time of every boat with its size and type, so a small boat can also win. The whole fleet will need a few more days to reach Hobart."
+      ],
+      "v": [
+        "yacht",
+        "harbour",
+        "crew",
+        "strait",
+        "fleet"
+      ],
+      "q": [
+        "When did the race start, and when was the first race?",
+        "Where do the boats start, and where do they finish?",
+        "Why was the first day of the race slow?",
+        "What was the old name of Tribeca Loyal?",
+        "Why did two boats leave the race early?"
+      ],
+      "f": [
+        "Have you ever been on a boat? Did you like it?",
+        "Would you like to sail on the sea for many days? Why or why not?",
+        "Why do you think people enjoy dangerous sports like long sailing races?",
+        "Is it fair that a small boat can win a prize against big boats? Explain your answer.",
+        "What sports on the sea are popular in your country?"
+      ]
+    },
+    {
+      "c": 5,
+      "l": 1,
+      "d": "2026-12-28",
+      "a": [
+        "globe",
+        "tablet"
+      ],
+      "t": "Proton Launches a Free AI Translator That Protects Your Privacy",
+      "src": "Based on reporting by BetaNews and TechRadar, and Proton's own announcement.",
+      "p": [
+        "On 21 December 2026, the Swiss technology company Proton launched a new tool called Proton Translate. Proton is best known for its secure email service, Proton Mail. The new translator is free, and it works with 75 languages.",
+        "Proton Translate is powered by Lumo, the company's own AI assistant. People can use it in a web browser, and they do not need an account for basic use. Proton describes it as a private alternative to popular services like Google Translate.",
+        "The tool accepts several kinds of input. Users can type text, upload photos and documents, or speak into the microphone. With dictation, the tool first turns the spoken words into text and then translates them.",
+        "Documents are an important part of the service. Users can upload PDF files, Word documents and PowerPoint slides. The translated file can keep its original layout, and it appears side by side with the original, so the two versions are easy to compare.",
+        "There are also useful choices. A quick mode gives fast results, while a careful mode takes longer but is more accurate. Users can ask for a formal or casual style, choose a literal or natural translation, and explain who the text is for.",
+        "Privacy is the main selling point. According to Proton, text is encrypted before it leaves the computer, and the reply is unlocked inside the browser. The company says it keeps no logs and never uses people's words to train its AI. Processing happens on servers in Switzerland and other parts of Europe.",
+        "However, some reporters noted that Proton's AI server must still unlock and read the content in order to translate it, so users with very sensitive files should think carefully. There are limits, too: 2,000 characters per translation without an account, 5,000 with a free account and 10,000 for paying customers.",
+        "Proton also released a tool for developers, so other apps can add the translator. It costs about five dollars for one million characters. Proton says it first built the translator for its own staff, because it did not want to send private work to other services."
+      ],
+      "v": [
+        "encrypt",
+        "layout",
+        "dictation",
+        "alternative",
+        "accurate",
+        "formal"
+      ],
+      "q": [
+        "When did Proton launch Proton Translate, and how many languages does it support?",
+        "What are three ways that users can give the tool something to translate?",
+        "What is the difference between the quick mode and the careful mode?",
+        "What does Proton say happens to users' text before it leaves the computer?",
+        "Why did Proton first build the translator, according to the company?"
+      ],
+      "f": [
+        "Which translation app or website do you use most often, and why?",
+        "Would you trust an online tool to translate a private document? Why or why not?",
+        "Do you think AI translators will make learning a new language less important? Explain your answer.",
+        "When is a formal style better than a casual style in your own writing?",
+        "How much would you pay for a translation tool that promises to keep your words private?"
       ]
     }
   ]
