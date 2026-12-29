@@ -129,7 +129,7 @@ function applyDir(){
 }
 function loadAR(cb){
   if(window.AR){cb&&cb();return;}
-  const s=document.createElement('script');s.src='/i18n/ar.js?v=1';s.onload=()=>cb&&cb();s.onerror=()=>cb&&cb();document.head.appendChild(s);
+  const s=document.createElement('script');s.src='/i18n/ar.js?v=2';s.onload=()=>cb&&cb();s.onerror=()=>cb&&cb();document.head.appendChild(s);
 }
 window.I18N={
   tr,walk,

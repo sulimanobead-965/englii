@@ -3352,6 +3352,316 @@ const EXTRA = {
         "Please write a ",
         " email to the manager."
       ]
+    ],
+    "wallpaper": [
+      "/ˈwɔːlˌpeɪpər/",
+      "n.",
+      "ورق الجدران",
+      "thick paper with colours or patterns that people stick on the walls of a room",
+      [
+        "We chose blue ",
+        " with small flowers for the bedroom."
+      ]
+    ],
+    "soot": [
+      "/sʊt/",
+      "n.",
+      "السُّخام",
+      "black powder that smoke leaves behind when coal or wood burns",
+      [
+        "The old fireplace was covered in black ",
+        ", so we cleaned it carefully."
+      ]
+    ],
+    "cleaner": [
+      "/ˈkliːnər/",
+      "n.",
+      "مادة تنظيف",
+      "a product that you use to remove dirt from something",
+      [
+        "She sprayed some glass ",
+        " on the window and wiped it."
+      ]
+    ],
+    "putty": [
+      "/ˈpʌti/",
+      "n.",
+      "معجون",
+      "a soft material that you can press and shape with your fingers",
+      [
+        "My little brother pressed the ",
+        " into the shape of a small car."
+      ]
+    ],
+    "shape": [
+      "/ʃeɪp/",
+      "n.",
+      "شكل",
+      "the form of something, for example round, square or long",
+      [
+        "The cake was in the ",
+        " of a big red heart."
+      ]
+    ],
+    "licence": [
+      "/ˈlaɪsəns/",
+      "n.",
+      "ترخيص",
+      "an official document or permission that allows you to do something",
+      [
+        "The new café could not open until it received a ",
+        " from the city."
+      ]
+    ],
+    "branch": [
+      "/brɑːntʃ/",
+      "n.",
+      "فرع",
+      "one office or shop that is part of a larger company or bank",
+      [
+        "My bank opened a new ",
+        " near the shopping mall last month."
+      ]
+    ],
+    "multinational": [
+      "/ˌmʌltiˈnæʃənl/",
+      "adj.",
+      "متعدد الجنسيات",
+      "working in or involving many different countries",
+      [
+        "She works for a ",
+        " company with offices in twelve countries."
+      ]
+    ],
+    "expand": [
+      "/ɪkˈspænd/",
+      "v.",
+      "يوسّع",
+      "to become bigger or to make something bigger",
+      [
+        "The small bakery plans to ",
+        " and open two more shops next year."
+      ]
+    ],
+    "thorough": [
+      "/ˈθʌrə/",
+      "adj.",
+      "شامل؛ دقيق",
+      "done completely and carefully, without missing any part",
+      [
+        "After the trip, the mechanic gave the car a ",
+        " check before we drove it again."
+      ]
+    ],
+    "scrub": [
+      "/skrʌb/",
+      "v.",
+      "يفرك؛ ينظّف بالفرك",
+      "to clean something by rubbing it hard, often with a brush",
+      [
+        "My brother had to ",
+        " the pan for ten minutes to remove the burnt rice."
+      ]
+    ],
+    "clutter": [
+      "/ˈklʌtər/",
+      "n.",
+      "فوضى؛ أشياء متراكمة",
+      "a lot of things lying around in an untidy way",
+      [
+        "She removed the ",
+        " from her desk so she could finally find her pens."
+      ]
+    ],
+    "buckwheat": [
+      "/ˈbʌkwiːt/",
+      "n.",
+      "الحنطة السوداء",
+      "a plant whose small seeds are made into flour for noodles, pancakes and bread",
+      [
+        "These dark pancakes are made with ",
+        " flour instead of white flour."
+      ]
+    ],
+    "longevity": [
+      "/lɒnˈdʒevəti/",
+      "n.",
+      "طول العمر",
+      "living for a long time",
+      [
+        "Doctors say that daily walking may help with good health and ",
+        "."
+      ]
+    ],
+    "misfortune": [
+      "/mɪsˈfɔːtʃuːn/",
+      "n.",
+      "سوء الحظ؛ مصيبة",
+      "bad luck, or an unlucky event",
+      [
+        "Losing his wallet on the first day of the holiday was a real ",
+        "."
+      ]
+    ],
+    "weather": [
+      "/ˈweðər/",
+      "n.",
+      "الطقس",
+      "the conditions in the air outside, like sun, rain, wind or heat",
+      [
+        "The ",
+        " is sunny and warm today, so let's go to the beach."
+      ]
+    ],
+    "dry": [
+      "/draɪ/",
+      "adj.",
+      "جافّ",
+      "with no water or very little water",
+      [
+        "After three months with no rain, the garden was very ",
+        "."
+      ]
+    ],
+    "soil": [
+      "/sɔɪl/",
+      "n.",
+      "التربة",
+      "the top layer of the ground where plants grow",
+      [
+        "My grandfather puts good ",
+        " in the pots before he plants the seeds."
+      ]
+    ],
+    "trader": [
+      "/ˈtreɪdər/",
+      "n.",
+      "تاجر؛ متداول",
+      "a person who buys and sells things, like goods or shares, to make money",
+      [
+        "The ",
+        " bought a lot of tea when the price was low."
+      ]
+    ],
+    "jump": [
+      "/dʒʌmp/",
+      "v.",
+      "يقفز؛ يرتفع فجأة",
+      "to go up suddenly and by a large amount; to push yourself up into the air with your legs",
+      [
+        "Prices at the market often ",
+        " before the holidays."
+      ]
+    ],
+    "grandmaster": [
+      "/ˈɡrænˌmæstər/",
+      "n.",
+      "أستاذ دولي كبير (لقب في الشطرنج)",
+      "the highest title a chess player can earn",
+      [
+        "She became a ",
+        " at the age of only seventeen."
+      ]
+    ],
+    "tournament": [
+      "/ˈtʊənəmənt/",
+      "n.",
+      "بطولة",
+      "a competition with many players or teams and several games or rounds",
+      [
+        "Our school is holding a football ",
+        " next month."
+      ]
+    ],
+    "unbeaten": [
+      "/ʌnˈbiːtn/",
+      "adj.",
+      "لم يُهزم",
+      "not having lost any game or match",
+      [
+        "The team stayed ",
+        " for the whole season."
+      ]
+    ],
+    "outright": [
+      "/ˈaʊtraɪt/",
+      "adv.",
+      "منفردًا؛ بشكل قاطع",
+      "completely and clearly, without sharing with anyone else",
+      [
+        "Nobody else had as many votes, so she won the prize ",
+        "."
+      ]
+    ],
+    "opponent": [
+      "/əˈpəʊnənt/",
+      "n.",
+      "خصم",
+      "a person you play or compete against",
+      [
+        "He shook hands with his ",
+        " before the match began."
+      ]
+    ],
+    "prize": [
+      "/praɪz/",
+      "n.",
+      "جائزة",
+      "money or a thing given to someone who wins a competition",
+      [
+        "The first ",
+        " in the drawing contest was a new tablet."
+      ]
+    ],
+    "recommend": [
+      "/ˌrekəˈmend/",
+      "v.",
+      "يوصي / يقترح",
+      "to suggest that someone might like or should try something",
+      [
+        "My friend loves this café, so she wanted to ",
+        " it to everyone at work."
+      ]
+    ],
+    "candidate": [
+      "/ˈkændɪdət/",
+      "n.",
+      "مرشَّح / خيار محتمل",
+      "a person or thing that might be chosen from a group",
+      [
+        "Out of fifty phones in the shop, only one ",
+        " had everything I wanted."
+      ]
+    ],
+    "enormous": [
+      "/ɪˈnɔːməs/",
+      "adj.",
+      "هائل / ضخم جدًا",
+      "extremely large in size or amount",
+      [
+        "The new library has an ",
+        " collection of books in many languages."
+      ]
+    ],
+    "narrow": [
+      "/ˈnærəʊ/",
+      "v.",
+      "يُضيِّق / يحصر",
+      "to make a list or choice smaller by removing some options",
+      [
+        "We looked at ten flats and then tried to ",
+        " our choice down to two."
+      ]
+    ],
+    "precise": [
+      "/prɪˈsaɪs/",
+      "adj.",
+      "دقيق",
+      "very exact and correct in every detail",
+      [
+        "The recipe gives a ",
+        " amount of sugar, so measure it carefully."
+      ]
     ]
   },
   "forms": {
@@ -3497,7 +3807,12 @@ const EXTRA = {
     "dissolved": "dissolve",
     "absorbs": "absorb",
     "yachts": "yacht",
-    "encrypted": "encrypt"
+    "encrypted": "encrypt",
+    "jumped": "jump",
+    "traders": "trader",
+    "narrows": "narrow",
+    "signals": "signal",
+    "candidates": "candidate"
   },
   "lessons": [
     {
@@ -7390,6 +7705,265 @@ const EXTRA = {
         "Do you think AI translators will make learning a new language less important? Explain your answer.",
         "When is a formal style better than a casual style in your own writing?",
         "How much would you pay for a translation tool that promises to keep your words private?"
+      ]
+    },
+    {
+      "c": 0,
+      "l": 0,
+      "d": "2026-12-29",
+      "a": [
+        "jar",
+        "house"
+      ],
+      "t": "Play-Doh: How a Wallpaper Cleaner Became a Favourite Toy",
+      "src": "Based on reporting by Smithsonian Magazine and The Strong National Museum of Play.",
+      "p": [
+        "Many children love Play-Doh. It is a soft and colorful dough. Kids press it, roll it and make it into any shape they want. But this famous toy did not start as a toy. It started as a cleaner for walls.",
+        "The story begins in Cincinnati, a city in the United States. A small soap company there, called Kutol, was in trouble. In the 1930s, it began to sell a soft putty for cleaning wallpaper. The putty was made mainly from flour, water and salt.",
+        "Why did people need it? Many homes used coal for heat. Burning coal made black soot, and the soot made the wallpaper dirty. People rubbed the soft putty on the walls, and the dirt came off.",
+        "Then homes changed. In the 1950s, many families used oil, gas and electricity instead of coal. There was less soot, so fewer people bought the cleaner. The company was in danger again.",
+        "Help came from inside the family. Kay Zufall was a teacher at a nursery school. Her brother-in-law, Joe McVicker, ran the company. Kay read that children could make things with wallpaper cleaner. She tried it with her young students, and they loved it.",
+        "Kay told Joe to sell the putty as a toy. She also helped to choose a new name: Play-Doh. In 1956, the company started to sell it as a toy. At first, the dough was only white. Later, red, yellow and blue came.",
+        "Sales grew fast when the toy appeared on children's TV shows. In 1965, the big food company General Mills bought it. Today the toy company Hasbro owns Play-Doh. People around the world have bought billions of cans.",
+        "Play-Doh shows that a product can have a second life. When one idea stops working, a new idea can start. Sometimes the answer to a problem is already in your hands."
+      ],
+      "v": [
+        "wallpaper",
+        "soot",
+        "cleaner",
+        "putty",
+        "shape"
+      ],
+      "q": [
+        "What was Play-Doh first made for?",
+        "What was the putty mainly made from?",
+        "Why did people buy less wallpaper cleaner in the 1950s?",
+        "Who was Kay Zufall, and how did she help the company?",
+        "Which company owns Play-Doh today?"
+      ],
+      "f": [
+        "Did you play with Play-Doh or a similar dough when you were a child? What did you make?",
+        "Can you think of another product that people now use in a new way?",
+        "Why do you think children like toys that they can shape with their hands?",
+        "Have you ever found a new use for an old thing at home? Tell the story.",
+        "If your business was in trouble, would you ask your family for ideas? Why or why not?"
+      ]
+    },
+    {
+      "c": 1,
+      "l": 1,
+      "d": "2026-12-29",
+      "a": [
+        "bank",
+        "globe"
+      ],
+      "t": "Citi Gets a Licence to Return to Full Banking in Saudi Arabia",
+      "src": "Based on reporting by The National and Sabq.",
+      "p": [
+        "Citi, one of the largest banks in the United States, has received a licence to open a full-service branch in Saudi Arabia. The bank shared the news on 23 December 2026. It means Citi will be able to offer complete banking services in the country again, 22 years after it left.",
+        "Citi worked in Saudi Arabia for many years in the past. It owned part of a local bank called Samba, which was once known as the Saudi American Bank. In 2004, Citi sold its 20% share in Samba and stopped doing normal banking in the country.",
+        "However, it did not disappear completely. In 2017, it got a licence from the country's capital market regulator. This allowed it to do investment banking, such as helping companies raise money by selling shares and bonds. In 2025, Citi also opened a regional headquarters in Riyadh.",
+        "So what exactly is a branch? When a foreign bank opens a branch, it does not create a new, separate company. The branch is part of the parent bank, so it can depend on the bank's large global size and its network in more than 180 countries and jurisdictions.",
+        "The new branch will not be for ordinary people who want a savings account or a debit card. Instead, it will serve big organisations, such as institutions and multinational companies that work in many countries. This is called corporate banking, and it is different from retail banking, which serves individual customers.",
+        "These large clients need help with financing, trade and treasury. Financing means lending money for projects. Trade services help a company pay safely for goods it buys from abroad. Treasury means managing a company's cash and currencies, for example moving money between countries or changing riyals into dollars.",
+        "Saudi Arabia is the biggest banking market in the Gulf, and many global banks want to expand there. Citi's head in Saudi Arabia described the licence as an important milestone for the bank in the country. The Saudi Central Bank welcomed the news and said it shows that the country's banking sector is stable and attractive.",
+        "Citi has not yet said when the branch will open or where it will be. For now, the licence is only the first step. When the branch does open, large companies in Saudi Arabia will have one more international bank to choose from, and more competition can often lead to better services."
+      ],
+      "v": [
+        "licence",
+        "branch",
+        "multinational",
+        "retail",
+        "treasury",
+        "expand"
+      ],
+      "q": [
+        "When did Citi share the news about its new licence in Saudi Arabia?",
+        "Which local bank did Citi once own part of, and what happened to that share in 2004?",
+        "What did Citi's 2017 licence allow it to do?",
+        "Who will the new branch serve, and who will it not serve?",
+        "What does the word 'treasury' mean for a company, according to the text?"
+      ],
+      "f": [
+        "Do you know any foreign banks that work in your country? What do they offer?",
+        "Would you prefer to use a local bank or an international bank? Why?",
+        "Why do you think big companies need different services from ordinary customers?",
+        "Have you ever needed to change money from one currency into another? How did you do it?",
+        "Do you think more competition between banks is good for customers? Explain your answer."
+      ]
+    },
+    {
+      "c": 2,
+      "l": 2,
+      "d": "2026-12-29",
+      "a": [
+        "house",
+        "cup"
+      ],
+      "t": "Toshikoshi Soba and the Big Clean: How Japan Says Goodbye to the Year",
+      "src": "Based on reporting by Nippon.com and Tokyo Weekender.",
+      "p": [
+        "While people in many countries are planning fireworks and parties, households across Japan are getting ready for Ōmisoka, the last day of the year, which falls this Thursday, December 31. For many families, the day is less about loud celebration and more about two quiet habits: a thorough clean of the home and a warm bowl of noodles called toshikoshi soba.",
+        "The cleaning is known as ōsōji, which simply means \"big cleaning.\" In the final days of December, people wipe windows, scrub kitchen floors, wash curtains and sort through crowded cupboards. The custom is thought to go back to the Edo period, which lasted from 1603 to 1868, and over the centuries it spread to ordinary homes all over the country.",
+        "Ōsōji is not only practical. Clearing away a whole year of dust and clutter is a way to welcome the new year in a fresh, tidy home. Many people also say the work gives them a moment to look back on the months behind them and decide what they really want to keep, both in the house and in their lives.",
+        "Once the house is clean, attention turns to the kitchen. The name toshikoshi soba means roughly \"year-crossing noodles.\" Soba are long, thin noodles made from buckwheat flour, and they are usually served either hot in a light fish-based broth or cold with a dipping sauce on the side. Popular toppings include spring onions, fish cake, seaweed and crispy tempura.",
+        "Like many festive foods, these noodles carry symbolic meanings. Because they are long, they are linked to longevity, a long and healthy life. At the same time, soba breaks easily when you bite it, so eating it is said to \"cut off\" the troubles and misfortune of the old year. The buckwheat plant is also famous for being tough and able to grow in poor soil, which adds to the idea of strength.",
+        "There is an even more surprising story. In the past, goldsmiths are said to have used fine soba flour to gather tiny bits of gold dust from their workshops. For this reason, some people believe that a bowl of soba at the end of December can bring wealth in the coming year. One Tokyo restaurant even serves soba decorated with gold leaf on New Year's Eve for extra luck.",
+        "Historians generally believe the soba tradition began around the middle of the Edo period, possibly in Osaka, and many sources date it to the mid-to-late 1700s. Not everyone eats exactly the same dish, however. In western Japan, many families choose thick, chewy udon noodles instead of soba.",
+        "Timing matters too. Most people enjoy their noodles in the evening or shortly before midnight, often with relatives at home. December 31 is reported to be the busiest day of the year for soba restaurants, and long queues outside popular shops are common. Afterwards, many families relax, watch year-end television or go out to countdown events.",
+        "The calm mood continues into January. During the first three days of the new year, known as sanganichi, many households traditionally give the kitchen a rest and eat osechi, special dishes prepared in advance. In this way, the final evening of December, with a spotless house and a steaming bowl of soba, becomes a gentle bridge between one year and the next."
+      ],
+      "v": [
+        "thorough",
+        "scrub",
+        "clutter",
+        "buckwheat",
+        "longevity",
+        "misfortune"
+      ],
+      "q": [
+        "What two quiet habits do many Japanese families focus on during Ōmisoka?",
+        "What kinds of jobs do people do during ōsōji, and why is it more than just practical?",
+        "What is soba made from, and in which two ways is it usually served?",
+        "Why are soba noodles linked to both a long life and leaving bad luck behind?",
+        "What do many families in western Japan eat instead of soba?"
+      ],
+      "f": [
+        "Do you or your family do a big clean before a special day? What do you clean first?",
+        "Which of the meanings behind toshikoshi soba do you find most interesting, and why?",
+        "Is there a food that your family always eats on a particular day of the year?",
+        "Do you prefer a quiet end to the year at home or a loud celebration with fireworks? Why?",
+        "If you could clear away one kind of clutter from your life before the new year, what would it be?"
+      ]
+    },
+    {
+      "c": 3,
+      "l": 0,
+      "d": "2026-12-29",
+      "a": [
+        "beans",
+        "chart"
+      ],
+      "t": "Dry Weather in Brazil Pushes Coffee Prices Up",
+      "src": "Based on reporting by Reuters (via Business Recorder) and Barchart (via Startup Fortune).",
+      "p": [
+        "Coffee prices went up last week. The reason is the weather in Brazil. Brazil grows more coffee than any other country in the world, so its weather is very important for the price of coffee.",
+        "On 23 December, the price of arabica coffee jumped by more than 5%. It reached about $2.95 for one pound of beans. A pound is about 450 grams. It was the highest price in seven weeks. The next day, the price went up a little more, to about $2.97. Then it fell a little.",
+        "Why did this happen? Weather experts say the coffee areas of Brazil will be dry and hot. In the south of Minas Gerais, a big coffee region, there will be very little rain before 4 January. The temperature may go above 33°C.",
+        "Coffee trees need water at this time of year. Small green coffee cherries are growing on the trees now. When there is no rain, the soil gets dry, and the cherries cannot grow well. So next year's harvest could be smaller.",
+        "This news is a surprise. Brazil had a record harvest this season. The US farm department expects Brazil to grow 72.5 million bags of coffee. Each bag holds 60 kilograms. But now traders are thinking more about the dry weather than about the big harvest.",
+        "Robusta is the other main type of coffee. Its price went up too. Vietnam grows the most robusta. Many farmers there are slow to sell their beans. They are waiting for higher prices. On 24 December, one ton of robusta cost about $2,887.",
+        "What does this mean for people who drink coffee? Not much yet. In the United States, coffee in stores cost only 2.5% more in November than one year before.",
+        "Coffee prices can go up and down very quickly. Traders look at the weather forecast for Brazil every day. Good rain in January could bring prices down again."
+      ],
+      "v": [
+        "weather",
+        "dry",
+        "soil",
+        "harvest",
+        "trader",
+        "jump"
+      ],
+      "q": [
+        "Why is the weather in Brazil important for coffee prices?",
+        "How much did the price of arabica coffee go up on 23 December?",
+        "What weather do experts expect in the south of Minas Gerais before 4 January?",
+        "Why do coffee trees need rain at this time of year?",
+        "Why are many robusta farmers in Vietnam slow to sell their beans?"
+      ],
+      "f": [
+        "How many cups of coffee or tea do you drink every day?",
+        "Have you noticed that coffee in cafés or shops in your country is getting more expensive?",
+        "Would you drink less coffee if the price went up a lot? Why or why not?",
+        "How does very hot or dry weather change your daily life?",
+        "Would you like to visit a coffee farm one day? Which country would you choose?"
+      ]
+    },
+    {
+      "c": 4,
+      "l": 1,
+      "d": "2026-12-29",
+      "a": [
+        "globe",
+        "chart"
+      ],
+      "t": "A 20-Year-Old from India Wins the World Rapid Chess Title",
+      "src": "Based on reporting by Chess.com and ChessBase India.",
+      "p": [
+        "A 20-year-old grandmaster from India is the new world champion of rapid chess. Pranav Venkatesh won the FIDE World Rapid Championship in Istanbul, Türkiye, on 28 December, and he did it without losing a single game.",
+        "Rapid chess is much faster than classical chess. In this tournament, each player started with 15 minutes on the clock and got 10 extra seconds after every move. The open section had 13 rounds and was played over three days, from 26 to 28 December.",
+        "Pranav finished unbeaten with 10 points out of 13. In the last round he defeated Praggnanandhaa, another strong Indian player. That win gave him the title outright, half a point ahead of everyone else, so there was no need for a tiebreak.",
+        "The result surprised many chess fans. Pranav was not one of the favourites. His rating of 2594 was far lower than the ratings of many famous players in the field. For example, Magnus Carlsen of Norway, the defending champion, was rated 2792.",
+        "Carlsen came very close to keeping his title. In the final round he had a winning position against Nodirbek Abdusattorov of Uzbekistan, but his opponent defended a difficult ending and saved the game with a draw. Carlsen finished second with 9.5 points, and Alexey Sarana was third on tiebreaks.",
+        "Pranav, who comes from the city of Chennai, won a prize of €70,000. He is only the second Indian to win the open world rapid title. The first was the famous Viswanathan Anand, who won the title in 2003 and again in 2017.",
+        "In the women's section, Lei Tingjie of China, who is 29, took the title with 9 points out of 11. She won her last four games, including the final round against Kateryna Lagno, who lost on time in a wild and complicated game. Lagno finished second and Mariya Muzychuk was third. Lei won €40,000.",
+        "The players do not have long to rest. The World Blitz Championship, with even faster games, is scheduled to start in Istanbul on Tuesday, 29 December, and the final knockout games are planned for Wednesday. Together, the rapid and blitz events offer more than €1 million in prize money."
+      ],
+      "v": [
+        "grandmaster",
+        "tournament",
+        "unbeaten",
+        "outright",
+        "opponent",
+        "prize"
+      ],
+      "q": [
+        "How old is Pranav Venkatesh, and where was the championship held?",
+        "How much time did each player have in a rapid game in this tournament?",
+        "Why did Pranav not need a tiebreak to win the title?",
+        "What happened in Magnus Carlsen's final-round game?",
+        "Who won the women's section, and how did she win her last game?"
+      ],
+      "f": [
+        "Do you play chess or any other board game? Who taught you?",
+        "Would you prefer to play a slow game or a fast game? Why?",
+        "Why do you think young players can sometimes beat famous, higher-rated players?",
+        "How do you usually feel when you have to do something under time pressure?",
+        "Is there a skill you would like to practise until you are very good at it? What is it?"
+      ]
+    },
+    {
+      "c": 5,
+      "l": 2,
+      "d": "2026-12-29",
+      "a": [
+        "tablet",
+        "gear"
+      ],
+      "t": "How Do Apps Know What You Want? Recommendation Systems Explained",
+      "src": "Based on information from Netflix Help Center, YouTube Help and the Google for Developers machine learning course.",
+      "p": [
+        "Open a video app or an online shop, and the home screen often seems to read your mind. Behind it sits a recommendation system: software that predicts which items, out of a huge collection, you are most likely to enjoy. It is one of the most common uses of artificial intelligence, yet few people know how it actually works.",
+        "Everything begins with data about your behaviour. Netflix says its system looks at what you watch, how you rate titles, the time of day, the devices you use and how long you keep watching. YouTube lists similar signals, including your searches, subscriptions, likes, dislikes and short satisfaction surveys.",
+        "With this data, systems rely on two main methods. The first, called content-based filtering, compares items with each other. Google's online machine learning course offers an easy illustration: someone who has watched a couple of funny cat clips may then be shown clips of other sweet animals.",
+        "The second method, collaborative filtering, compares people. If your taste is similar to another user's, and that person enjoyed a certain film, the system may recommend it to you, even if it looks nothing like what you usually watch. Netflix confirms that it also learns from members with similar tastes.",
+        "Because the collection can be enormous, the work happens in stages. According to Google, the first stage, known as candidate generation, quickly narrows billions of YouTube videos down to a few hundred or a few thousand. A second, more precise model then scores these candidates and picks roughly ten to show you.",
+        "In a final step called re-ranking, the system adjusts the list once more. It may remove things you have said you dislike, give newer content a boost, or mix in some variety so that your screen is not filled with only one kind of item.",
+        "Recent activity usually matters most. Netflix explains that what you did lately counts more than what you did long ago, and that the strongest picks appear at the top of the page and at the start of each row, which is on the right for people who use Arabic. Interestingly, the company says it does not use age or gender.",
+        "You can shape your own recommendations. Rating titles, pressing \"Not interested\" on YouTube or creating a separate profile for each family member gives the system clearer signals. YouTube also lets you turn off and delete your watch history; if you do, its home page stops suggesting videos until you build up enough new history.",
+        "Recommendation systems save us time, but they also decide much of what we see every day. Understanding how they work helps you use them wisely, and reminds you to search for something completely new now and then."
+      ],
+      "v": [
+        "recommend",
+        "signal",
+        "candidate",
+        "enormous",
+        "narrow",
+        "precise"
+      ],
+      "q": [
+        "What does a recommendation system try to predict?",
+        "Which kinds of information does Netflix say its system uses?",
+        "What is the difference between content-based filtering and collaborative filtering?",
+        "What happens during candidate generation, and how many items are finally shown?",
+        "Name two ways users can give a recommendation system clearer signals."
+      ],
+      "f": [
+        "Which app gives you the best recommendations, and why do you think it works well for you?",
+        "Have you ever been surprised by something an app recommended? What was it?",
+        "Do you share an account or profile with family members? How does it affect what you see?",
+        "Would you prefer an app that shows you new and different things, or one that shows you more of what you already like?",
+        "Would you ever turn off your watch history to stop recommendations? Why or why not?"
       ]
     }
   ]
