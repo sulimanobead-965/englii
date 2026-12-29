@@ -2242,3 +2242,165 @@ Small text in the bottom-right corner: englii.app
 Labels must be clear, readable and evenly spread so they don't overlap.
 Every word and IPA must be spelled correctly.
 ```
+
+## Lesson 88: Play-Doh: How a Wallpaper Cleaner Became a Favourite Toy
+
+```
+Create a soft watercolor-and-ink illustrated English vocabulary poster, portrait 4:5. Warm, cheerful colours, clean and friendly, like a picture book.
+
+At the top, a big bold dark-brown hand-lettered title: "From Cleaner to Toy"
+with the IPA under it: /frɒm ˈkliːnə tə tɔɪ/
+
+Scene: a picture split in two: on the left, an old-fashioned 1930s living room where a woman rubs a soft lump of putty on wallpaper darkened by soot from a coal stove; on the right, a bright nursery classroom where a teacher and happy children press and roll colourful dough into shapes. People are modestly dressed (men in smart or casual clothes; women in long modest clothing with a headscarf). No brand names, no logos, no real people. Also: no toy brand names, no tubs with labels or logos, no TV characters.
+
+Label these 8 items with clean thin black leader lines. Each label: the word in bold dark text, with its IPA in smaller text under it. Spell everything EXACTLY:
+
+1. Wallpaper /ˈwɔːlpeɪpə/ → the patterned wallpaper
+2. Soot /sʊt/ → black marks above the coal stove
+3. Cleaner /ˈkliːnə/ → a jar of wall cleaner
+4. Putty /ˈpʌti/ → the soft lump in the woman's hand
+5. Coal /kəʊl/ → a bucket of coal
+6. Dough /dəʊ/ → colourful dough on the table
+7. Shape /ʃeɪp/ → a star shape made of dough
+8. Teacher /ˈtiːtʃə/ → the teacher
+
+Small text in the bottom-right corner: englii.app
+
+Labels must be clear, readable and evenly spread so they don't overlap.
+Every word and IPA must be spelled correctly.
+```
+
+## Lesson 89: Citi Gets a Licence to Return to Full Banking in Saudi Arabia
+
+```
+Create a soft watercolor-and-ink illustrated English vocabulary poster, portrait 4:5. Warm, cheerful colours, clean and friendly, like a picture book.
+
+At the top, a big bold dark-brown hand-lettered title: "A New Bank Branch"
+with the IPA under it: /ə njuː bæŋk brɑːntʃ/
+
+Scene: a modern glass bank office in a sunny Gulf city with tall buildings behind it; inside the lobby, two business people in smart clothes shake hands, a framed certificate hangs on the wall, a world map shows lines linking many countries, and a screen shows currency rates with $ and riyal symbols. People are modestly dressed (men in smart or casual clothes; women in long modest clothing with a headscarf). No brand names, no logos, no real people. Also: no bank names or logos, no flags, no national emblems, no famous real buildings.
+
+Label these 8 items with clean thin black leader lines. Each label: the word in bold dark text, with its IPA in smaller text under it. Spell everything EXACTLY:
+
+1. Licence /ˈlaɪsns/ → the framed certificate with a seal
+2. Branch /brɑːntʃ/ → the bank office building
+3. Multinational /ˌmʌltiˈnæʃnəl/ → the world map linking many countries
+4. Treasury /ˈtreʒəri/ → the screen with currency rates
+5. Retail /ˈriːteɪl/ → a shopper using a cash machine outside
+6. Expand /ɪkˈspænd/ → an arrow growing bigger on a chart
+7. Skyline /ˈskaɪlaɪn/ → the tall city buildings
+8. Briefcase /ˈbriːfkeɪs/ → a leather briefcase
+
+Small text in the bottom-right corner: englii.app
+
+Labels must be clear, readable and evenly spread so they don't overlap.
+Every word and IPA must be spelled correctly.
+```
+
+## Lesson 90: Toshikoshi Soba and the Big Clean: How Japan Says Goodbye to the Year
+
+```
+Create a soft watercolor-and-ink illustrated English vocabulary poster, portrait 4:5. Warm, cheerful colours, clean and friendly, like a picture book.
+
+At the top, a big bold dark-brown hand-lettered title: "Goodbye, Old Year"
+with the IPA under it: /ɡʊdˈbaɪ əʊld jɪə/
+
+Scene: a cosy Japanese home on the last evening of December: one family member scrubs the wooden floor, another wipes a sparkling window, and a box of old clutter waits by the door; on a low table, steaming bowls of soba noodles with spring onions and tempura, and someone lifting long noodles high with chopsticks. People are modestly dressed (men in smart or casual clothes; women in long modest clothing with a headscarf). No brand names, no logos, no real people. Also: no shrines, temples, bells or religious symbols, no flags, no alcohol, no Christmas items.
+
+Label these 8 items with clean thin black leader lines. Each label: the word in bold dark text, with its IPA in smaller text under it. Spell everything EXACTLY:
+
+1. Scrub /skrʌb/ → a person scrubbing the floor with a brush
+2. Thorough /ˈθʌrə/ → the sparkling clean window
+3. Clutter /ˈklʌtə/ → the box of old things by the door
+4. Buckwheat /ˈbʌkwiːt/ → a small sack of buckwheat grains
+5. Longevity /lɒnˈdʒevəti/ → the long noodles lifted high
+6. Misfortune /mɪsˈfɔːtʃuːn/ → a small grey storm cloud floating out of the door
+7. Broth /brɒθ/ → the hot soup in the bowl
+8. Chopsticks /ˈtʃɒpstɪks/ → the chopsticks
+
+Small text in the bottom-right corner: englii.app
+
+Labels must be clear, readable and evenly spread so they don't overlap.
+Every word and IPA must be spelled correctly.
+```
+
+## Lesson 91: Dry Weather in Brazil Pushes Coffee Prices Up
+
+```
+Create a soft watercolor-and-ink illustrated English vocabulary poster, portrait 4:5. Warm, cheerful colours, clean and friendly, like a picture book.
+
+At the top, a big bold dark-brown hand-lettered title: "Dry Days for Coffee"
+with the IPA under it: /draɪ deɪz fə ˈkɒfi/
+
+Scene: a hot, sunny coffee farm on green hills with rows of coffee trees carrying small green cherries; the ground is cracked and a stream bed is empty; a farmer in a hat checks the leaves; in a corner, a trader at a computer screen watches a price line jump upwards. People are modestly dressed (men in smart or casual clothes; women in long modest clothing with a headscarf). No brand names, no logos, no real people. Also: no flags, no brand names on sacks.
+
+Label these 8 items with clean thin black leader lines. Each label: the word in bold dark text, with its IPA in smaller text under it. Spell everything EXACTLY:
+
+1. Weather /ˈweðə/ → a forecast board with a sun and 33°C
+2. Dry /draɪ/ → the empty stream bed
+3. Soil /sɔɪl/ → cracked brown soil under the trees
+4. Cherry /ˈtʃeri/ → small green coffee cherries on a branch
+5. Harvest /ˈhɑːvɪst/ → baskets of picked coffee cherries
+6. Farmer /ˈfɑːmə/ → the farmer in a hat
+7. Trader /ˈtreɪdə/ → the man at the computer screen
+8. Jump /dʒʌmp/ → the price line jumping up
+
+Small text in the bottom-right corner: englii.app
+
+Labels must be clear, readable and evenly spread so they don't overlap.
+Every word and IPA must be spelled correctly.
+```
+
+## Lesson 92: A 20-Year-Old from India Wins the World Rapid Chess Title
+
+```
+Create a soft watercolor-and-ink illustrated English vocabulary poster, portrait 4:5. Warm, cheerful colours, clean and friendly, like a picture book.
+
+At the top, a big bold dark-brown hand-lettered title: "A Rapid Chess Champion"
+with the IPA under it: /ə ˈræpɪd tʃes ˈtʃæmpiən/
+
+Scene: a big tournament hall with rows of chess tables; in front, a young player shakes hands with his opponent over a chessboard next to a chess clock; a scoreboard shows one row with only wins and draws, and a single winner stands alone on the top step of a podium holding a trophy. People are modestly dressed (men in smart or casual clothes; women in long modest clothing with a headscarf). No brand names, no logos, no real people. Also: the players are invented and must not look like real chess players; no flags, no country names, no sponsor or federation logos.
+
+Label these 8 items with clean thin black leader lines. Each label: the word in bold dark text, with its IPA in smaller text under it. Spell everything EXACTLY:
+
+1. Grandmaster /ˈɡrænmɑːstə/ → the young player with a GM badge
+2. Tournament /ˈtʊənəmənt/ → the hall with rows of chess tables
+3. Opponent /əˈpəʊnənt/ → the player across the board
+4. Unbeaten /ʌnˈbiːtn/ → the scoreboard row with no losses
+5. Outright /ˈaʊtraɪt/ → the winner alone on the top step
+6. Prize /praɪz/ → the trophy
+7. Chessboard /ˈtʃesbɔːd/ → the chessboard
+8. Clock /klɒk/ → the chess clock
+
+Small text in the bottom-right corner: englii.app
+
+Labels must be clear, readable and evenly spread so they don't overlap.
+Every word and IPA must be spelled correctly.
+```
+
+## Lesson 93: How Do Apps Know What You Want? Recommendation Systems Explained
+
+```
+Create a soft watercolor-and-ink illustrated English vocabulary poster, portrait 4:5. Warm, cheerful colours, clean and friendly, like a picture book.
+
+At the top, a big bold dark-brown hand-lettered title: "How Apps Recommend"
+with the IPA under it: /haʊ æps ˌrekəˈmend/
+
+Scene: a person on a sofa holding a tablet with rows of video pictures; behind them, a friendly drawing of a big funnel: a huge cloud of tiny video pictures goes in at the top, only a few cards come out at the narrow bottom, and a magnifying glass picks the best ones; little thumbs-up, star and play icons float from the tablet into the funnel. People are modestly dressed (men in smart or casual clothes; women in long modest clothing with a headscarf). No brand names, no logos, no real people. Also: no app names or logos, no real film posters.
+
+Label these 8 items with clean thin black leader lines. Each label: the word in bold dark text, with its IPA in smaller text under it. Spell everything EXACTLY:
+
+1. Recommend /ˌrekəˈmend/ → a highlighted row of picks on the tablet
+2. Signal /ˈsɪɡnəl/ → the thumbs-up, star and play icons
+3. Enormous /ɪˈnɔːməs/ → the huge cloud of pictures at the top
+4. Narrow /ˈnærəʊ/ → the narrow end of the funnel
+5. Candidate /ˈkændɪdət/ → the few cards coming out of the funnel
+6. Precise /prɪˈsaɪs/ → the magnifying glass picking one card
+7. Thumbnail /ˈθʌmneɪl/ → one small video picture
+8. Tablet /ˈtæblət/ → the tablet
+
+Small text in the bottom-right corner: englii.app
+
+Labels must be clear, readable and evenly spread so they don't overlap.
+Every word and IPA must be spelled correctly.
+```
