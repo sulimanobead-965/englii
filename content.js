@@ -3662,6 +3662,286 @@ const EXTRA = {
         "The recipe gives a ",
         " amount of sugar, so measure it carefully."
       ]
+    ],
+    "adhesive": [
+      "/ədˈhiːsɪv/",
+      "n.",
+      "مادة لاصقة",
+      "a substance such as glue that makes things stick together",
+      [
+        "You need a strong ",
+        " to fix the broken handle."
+      ]
+    ],
+    "colleague": [
+      "/ˈkɑːliːɡ/",
+      "n.",
+      "زميل في العمل",
+      "a person you work with",
+      [
+        "My ",
+        " helped me finish the report on time."
+      ]
+    ],
+    "scrap": [
+      "/skræp/",
+      "adj.",
+      "مُتبقٍّ؛ مُهمَل (مثل ورق المسودّة)",
+      "left over and not needed for its first use",
+      [
+        "She wrote the phone number on a piece of ",
+        " paper."
+      ]
+    ],
+    "bookmark": [
+      "/ˈbʊkmɑːrk/",
+      "n.",
+      "فاصل الكتاب",
+      "a thin piece of paper or card that you put in a book to mark your page",
+      [
+        "He put a ",
+        " in his novel before going to sleep."
+      ]
+    ],
+    "sample": [
+      "/ˈsæmpəl/",
+      "n.",
+      "عيّنة",
+      "a small amount of a product that people can try, often for free",
+      [
+        "The shop gave us a free ",
+        " of the new juice."
+      ]
+    ],
+    "explicit": [
+      "/ɪkˈsplɪsɪt/",
+      "adj.",
+      "صريح؛ واضح",
+      "stated clearly and directly, with nothing left unclear",
+      [
+        "The teacher gave ",
+        " instructions about how long the essay should be."
+      ]
+    ],
+    "credential": [
+      "/krəˈdenʃəl/",
+      "n.",
+      "بيانات الدخول (اسم المستخدم وكلمة المرور)؛ مؤهّل",
+      "information such as a username and password that proves who you are when you log in",
+      [
+        "Each employee receives a login ",
+        " that only they should know."
+      ]
+    ],
+    "framework": [
+      "/ˈfreɪmwɜːrk/",
+      "n.",
+      "إطار (تنظيمي)",
+      "a set of rules and ideas that controls how something is done",
+      [
+        "The new ",
+        " explains what companies can and cannot do with customer data."
+      ]
+    ],
+    "permission": [
+      "/pərˈmɪʃən/",
+      "n.",
+      "إذن؛ تصريح",
+      "the act of allowing someone to do something",
+      [
+        "You need your parents' ",
+        " to join the school trip."
+      ]
+    ],
+    "coal": [
+      "/koʊl/",
+      "n.",
+      "فحم حجري",
+      "a hard black material from the ground that people burn for heat",
+      [
+        "In winter, they put more ",
+        " on the fire."
+      ]
+    ],
+    "pastry": [
+      "/ˈpeɪstri/",
+      "n.",
+      "عجينة الفطائر المخبوزة",
+      "a mix of flour, fat and water that is baked to cover pies and cakes",
+      [
+        "The apple pie had a golden ",
+        " on top."
+      ]
+    ],
+    "warmth": [
+      "/wɔːrmθ/",
+      "n.",
+      "دفء",
+      "the feeling of being warm",
+      [
+        "We sat near the heater for ",
+        " on the cold night."
+      ]
+    ],
+    "wealth": [
+      "/welθ/",
+      "n.",
+      "ثروة؛ غنى",
+      "a large amount of money or valuable things",
+      [
+        "He worked hard all his life to build his ",
+        "."
+      ]
+    ],
+    "plunger": [
+      "/ˈplʌndʒər/",
+      "n.",
+      "مكبس",
+      "a part that you push down inside a container, often with a handle",
+      [
+        "Push the ",
+        " down slowly so the grounds stay at the bottom."
+      ]
+    ],
+    "inventor": [
+      "/ɪnˈventər/",
+      "n.",
+      "مخترع",
+      "a person who creates or designs something new for the first time",
+      [
+        "The young ",
+        " showed her new machine at the science fair."
+      ]
+    ],
+    "coarse": [
+      "/kɔːrs/",
+      "adj.",
+      "خشن؛ غير ناعم",
+      "made of large pieces; not fine or smooth",
+      [
+        "The beach was covered in ",
+        " sand and small stones."
+      ]
+    ],
+    "steep": [
+      "/stiːp/",
+      "v.",
+      "ينقع",
+      "to leave something in hot water so its flavour goes into the water",
+      [
+        "Let the tea leaves ",
+        " for three minutes before you drink it."
+      ]
+    ],
+    "mesh": [
+      "/meʃ/",
+      "n.",
+      "شبكة (من سلك أو نسيج)",
+      "a material made of threads or wires with small holes between them",
+      [
+        "The window has a metal ",
+        " to keep insects out."
+      ]
+    ],
+    "spacewalk": [
+      "/ˈspeɪswɔːk/",
+      "n.",
+      "سير في الفضاء",
+      "a period when an astronaut leaves a spacecraft and works outside it in space",
+      [
+        "During the ",
+        ", the astronaut fixed a camera on the outside of the station."
+      ]
+    ],
+    "circulate": [
+      "/ˈsɜːrkjəleɪt/",
+      "v.",
+      "يُدَوِّر؛ يجعله يدور (في دائرة)",
+      "to move or make something move around a closed system or area",
+      [
+        "A small fan helps to ",
+        " the cool air around the room."
+      ]
+    ],
+    "backup": [
+      "/ˈbækʌp/",
+      "n.",
+      "نظام احتياطي؛ بديل",
+      "something extra that you can use if the main thing stops working",
+      [
+        "Always keep a ",
+        " of your photos in case your phone breaks."
+      ]
+    ],
+    "stubborn": [
+      "/ˈstʌbərn/",
+      "adj.",
+      "عنيد؛ يصعب التخلص منه",
+      "difficult to move, change or remove",
+      [
+        "I needed hot water and soap to clean the ",
+        " stain on my shirt."
+      ]
+    ],
+    "spare": [
+      "/sper/",
+      "adj.",
+      "احتياطي؛ إضافي",
+      "kept as an extra one, so you can use it if another breaks or is lost",
+      [
+        "My father always carries a ",
+        " tyre in the back of the car."
+      ]
+    ],
+    "restore": [
+      "/rɪˈstɔːr/",
+      "v.",
+      "يُعيد (إلى حالته السابقة)",
+      "to bring something back to the way it was before",
+      [
+        "Workers came quickly to ",
+        " the electricity after the storm."
+      ]
+    ],
+    "schedule": [
+      "/ˈskedʒuːl/",
+      "n.",
+      "جدول مواعيد",
+      "a plan or list of the things you will do and when you will do them",
+      [
+        "I added the meeting to my ",
+        " for Monday."
+      ]
+    ],
+    "swipe": [
+      "/swaɪp/",
+      "v.",
+      "يمرّر (إصبعه على الشاشة)",
+      "to move your finger quickly across a phone or tablet screen",
+      [
+        "To see the next photo, ",
+        " left on the screen."
+      ]
+    ],
+    "transfer": [
+      "/trænsˈfɜːr/",
+      "v.",
+      "يحوّل (مالاً)",
+      "to move something, such as money, from one place or person to another",
+      [
+        "My father will ",
+        " some money to my bank account."
+      ]
+    ],
+    "confirm": [
+      "/kənˈfɜːrm/",
+      "v.",
+      "يؤكّد",
+      "to say or show that something is correct or that you agree to it",
+      [
+        "Please call the hotel to ",
+        " your room."
+      ]
     ]
   },
   "forms": {
@@ -3812,7 +4092,14 @@ const EXTRA = {
     "traders": "trader",
     "narrows": "narrow",
     "signals": "signal",
-    "candidates": "candidate"
+    "candidates": "candidate",
+    "colleagues": "colleague",
+    "samples": "sample",
+    "credentials": "credential",
+    "inventors": "inventor",
+    "spacewalks": "spacewalk",
+    "circulates": "circulate",
+    "restored": "restore"
   },
   "lessons": [
     {
@@ -7964,6 +8251,293 @@ const EXTRA = {
         "Do you share an account or profile with family members? How does it affect what you see?",
         "Would you prefer an app that shows you new and different things, or one that shows you more of what you already like?",
         "Would you ever turn off your watch history to stop recommendations? Why or why not?"
+      ]
+    },
+    {
+      "c": 0,
+      "l": 1,
+      "d": "2026-12-30",
+      "a": [
+        "book",
+        "box"
+      ],
+      "t": "Post-it Notes: How a Weak Glue Became a Big Success",
+      "src": "Based on reporting by MNopedia (Minnesota Historical Society), the Lemelson-MIT Program and 3M's Post-it history page.",
+      "p": [
+        "Look around almost any office or classroom and you will probably see small yellow squares of paper stuck to walls, screens and books. Post-it Notes are one of the most famous office products in the world, but they began with a mistake.",
+        "In 1968, Spencer Silver, a chemist at the American company 3M, was trying to make a very strong adhesive. Instead, he made a weak one. It was made of tiny round particles, so it could hold paper in place and then be pulled off without tearing it. It could even be used again.",
+        "Silver thought his glue was special, but nobody knew what to do with it. For about five years, he showed it to colleagues and gave talks about it inside the company. Still, no one found a useful product.",
+        "The answer came from another 3M worker, Art Fry. Fry sang in a choir, and the scrap paper he used to mark pages in his songbook kept falling out. In 1973, he remembered Silver's glue and realised it could make a bookmark that stayed in place but did not damage the pages.",
+        "Turning the idea into a product took several more years. Two other 3M workers found a way to make the glue stay on one sheet of paper, and new machines had to be designed. The first version was called Press 'n Peel. Even the famous yellow colour was an accident: a nearby lab only had yellow scrap paper.",
+        "In 1977, 3M tested the product in four cities, but the results were mixed, and the company almost gave up.",
+        "Then, in 1978, 3M tried again in Boise, a city in the US state of Idaho. Workers handed out free samples so people could try the notes themselves. About 90 percent of the people who tried them said they would buy them.",
+        "In 1980, Post-it Notes went on sale across the United States, and within about two years most offices could not do without them. Today they are sold in more than 150 countries, which shows that a failed experiment can become a great success."
+      ],
+      "v": [
+        "adhesive",
+        "colleague",
+        "scrap",
+        "bookmark",
+        "sample"
+      ],
+      "q": [
+        "What was Spencer Silver trying to make in 1968, and what did he make instead?",
+        "Why did Art Fry need a better bookmark?",
+        "Why are Post-it Notes usually yellow?",
+        "What happened when 3M first tested the product in 1977?",
+        "How did the free samples in Boise help the product succeed?"
+      ],
+      "f": [
+        "Do you use sticky notes? What do you usually write on them?",
+        "Have you ever made a mistake that later turned out to be useful? What happened?",
+        "Silver waited five years for someone to find a use for his glue. Are you a patient person? Why or why not?",
+        "Why do you think free samples make people more likely to buy a product?",
+        "If you could invent a simple object to help with your studies or work, what would it be?"
+      ],
+      "tb": [
+        {
+          "t": "From Weak Glue to World Product",
+          "h": [
+            "Year",
+            "Event"
+          ],
+          "r": [
+            [
+              "1968",
+              "Spencer Silver makes a weak, reusable adhesive"
+            ],
+            [
+              "1973",
+              "Art Fry thinks of a bookmark that stays in place"
+            ],
+            [
+              "1977",
+              "First tests in four cities give mixed results"
+            ],
+            [
+              "1978",
+              "Free samples in Boise: about 90% would buy"
+            ],
+            [
+              "1980",
+              "Post-it Notes go on sale across the US"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "c": 1,
+      "l": 2,
+      "d": "2026-12-30",
+      "a": [
+        "bank",
+        "tablet"
+      ],
+      "t": "Open Banking Explained: Letting Apps See Your Bank Account, Safely",
+      "src": "Based on reporting by the Central Bank of Kuwait (via Open Banking Expo) and Which?.",
+      "p": [
+        "Imagine an app on your phone that shows the money in all your bank accounts on one screen, tracks what you spend on food and fuel, and helps you plan your savings. That is the promise of open banking, and in November the Central Bank of Kuwait published the final rules that will allow it in the country.",
+        "Traditionally, your bank kept your account information to itself. If you wanted another company to see your transactions, there was no standard, safe way to do it. Open banking changes this by letting banks share customer data with other licensed firms, but only when the customer gives permission.",
+        "Kuwait's framework names two main types of outside company. The first, an account information service provider, can read your account data, for example to show your balances or analyse your spending. The second, a payment initiation service provider, can start a payment from your account when you ask it to. Both must be authorised by the central bank.",
+        "The key word is consent. Under Kuwait's rules, a bank may share your data only with your explicit consent, which means you must clearly say yes. If you do nothing, nothing is shared. The central bank first released a draft of the rules in June 2025, collected feedback, and then issued the final version.",
+        "How does this work in practice? Britain, where the largest banks have been required to open up their data since 2018, offers a useful example. When you connect an app, you are sent to your own bank's login page and type your credentials there, so the app never sees your password.",
+        "This is much safer than an older method called screen-scraping, in which apps asked customers to hand over their login details directly. According to the consumer group Which?, screen-scraping is now being phased out in the UK.",
+        "You also stay in control afterwards. British customers can stop sharing at any time by looking for a section called 'open banking' or 'connections' in their bank's app.",
+        "The possible uses are wide. Kuwait's central bank lists a single view of all your accounts, spending trackers, saving plans, help with loans and letters of guarantee, payment orders, and tools that compare banking products.",
+        "Of course, sharing financial data always carries some risk, which is why the rules allow only licensed providers to take part and keep the final decision in the hands of the customer."
+      ],
+      "v": [
+        "consent",
+        "explicit",
+        "credential",
+        "framework",
+        "permission"
+      ],
+      "q": [
+        "What kind of information could an open banking app show you on one screen?",
+        "What is the difference between an account information service provider and a payment initiation service provider?",
+        "What does 'explicit consent' mean, and what happens if a customer does nothing?",
+        "Why is logging in on your own bank's page safer than screen-scraping?",
+        "How can customers in Britain stop an app from seeing their data?"
+      ],
+      "f": [
+        "Would you be happy to let a budgeting app see your bank transactions? Why or why not?",
+        "Which open banking service from the article would be most useful for you or your family?",
+        "How do you usually keep track of your spending and savings today?",
+        "What steps do you take to protect your banking passwords and personal data?",
+        "Do you think open banking will make banks compete harder for customers? Explain your view."
+      ]
+    },
+    {
+      "c": 2,
+      "l": 0,
+      "d": "2026-12-30",
+      "a": [
+        "house",
+        "globe"
+      ],
+      "t": "Hogmanay: Scotland's Lucky First Visitor",
+      "src": "Based on reporting by Mental Floss and The Skinny, with information from Walkers Shortbread.",
+      "p": [
+        "In Scotland, the last night of the year has a special name. People call it Hogmanay. It is one of the biggest nights of the year for Scottish families and friends.",
+        "At midnight, many people hold hands in a circle and sing an old Scottish song together. In Edinburgh, bright fireworks fill the sky above the old castle. In one town, people even swing big balls of fire through the streets.",
+        "One famous custom starts just after midnight. It is called first-footing. The first person to step into your home in the new year is the \"first-foot.\" People believe this visitor brings good or bad luck for the whole year.",
+        "The first-foot should not arrive with empty hands. In the past, a visitor often brought a piece of coal for warmth and a coin for wealth. Today, many people bring other gifts, such as special food.",
+        "Shortbread is a popular gift. It is a sweet, buttery biscuit from Scotland. Another gift is black bun. This is a dark fruit cake inside a layer of pastry. Not everyone eats black bun now, but it is still a famous New Year food.",
+        "In old times, families hoped their first-foot would be a tall man with dark hair. They believed he would bring good luck. A visitor with fair hair was thought to be unlucky.",
+        "Sometimes guests leave a house just before midnight. Then they knock on the door again after midnight, so they can be the first-foot! On New Year's Day, many families eat a hot steak pie together.",
+        "Some brave people even run into icy cold water on January 1. Hogmanay shows that the New Year is a time for visiting friends, sharing food and wishing everyone a happy year."
+      ],
+      "v": [
+        "luck",
+        "coal",
+        "pastry",
+        "warmth",
+        "wealth"
+      ],
+      "q": [
+        "What do people in Scotland call the last night of the year?",
+        "Who is the \"first-foot\"?",
+        "Why did a first-foot bring coal and a coin in the past?",
+        "What is black bun?",
+        "Why do some guests leave a house just before midnight?"
+      ],
+      "f": [
+        "How does your family celebrate the start of a new year?",
+        "Do people in your country bring gifts when they visit a home? What do they bring?",
+        "Would you like to be the first visitor to a friend's home? Why or why not?",
+        "Shortbread is a famous sweet from Scotland. What is a famous sweet from your country?",
+        "Do you believe some things can bring good luck? Give an example."
+      ]
+    },
+    {
+      "c": 3,
+      "l": 1,
+      "d": "2026-12-30",
+      "a": [
+        "cup",
+        "beans"
+      ],
+      "t": "The French Press: Simple Coffee with a Long Story",
+      "src": "Based on reporting by Wikipedia and European Coffee Trip.",
+      "p": [
+        "The French press is one of the easiest ways to make good coffee at home. It is a glass or metal jug with a lid, a metal mesh filter and a plunger. You do not need paper filters, electricity or special skills. You only need coffee, hot water and a few minutes.",
+        "The device has many names around the world. In North America people call it a French press, while in Britain it is usually a cafetière. In Australia, New Zealand and South Africa it is often called a coffee plunger.",
+        "Its history began in France. In 1852, two inventors named Mayer and Delforge received a patent for an early version. Their design pressed the coffee grounds down, but the filter did not fit tightly against the sides of the jug, so some grounds could still escape into the cup.",
+        "In the late 1920s, two designers from Milan, Attilio Calimani and Giulio Moneta, improved the idea. They added a spring around the filter so it pressed against the glass and sealed better. So the famous \"French\" press actually owes a lot to Italian designers.",
+        "In 1958, another Italian, Faliero Bondanini, patented his own version. A French company, Martin S.A., made it and later sold it as the Chambord. In 1991 the Danish company Bodum bought Martin S.A., and the Chambord is still sold today.",
+        "Making French press coffee is simple. First, grind the beans until they are coarse, like cooking salt. A common recipe uses about 30 grams of coffee for 500 millilitres of water. Heat the water to between 93 and 96°C, which is just below boiling.",
+        "Next, put the coffee in the jug, pour in the water and stir gently. Put the lid on and let the coffee steep for about four minutes. Then push the plunger down slowly. The filter holds the grounds at the bottom, and the coffee stays on top.",
+        "Finally, pour the coffee straight away. If it sits on the grounds for too long, it can become bitter. Fine grounds can also make it bitter and may pass through the filter. With fresh beans and a little care, the result is a rich, full-bodied cup."
+      ],
+      "v": [
+        "plunger",
+        "inventor",
+        "patent",
+        "coarse",
+        "steep",
+        "mesh"
+      ],
+      "q": [
+        "What are the main parts of a French press?",
+        "What is the French press called in Britain and in Australia?",
+        "What was the problem with the 1852 design by Mayer and Delforge?",
+        "How did the Italian designers improve the French press in the late 1920s?",
+        "Why should you pour the coffee as soon as you finish pressing?"
+      ],
+      "f": [
+        "Have you ever used a French press? If not, would you like to try one?",
+        "Which coffee maker do you or your family use at home, and why?",
+        "Do you prefer strong, full-bodied coffee or lighter coffee? Why?",
+        "Many inventions are named after one country but were improved in another. Can you think of another example?",
+        "If you could invent a new kitchen tool, what would it do?"
+      ]
+    },
+    {
+      "c": 4,
+      "l": 2,
+      "d": "2026-12-30",
+      "a": [
+        "satellite",
+        "gear"
+      ],
+      "t": "Three Spacewalks Fix the Space Station's Broken Cooling Pump",
+      "src": "Based on reporting by Spaceflight Now and NASA.",
+      "p": [
+        "Two astronauts on the International Space Station have finished a difficult repair job outside the station. After three spacewalks in six days, a broken cooling pump has been replaced, and the station's cooling system is working normally again.",
+        "The station is full of computers and other electronic equipment, and all of it produces heat. To get rid of this heat, the station uses two cooling loops on its outside. In each loop, a pump circulates ammonia, a liquid coolant, through large radiators that release the heat into space.",
+        "A few days before the repair began, the pump in one of these loops, known as loop B, suddenly failed. The station could still run on the other loop, but it could not cool everything. Worse, there was no backup: if the second pump had also stopped, the crew might have had to switch off much of the equipment, or even return to Earth early.",
+        "NASA astronaut Anil Menon and Canadian astronaut Joshua Kutryk were given the job. Their first spacewalk, on 24 December, did not go as planned. One of the four ammonia lines attached to the pump was stubborn and would not come loose, so the broken pump had to stay where it was.",
+        "On Sunday, 27 December, the pair went outside again. This time they took apart a jammed clamp that was holding a small ammonia line. Then they removed the broken pump and bolted a spare one into its place. On Earth, the pump module would weigh about 354 kilograms (780 pounds), although in orbit it simply floats.",
+        "The third and final spacewalk took place on Tuesday, 29 December. It began at 7:06 in the morning, US East Coast time, and lasted 6 hours and 27 minutes. The astronauts connected four ammonia lines to the new pump and moved the old one to a storage platform outside the station.",
+        "Soon afterwards, the new pump started spinning at its normal speed, and the temperatures looked good. Flight controllers declared loop B back in service, which restored the station's backup cooling. They say they will keep watching the pump's pressures and temperatures closely.",
+        "The repair also added to both astronauts' records. Menon has now spent more than 52 hours outside the station over eight spacewalks, while Kutryk has completed five spacewalks totalling about 33 hours. That is more spacewalks than any other Canadian astronaut has done.",
+        "In the end, a problem that began with one stuck pipe was solved through patience, careful planning and teamwork, both in orbit and on the ground."
+      ],
+      "v": [
+        "spacewalk",
+        "circulate",
+        "backup",
+        "stubborn",
+        "spare",
+        "restore"
+      ],
+      "q": [
+        "Why does the International Space Station need a cooling system?",
+        "What could have happened if the second cooling pump had also failed?",
+        "Why did the first spacewalk on 24 December not go as planned?",
+        "What did the astronauts do during the second spacewalk on 27 December?",
+        "How did flight controllers know that the repair had been successful?"
+      ],
+      "f": [
+        "Have you ever had to fix something that broke at a very bad time? What did you do?",
+        "Why do you think it is important to have a backup for important machines, such as air conditioners in a hot summer?",
+        "Would you like to do a spacewalk? Why or why not?",
+        "The astronauts needed three tries to finish the job. When have you needed patience to solve a stubborn problem?",
+        "How does teamwork help people at your school or workplace finish difficult tasks?"
+      ]
+    },
+    {
+      "c": 5,
+      "l": 0,
+      "d": "2026-12-30",
+      "a": [
+        "robot",
+        "tablet"
+      ],
+      "t": "Korea's Biggest Chat App Gets an AI Helper",
+      "src": "Based on reporting by Business Upturn and BigGo Finance.",
+      "p": [
+        "KakaoTalk is the most popular chat app in South Korea. About 50 million people use it every month. People use it to send messages, make calls and even send money.",
+        "On December 29, the company Kakao started testing a new AI helper inside the app. The helper is called Hearts. It is an AI agent. This means it can do jobs for you, not only answer questions.",
+        "Hearts can read your unread messages and summarize them for you. It can write a reply for you. It can also search your old chats and put plans in your schedule.",
+        "You can talk to Hearts with your voice, or you can type. To open it, you swipe down with two fingers on the screen. You do not need a new app or a new password.",
+        "Hearts can also help with money and gifts. It can transfer money with KakaoPay. It can choose a gift for a friend and send it with a short card.",
+        "But Hearts does not act alone. Before it sends a message or moves money, it asks you to confirm. You must say yes first.",
+        "Right now, only a small group of people can try Hearts. These people signed up early. Kakao plans to open it to more users little by little.",
+        "The full launch is planned for the first half of 2027. Some people worry about letting AI read their private chats. Others think it will save them a lot of time."
+      ],
+      "v": [
+        "summarize",
+        "schedule",
+        "swipe",
+        "transfer",
+        "confirm"
+      ],
+      "q": [
+        "What is KakaoTalk, and how many people use it every month?",
+        "What is the name of Kakao's new AI helper, and when did testing start?",
+        "Name three things Hearts can do with your messages.",
+        "How do you open Hearts inside the app?",
+        "What does Hearts do before it sends a message or moves money?"
+      ],
+      "f": [
+        "Which chat app do you use most every day? What do you use it for?",
+        "Would you like an AI helper to summarize your unread messages? Why or why not?",
+        "Would you let an AI send money for you if it asked you to confirm first?",
+        "Do you prefer to talk to your phone or to type? Why?",
+        "Is it a good idea for AI to read private chats? What are the good and bad points?"
       ]
     }
   ]
