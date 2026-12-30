@@ -2404,3 +2404,165 @@ Small text in the bottom-right corner: englii.app
 Labels must be clear, readable and evenly spread so they don't overlap.
 Every word and IPA must be spelled correctly.
 ```
+
+## Lesson 94: Post-it Notes: How a Weak Glue Became a Big Success
+
+```
+Create a soft watercolor-and-ink illustrated English vocabulary poster, portrait 4:5. Warm, cheerful colours, clean and friendly, like a picture book.
+
+At the top, a big bold dark-brown hand-lettered title: "A Happy Accident"
+with the IPA under it: /ə ˈhæpi ˈæksɪdənt/
+
+Scene: a bright room split in two: on the left, a small lab where a chemist in a white coat tests a jar of glue among glass flasks; on the right, an office desk where a colleague sticks small yellow notes on a computer screen and a book, with a pile of scrap paper beside it and a hand giving out a free pad of notes. People are modestly dressed (men in smart or casual clothes; women in long modest clothing with a headscarf). No brand names, no logos, no real people. Also: no real company or product names, no logos on the notes, no church or religious symbols.
+
+Label these 8 items with clean thin black leader lines. Each label: the word in bold dark text, with its IPA in smaller text under it. Spell everything EXACTLY:
+
+1. Adhesive /ədˈhiːsɪv/ → the jar of glue on the lab bench
+2. Colleague /ˈkɒliːɡ/ → the coworker at the office desk
+3. Scrap /skræp/ → the pile of scrap paper
+4. Bookmark /ˈbʊkmɑːk/ → a yellow note sticking out of a book
+5. Sample /ˈsɑːmpl/ → the free pad of notes being handed out
+6. Sticky Note /ˈstɪki nəʊt/ → a yellow square on the screen
+7. Chemist /ˈkemɪst/ → the man in the white coat
+8. Experiment /ɪkˈsperɪmənt/ → the glass flasks and test tubes
+
+Small text in the bottom-right corner: englii.app
+
+Labels must be clear, readable and evenly spread so they don't overlap.
+Every word and IPA must be spelled correctly.
+```
+
+## Lesson 95: Open Banking Explained: Letting Apps See Your Bank Account, Safely
+
+```
+Create a soft watercolor-and-ink illustrated English vocabulary poster, portrait 4:5. Warm, cheerful colours, clean and friendly, like a picture book.
+
+At the top, a big bold dark-brown hand-lettered title: "Open Banking"
+with the IPA under it: /ˈəʊpən ˈbæŋkɪŋ/
+
+Scene: a man at a café table holds a phone showing all his account balances on one screen, with a big "Yes" button and a ticked box; a dotted line runs from a simple bank building to the phone, carrying a golden key; a padlock floats over the line, and an open rulebook with a checklist lies on the table. People are modestly dressed (men in smart or casual clothes; women in long modest clothing with a headscarf). No brand names, no logos, no real people. Also: no real bank names or logos, no flags, no banknotes with faces.
+
+Label these 8 items with clean thin black leader lines. Each label: the word in bold dark text, with its IPA in smaller text under it. Spell everything EXACTLY:
+
+1. Consent /kənˈsent/ → a finger tapping the big "Yes" button
+2. Explicit /ɪkˈsplɪsɪt/ → the box with a clear, bold tick
+3. Credential /krəˈdenʃl/ → the password dots on a login screen
+4. Framework /ˈfreɪmwɜːk/ → the open rulebook with a checklist
+5. Permission /pəˈmɪʃn/ → the golden key going from the bank to the phone
+6. Padlock /ˈpædlɒk/ → the padlock over the dotted line
+7. Balance /ˈbæləns/ → the total amount on the phone screen
+8. Bank /bæŋk/ → the bank building
+
+Small text in the bottom-right corner: englii.app
+
+Labels must be clear, readable and evenly spread so they don't overlap.
+Every word and IPA must be spelled correctly.
+```
+
+## Lesson 96: Hogmanay: Scotland's Lucky First Visitor
+
+```
+Create a soft watercolor-and-ink illustrated English vocabulary poster, portrait 4:5. Warm, cheerful colours, clean and friendly, like a picture book.
+
+At the top, a big bold dark-brown hand-lettered title: "The Lucky First-Foot"
+with the IPA under it: /ðə ˈlʌki ˌfɜːst ˈfʊt/
+
+Scene: a snowy New Year's night in a Scottish town; a tall man with dark hair stands at the door of a stone cottage just after midnight, holding a lump of coal and a shiny coin; a smiling family opens the door, and inside a fireplace glows and a table holds a plate of shortbread and a dark fruit cake in pastry; a four-leaf clover is on the doormat; fireworks burst over a castle on a hill in the background. People are modestly dressed (men in smart or casual clothes; women in long modest clothing with a headscarf). No brand names, no logos, no real people. Also: no flags, no alcohol or drinks glasses, no Christmas trees or decorations, no religious symbols.
+
+Label these 8 items with clean thin black leader lines. Each label: the word in bold dark text, with its IPA in smaller text under it. Spell everything EXACTLY:
+
+1. Luck /lʌk/ → the four-leaf clover on the doormat
+2. Coal /kəʊl/ → the lump of coal in the man's hand
+3. Wealth /welθ/ → the shiny coin
+4. Warmth /wɔːmθ/ → the glowing fireplace
+5. Pastry /ˈpeɪstri/ → the dark fruit cake in its pastry case
+6. Shortbread /ˈʃɔːtbred/ → the plate of biscuits
+7. Fireworks /ˈfaɪəwɜːks/ → the fireworks in the sky
+8. Castle /ˈkɑːsl/ → the castle on the hill
+
+Small text in the bottom-right corner: englii.app
+
+Labels must be clear, readable and evenly spread so they don't overlap.
+Every word and IPA must be spelled correctly.
+```
+
+## Lesson 97: The French Press: Simple Coffee with a Long Story
+
+```
+Create a soft watercolor-and-ink illustrated English vocabulary poster, portrait 4:5. Warm, cheerful colours, clean and friendly, like a picture book.
+
+At the top, a big bold dark-brown hand-lettered title: "The French Press"
+with the IPA under it: /ðə ˌfrentʃ ˈpres/
+
+Scene: a sunny kitchen counter where two hands slowly push down the plunger of a glass coffee press; beside it, a hand grinder, a small bowl of coarse coffee grounds, a kettle and a kitchen timer showing 4:00; in a small round picture in the corner, an old-fashioned inventor sketches the press in a workshop next to a patent paper with a ribbon. People are modestly dressed (men in smart or casual clothes; women in long modest clothing with a headscarf). No brand names, no logos, no real people. Also: no brand names on the press or grinder, no French or Italian flags.
+
+Label these 8 items with clean thin black leader lines. Each label: the word in bold dark text, with its IPA in smaller text under it. Spell everything EXACTLY:
+
+1. Plunger /ˈplʌndʒə/ → the handle and rod being pushed down
+2. Mesh /meʃ/ → the metal mesh filter inside the jug
+3. Coarse /kɔːs/ → the bowl of coarse grounds
+4. Steep /stiːp/ → the dark coffee sitting in the jug
+5. Patent /ˈpætnt/ → the paper with a ribbon in the workshop
+6. Inventor /ɪnˈventə/ → the man sketching in the workshop
+7. Grinder /ˈɡraɪndə/ → the hand grinder
+8. Timer /ˈtaɪmə/ → the kitchen timer showing 4:00
+
+Small text in the bottom-right corner: englii.app
+
+Labels must be clear, readable and evenly spread so they don't overlap.
+Every word and IPA must be spelled correctly.
+```
+
+## Lesson 98: Three Spacewalks Fix the Space Station's Broken Cooling Pump
+
+```
+Create a soft watercolor-and-ink illustrated English vocabulary poster, portrait 4:5. Warm, cheerful colours, clean and friendly, like a picture book.
+
+At the top, a big bold dark-brown hand-lettered title: "A Spacewalk Repair"
+with the IPA under it: /ə ˈspeɪswɔːk rɪˈpeə/
+
+Scene: two astronauts in white spacesuits work outside a space station high above the blue Earth; one holds a shiny new pump box, the other pulls hard on a stuck pipe connector next to an old cracked pump; big white radiator panels stretch out, blue arrows show liquid flowing round a loop of pipes, and a second loop of pipes has a small green light. People are modestly dressed (men in smart or casual clothes; women in long modest clothing with a headscarf). No brand names, no logos, no real people. Also: no flags or space agency logos on the suits, no faces visible behind the visors.
+
+Label these 8 items with clean thin black leader lines. Each label: the word in bold dark text, with its IPA in smaller text under it. Spell everything EXACTLY:
+
+1. Spacewalk /ˈspeɪswɔːk/ → an astronaut floating outside the station
+2. Circulate /ˈsɜːkjəleɪt/ → the blue arrows going round the pipes
+3. Backup /ˈbækʌp/ → the second loop with the green light
+4. Stubborn /ˈstʌbən/ → the stuck pipe connector
+5. Spare /speə/ → the shiny new pump box
+6. Restore /rɪˈstɔː/ → a green tick on a small control panel
+7. Pump /pʌmp/ → the old cracked pump
+8. Radiator /ˈreɪdieɪtə/ → the big white radiator panels
+
+Small text in the bottom-right corner: englii.app
+
+Labels must be clear, readable and evenly spread so they don't overlap.
+Every word and IPA must be spelled correctly.
+```
+
+## Lesson 99: Korea's Biggest Chat App Gets an AI Helper
+
+```
+Create a soft watercolor-and-ink illustrated English vocabulary poster, portrait 4:5. Warm, cheerful colours, clean and friendly, like a picture book.
+
+At the top, a big bold dark-brown hand-lettered title: "An AI Helper"
+with the IPA under it: /ən ˌeɪ ˈaɪ ˈhelpə/
+
+Scene: a young man sits on a bus with his phone; a friendly heart-shaped AI helper smiles from a chat screen, and around the phone float bright panels: a long list of messages turning into three short lines, a calendar with a new plan, coins flying from one phone to another, a small wrapped gift with a card, a microphone icon and a pop-up with a big "Yes" button; two fingers swipe down on the screen. People are modestly dressed (men in smart or casual clothes; women in long modest clothing with a headscarf). No brand names, no logos, no real people. Also: no real app names or logos, no flags.
+
+Label these 8 items with clean thin black leader lines. Each label: the word in bold dark text, with its IPA in smaller text under it. Spell everything EXACTLY:
+
+1. Summarize /ˈsʌməraɪz/ → the long list turning into three short lines
+2. Schedule /ˈʃedjuːl/ → the calendar with a new plan
+3. Swipe /swaɪp/ → the two fingers sliding down the screen
+4. Transfer /ˈtrænsfɜː/ → the coins flying between two phones
+5. Confirm /kənˈfɜːm/ → the pop-up with the big "Yes" button
+6. Gift /ɡɪft/ → the small wrapped gift with a card
+7. Microphone /ˈmaɪkrəfəʊn/ → the microphone icon
+8. Message /ˈmesɪdʒ/ → a chat bubble on the screen
+
+Small text in the bottom-right corner: englii.app
+
+Labels must be clear, readable and evenly spread so they don't overlap.
+Every word and IPA must be spelled correctly.
+```
